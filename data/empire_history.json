@@ -3,6 +3,21 @@
     {
       "timestamp_ist": "2026-11-28T22:50:47.733244+05:30",
       "channels": {}
+    },
+    {
+      "timestamp_ist": "2026-11-29T00:01:00.650596+05:30",
+      "channels": {
+        "DoggoLogic": {
+          "subs": 1,
+          "total_views": 2980,
+          "video_count": 6
+        },
+        "Inside & Beyond": {
+          "subs": 1,
+          "total_views": 0,
+          "video_count": 1
+        }
+      }
     }
   ]
 }
