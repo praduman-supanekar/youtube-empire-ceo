@@ -10,50 +10,13 @@ HISTORY_PATH = Path("data/empire_history.json")
 YT_BASE = "https://www.googleapis.com/youtube/v3"
 OAUTH_TOKEN_URL = "https://oauth2.googleapis.com/token"
 
-# All 6 active channels mapped directly to Pancham's GitHub OAuth Secrets
 CHANNELS = [
-    {
-        "name": "PanchamDocs",
-        "token_env": "YT_TOKEN_DOCS",
-        "niche": "Untold Documentary 3D",
-        "schedule_ist": "6:15 PM IST",
-        "repo": "panchamsupanekar/daily-shorts-bot",
-    },
-    {
-        "name": "DoggoLogic",
-        "token_env": "YT_TOKEN_DOGGO",
-        "niche": "2-Dog Comedy Banter",
-        "schedule_ist": "6:45 PM IST",
-        "repo": "theuntolditihasofficial-ship-it/doggo-banter-bot",
-    },
-    {
-        "name": "MidnightPOV",
-        "token_env": "YT_TOKEN_POV",
-        "niche": "Music-Only Deep POV (9.5s)",
-        "schedule_ist": "7:15 PM IST",
-        "repo": "theuntolditihasofficial-ship-it/midnight-pov-shorts",
-    },
-    {
-        "name": "ThePancham",
-        "token_env": "YT_TOKEN_HORROR",
-        "niche": "Psychological Horror (40s)",
-        "schedule_ist": "8:00 PM IST",
-        "repo": "pradumansupanekar/horror-stories-bot",
-    },
-    {
-        "name": "Inside & Beyond",
-        "token_env": "YT_TOKEN_SCIENCE",
-        "niche": "Extreme Science 3D",
-        "schedule_ist": "8:30 PM IST",
-        "repo": "pradumansupanekar/inside-and-beyond-bot",
-    },
-    {
-        "name": "FlickMind",
-        "token_env": "YT_TOKEN_FLICKMIND",
-        "niche": "Face-Locked Thriller Recaps",
-        "schedule_ist": "9:00 PM IST",
-        "repo": "pancham2008/flickmind-recaps-bot",
-    },
+    {"name": "PanchamDocs", "token_env": "YT_TOKEN_DOCS", "schedule_ist": "6:15 PM"},
+    {"name": "DoggoLogic", "token_env": "YT_TOKEN_DOGGO", "schedule_ist": "6:45 PM"},
+    {"name": "MidnightPOV", "token_env": "YT_TOKEN_POV", "schedule_ist": "7:15 PM"},
+    {"name": "ThePancham", "token_env": "YT_TOKEN_HORROR", "schedule_ist": "8:00 PM"},
+    {"name": "Inside & Beyond", "token_env": "YT_TOKEN_SCIENCE", "schedule_ist": "8:30 PM"},
+    {"name": "FlickMind", "token_env": "YT_TOKEN_FLICKMIND", "schedule_ist": "9:00 PM"},
 ]
 
 GEMINI_MODELS = ("gemini-3.8-flash", "gemini-2.5-flash", "gemini-2.5-flash-lite", "gemini-2.5-pro")
@@ -87,10 +50,10 @@ def get_access_token(client_id: str, client_secret: str, refresh_token: str) -> 
         timeout=20,
     )
     if r.status_code != 200:
-        raise RuntimeError(f"OAuth token refresh failed ({r.status_code}): {r.text[:160]}")
+        raise RuntimeError(f"Login token error ({r.status_code})")
     token = r.json().get("access_token")
     if not token:
-        raise RuntimeError("No access_token in OAuth response")
+        raise RuntimeError("Login token milala nahi")
     return token
 
 
@@ -102,7 +65,7 @@ def yt_get(endpoint: str, params: dict, access_token: str) -> dict:
         timeout=20,
     )
     if r.status_code != 200:
-        raise RuntimeError(f"YouTube API {endpoint} failed ({r.status_code}): {r.text[:160]}")
+        raise RuntimeError(f"YouTube API error ({r.status_code})")
     return r.json()
 
 
@@ -116,51 +79,38 @@ def fetch_my_channel(access_token: str) -> dict | None:
     return items[0] if items else None
 
 
-def fetch_recent_videos(uploads_playlist_id: str, access_token: str, max_results: int = 5) -> list[dict]:
+def fetch_latest_video(uploads_playlist_id: str, access_token: str) -> dict | None:
     if not uploads_playlist_id:
-        return []
+        return None
     pl = yt_get(
         "playlistItems",
         {
             "part": "snippet,contentDetails,status",
             "playlistId": uploads_playlist_id,
-            "maxResults": max_results,
+            "maxResults": 1,
         },
         access_token,
     )
-    video_ids = [
-        item["contentDetails"]["videoId"]
-        for item in pl.get("items", [])
-        if item.get("contentDetails", {}).get("videoId")
-    ]
-    if not video_ids:
-        return []
-
-    vids = yt_get(
-        "videos",
-        {
-            "part": "snippet,statistics,status",
-            "id": ",".join(video_ids),
-        },
-        access_token,
-    )
-    results = []
-    for v in vids.get("items", []):
-        st = v.get("statistics", {})
-        sn = v.get("snippet", {})
-        status = v.get("status", {})
-        results.append(
-            {
-                "id": v["id"],
-                "title": sn.get("title", "Untitled"),
-                "published_at": sn.get("publishedAt", ""),
-                "privacy": status.get("privacyStatus", "unknown"),
-                "views": int(st.get("viewCount", 0)),
-                "likes": int(st.get("likeCount", 0)),
-                "comments": int(st.get("commentCount", 0)),
-            }
-        )
-    return results
+    items = pl.get("items", [])
+    if not items:
+        return None
+    vid = items[0].get("contentDetails", {}).get("videoId")
+    if not vid:
+        return None
+    vids = yt_get("videos", {"part": "snippet,statistics,status", "id": vid}, access_token)
+    vitems = vids.get("items", [])
+    if not vitems:
+        return None
+    v = vitems[0]
+    st = v.get("statistics", {})
+    sn = v.get("snippet", {})
+    status = v.get("status", {})
+    return {
+        "title": sn.get("title", "Untitled"),
+        "published_at": sn.get("publishedAt", ""),
+        "privacy": status.get("privacyStatus", "unknown"),
+        "views": int(st.get("viewCount", 0)),
+    }
 
 
 def parse_iso_utc(ts: str) -> datetime | None:
@@ -182,11 +132,10 @@ def collect_empire_metrics(client_id: str, client_secret: str, prev_channels: di
             report.append(
                 {
                     "name": ch["name"],
-                    "token_env": ch["token_env"],
-                    "niche": ch["niche"],
                     "schedule_ist": ch["schedule_ist"],
                     "status": "ERROR",
-                    "error": f"Secret {ch['token_env']} is empty",
+                    "problem": f"{ch['token_env']} secret empty aahe",
+                    "latest_views": -1,
                 }
             )
             continue
@@ -195,10 +144,8 @@ def collect_empire_metrics(client_id: str, client_secret: str, prev_channels: di
             access_token = get_access_token(client_id, client_secret, refresh_token)
             item = fetch_my_channel(access_token)
             if not item:
-                raise RuntimeError("No channel found for this OAuth token")
+                raise RuntimeError("Channel sapadla nahi")
 
-            snippet = item.get("snippet", {})
-            handle = snippet.get("customUrl") or snippet.get("title") or ch["name"]
             stats = item.get("statistics", {})
             uploads_pl = (
                 item.get("contentDetails", {})
@@ -207,18 +154,15 @@ def collect_empire_metrics(client_id: str, client_secret: str, prev_channels: di
             )
             subs = int(stats.get("subscriberCount", 0))
             total_views = int(stats.get("viewCount", 0))
-            video_count = int(stats.get("videoCount", 0))
-
-            recent_videos = fetch_recent_videos(uploads_pl, access_token, max_results=5)
+            latest_video = fetch_latest_video(uploads_pl, access_token)
         except Exception as e:
             report.append(
                 {
                     "name": ch["name"],
-                    "token_env": ch["token_env"],
-                    "niche": ch["niche"],
                     "schedule_ist": ch["schedule_ist"],
                     "status": "ERROR",
-                    "error": str(e),
+                    "problem": str(e),
+                    "latest_views": -1,
                 }
             )
             continue
@@ -226,196 +170,171 @@ def collect_empire_metrics(client_id: str, client_secret: str, prev_channels: di
         prev = prev_channels.get(ch["name"], {})
         delta_views = total_views - int(prev.get("total_views", total_views))
         delta_subs = subs - int(prev.get("subs", subs))
-        delta_videos = video_count - int(prev.get("video_count", video_count))
 
-        hours_since_last = None
-        latest_video = recent_videos[0] if recent_videos else None
+        hours_ago = None
         if latest_video:
             pub_dt = parse_iso_utc(latest_video["published_at"])
             if pub_dt:
-                hours_since_last = round((now_utc - pub_dt).total_seconds() / 3600.0, 1)
+                hours_ago = round((now_utc - pub_dt).total_seconds() / 3600.0, 1)
 
-        if hours_since_last is None:
-            upload_health = "NO_VIDEOS"
-        elif latest_video and latest_video.get("privacy") != "public":
-            upload_health = f"NOT_PUBLIC ({latest_video.get('privacy')}, {hours_since_last}h ago)"
-        elif hours_since_last <= 26.0:
-            upload_health = "OK"
+        if latest_video is None:
+            ok_today = False
+            problem = "Ajun ekahi video upload zala nahi"
+            latest_views = 0
+        elif latest_video.get("privacy") != "public":
+            ok_today = False
+            problem = f"Video ajun {latest_video.get('privacy')} aahe (Public nahi)"
+            latest_views = 0
+        elif hours_ago is not None and hours_ago <= 26.0:
+            ok_today = True
+            problem = ""
+            latest_views = latest_video.get("views", 0)
         else:
-            upload_health = f"MISSED ({hours_since_last}h ago)"
-
-        top_recent = max(recent_videos, key=lambda x: x["views"]) if recent_videos else None
+            ok_today = False
+            problem = f"Aajcha upload zala nahi ({int(hours_ago or 0)} tas zale)"
+            latest_views = latest_video.get("views", 0)
 
         report.append(
             {
                 "name": ch["name"],
-                "handle": handle,
-                "niche": ch["niche"],
                 "schedule_ist": ch["schedule_ist"],
-                "repo": ch["repo"],
                 "status": "OK",
+                "ok_today": ok_today,
+                "problem": problem,
                 "subs": subs,
                 "total_views": total_views,
-                "video_count": video_count,
-                "delta_views_24h": delta_views,
-                "delta_subs_24h": delta_subs,
-                "delta_videos_24h": delta_videos,
-                "upload_health": upload_health,
-                "hours_since_last": hours_since_last,
-                "latest_video": latest_video,
-                "top_recent_video": top_recent,
-                "recent_videos": recent_videos[:3],
+                "delta_views": delta_views,
+                "delta_subs": delta_subs,
+                "latest_views": latest_views,
+                "latest_title": (latest_video or {}).get("title", "")[:45],
             }
         )
 
+    # Sort: Active channels by highest latest_views first, problem channels at bottom
+    report.sort(key=lambda x: (x.get("ok_today", False), x.get("latest_views", -1)), reverse=True)
     return report
 
 
-def _compact_metrics_for_llm(metrics: list[dict]) -> list[dict]:
-    compact = []
-    for m in metrics:
-        if m["status"] != "OK":
-            compact.append({"name": m["name"], "status": "ERROR", "error": m.get("error", "")[:120]})
-            continue
-        lv = m.get("latest_video") or {}
-        compact.append(
-            {
-                "name": m["name"],
-                "niche": m["niche"],
-                "views": m["total_views"],
-                "delta_24h": m["delta_views_24h"],
-                "subs": m["subs"],
-                "health": m["upload_health"],
-                "latest": {"title": lv.get("title", "")[:55], "views": lv.get("views", 0), "privacy": lv.get("privacy", "")},
-            }
-        )
-    return compact
-
-
-def generate_ceo_analysis(metrics: list[dict]) -> str:
+def generate_simple_advice(metrics: list[dict]) -> str:
     gemini_key = os.getenv("GEMINI_API_KEY", "").strip()
     groq_key = os.getenv("GROQ_API_KEY", "").strip()
-    compact_json = json.dumps(_compact_metrics_for_llm(metrics), indent=2)
+
+    simple_data = [
+        {
+            "channel": m["name"],
+            "aaj_upload_ok": m.get("ok_today", False),
+            "problem": m.get("problem", ""),
+            "navin_video_views": m.get("latest_views", 0),
+            "total_views": m.get("total_views", 0),
+            "subs": m.get("subs", 0),
+            "schedule": m.get("schedule_ist", ""),
+        }
+        for m in metrics
+    ]
 
     prompt = (
-        "You are the Master Empire CEO AI managing Pancham's 6 autonomous USA/Global YouTube Shorts channels. "
-        "Review today's compact metrics JSON below and write a crisp, practical, no-fluff CEO brief in simple Hinglish/English "
-        "(under 1,100 characters) with EXACTLY 4 short sections:\n"
-        "1. WINNER OF THE DAY: Which channel/video performed best & why.\n"
-        "2. ALERTS / PROBLEMS: Any missed uploads (>26h), stuck private/unlisted videos, errors, or flat channels.\n"
-        "3. DO TOMORROW (1-2 actions): Concrete, specific change to improve views/retention.\n"
-        "4. DO NOT TOUCH: What is working well and should stay untouched.\n\n"
-        f"METRICS JSON:\n{compact_json}"
+        "Tu Pancham cha dost aani YouTube helper aahes. Khalil 6 channels cha data bagh aani "
+        "EKDAM SOPPYA, ROJCHYA MARATHI (English aksharat, jase WhatsApp var boltat tase) madhe "
+        "fakta 4 CHHOTYA LINES lihi. Kahihi avghad shabda, technical terms, kinva ** stars vaparu nakos!\n\n"
+        "EXACT 4 LINES:\n"
+        "🏆 Best: <konta channel aani kiti views aale, 1 chhoti line>\n"
+        "⚠️ Problem: <kontya channel madhe problem aahe, kinva 'Kahi problem nahi'>\n"
+        "👉 Udya Kay Karayacha: <1 ekdam sopi step>\n"
+        "🛑 Kay Badlu Nakos: <kontya channels la haat lavayacha nahi>\n\n"
+        f"DATA:\n{json.dumps(simple_data, indent=2)}"
     )
-
-    errors = []
 
     if gemini_key:
         for model in GEMINI_MODELS:
             try:
                 url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent?key={gemini_key}"
-                payload = {
-                    "contents": [{"role": "user", "parts": [{"text": prompt}]}],
-                    "generationConfig": {"temperature": 0.4, "maxOutputTokens": 600},
-                }
-                r = requests.post(url, json=payload, timeout=30)
+                r = requests.post(
+                    url,
+                    json={
+                        "contents": [{"role": "user", "parts": [{"text": prompt}]}],
+                        "generationConfig": {"temperature": 0.3, "maxOutputTokens": 1200},
+                    },
+                    timeout=30,
+                )
                 if r.status_code == 200:
-                    data = r.json()
-                    parts = (data.get("candidates") or [{}])[0].get("content", {}).get("parts") or []
-                    text = "".join(str(p.get("text", "")) for p in parts).strip()
+                    parts = (r.json().get("candidates") or [{}])[0].get("content", {}).get("parts") or []
+                    text = "".join(str(p.get("text", "")) for p in parts).strip().replace("**", "")
                     if text:
-                        print(f"[OK] CEO Analysis generated via Gemini ({model})")
                         return text
-                else:
-                    msg = f"Gemini:{model} HTTP {r.status_code}"
-                    print(f"[WARN] {msg}: {r.text[:160]}")
-                    errors.append(msg)
-            except Exception as e:
-                print(f"[WARN] Gemini:{model} exception: {e}")
-                errors.append(f"Gemini:{model} err")
+            except Exception:
+                pass
 
     if groq_key:
         for model in GROQ_MODELS:
             try:
                 r = requests.post(
                     "https://api.groq.com/openai/v1/chat/completions",
-                    headers={
-                        "Authorization": f"Bearer {groq_key}",
-                        "Content-Type": "application/json",
-                    },
+                    headers={"Authorization": f"Bearer {groq_key}", "Content-Type": "application/json"},
                     json={
                         "model": model,
                         "messages": [{"role": "user", "content": prompt}],
-                        "temperature": 0.4,
-                        "max_tokens": 600,
+                        "temperature": 0.3,
+                        "max_tokens": 1200,
                     },
                     timeout=30,
                 )
                 if r.status_code == 200:
-                    text = r.json()["choices"][0]["message"]["content"].strip()
+                    text = r.json()["choices"][0]["message"]["content"].strip().replace("**", "")
                     if text:
-                        print(f"[OK] CEO Analysis generated via Groq ({model})")
                         return text
-                else:
-                    msg = f"Groq:{model} HTTP {r.status_code}"
-                    print(f"[WARN] {msg}: {r.text[:160]}")
-                    errors.append(msg)
-            except Exception as e:
-                print(f"[WARN] Groq:{model} exception: {e}")
-                errors.append(f"Groq:{model} err")
+            except Exception:
+                pass
 
-    # Deterministic fallback summary if both LLM APIs are temporarily unavailable
-    ok_list = [m for m in metrics if m["status"] == "OK"]
-    best = max(ok_list, key=lambda x: (x.get("latest_video") or {}).get("views", 0)) if ok_list else None
-    issues = [f"{m['name']} ({m.get('upload_health') or m.get('error')})" for m in metrics if m.get("upload_health") != "OK"]
-    best_line = (
-        f"{best['name']} — \"{(best.get('latest_video') or {}).get('title', '')[:40]}\" ({(best.get('latest_video') or {}).get('views', 0):,}v)"
-        if best
-        else "N/A"
-    )
-    issue_line = ", ".join(issues) if issues else "All 6 channels healthy!"
-    err_hint = f" ({', '.join(errors[:2])})" if errors else ""
+    ok_chs = [m for m in metrics if m.get("ok_today")]
+    probs = [f"{m['name']} ({m.get('problem', 'Error')})" for m in metrics if not m.get("ok_today")]
+    best_txt = f"{ok_chs[0]['name']} ({ok_chs[0]['latest_views']:,} views)" if ok_chs else "Ajun data yetoy"
+    prob_txt = ", ".join(probs) if probs else "Kahi problem nahi, sagle 6 channels ok aahet!"
     return (
-        f"1. WINNER: {best_line}\n"
-        f"2. ALERTS: {issue_line}\n"
-        f"3. NOTE: LLM fallback mode{err_hint} — check MINI_API_KEY / GROQ_API_KEY in Actions logs."
+        f"🏆 Best: {best_txt} aaj top la aahe.\n"
+        f"⚠️ Problem: {prob_txt}\n"
+        f"👉 Udya Kay Karayacha: Problem aslelya channel cha udya upload check kar.\n"
+        f"🛑 Kay Badlu Nakos: Je channels chhan chaltayet tyana haat lavu nakos."
     )
 
 
-def format_telegram_report(metrics: list[dict], ceo_notes: str, date_str: str) -> str:
-    total_views = sum(m.get("total_views", 0) for m in metrics if m["status"] == "OK")
-    total_subs = sum(m.get("subs", 0) for m in metrics if m["status"] == "OK")
-    delta_views = sum(m.get("delta_views_24h", 0) for m in metrics if m["status"] == "OK")
-    delta_subs = sum(m.get("delta_subs_24h", 0) for m in metrics if m["status"] == "OK")
-    ok_uploads = sum(1 for m in metrics if m.get("upload_health") == "OK")
+def format_simple_report(metrics: list[dict], advice: str, date_str: str) -> str:
+    ok_all = [m for m in metrics if m["status"] == "OK"]
+    total_views = sum(m.get("total_views", 0) for m in ok_all)
+    total_subs = sum(m.get("subs", 0) for m in ok_all)
+    delta_views = sum(m.get("delta_views", 0) for m in ok_all)
+    active_count = sum(1 for m in metrics if m.get("ok_today"))
+
+    growth_txt = f" (+{delta_views:,} aaj)" if delta_views > 0 else ""
 
     lines = [
-        f"👑 YOUTUBE EMPIRE CEO REPORT — {date_str}",
-        f"📊 Total Views: {total_views:,} (+{delta_views:,} 24h)",
-        f"👥 Total Subs: {total_subs:,} (+{delta_subs:,} 24h)",
-        f"🚀 Upload Health: {ok_uploads}/{len(metrics)} channels active (<=26h)",
+        f"👑 YOUTUBE EMPIRE — {date_str}",
+        f"Total Views: {total_views:,}{growth_txt} | Total Subs: {total_subs:,}",
+        f"Aaj Upload Zalele Channels: {active_count} / {len(metrics)}",
         "",
-        "📺 CHANNEL BREAKDOWN:",
+        "📺 6 CHANNELS CHI STHITI:",
     ]
 
-    for m in metrics:
+    for idx, m in enumerate(metrics, 1):
         if m["status"] != "OK":
-            lines.append(f"❌ {m['name']}: {m.get('error', 'Error')}")
+            lines.append(f"\n❌ {idx}. {m['name']} — ERROR\n   Karan: {m.get('problem', 'Check logs')}")
             continue
-        icon = "✅" if m["upload_health"] == "OK" else "⚠️"
-        latest = m.get("latest_video")
-        latest_txt = (
-            f"Latest: \"{latest['title'][:38]}\" ({latest['views']:,}v, {latest.get('privacy', 'public')})"
-            if latest
-            else "No uploads yet"
-        )
+
+        if not m.get("ok_today"):
+            lines.append(
+                f"\n⚠️ {idx}. {m['name']} — UPLOAD ZALA NAHI\n"
+                f"   Karan: {m['problem']} | Subs: {m['subs']}"
+            )
+            continue
+
+        is_top = idx == 1 and m["latest_views"] > 0
+        icon = "🔥" if is_top else "✅"
+        top_badge = " — TOP!" if is_top else ""
         lines.append(
-            f"{icon} {m['name']} ({m['handle']})\n"
-            f"   Views: {m['total_views']:,} (+{m['delta_views_24h']:,}) | Subs: {m['subs']:,} (+{m['delta_subs_24h']:,})\n"
-            f"   Status: {m['upload_health']} | {latest_txt}"
+            f"\n{icon} {idx}. {m['name']}{top_badge}\n"
+            f"   Navin Video: {m['latest_views']:,} views | Total: {m['total_views']:,} | Subs: {m['subs']}"
         )
 
-    lines.extend(["", "🧠 CEO ANALYSIS:", ceo_notes])
+    lines.extend(["", "💡 AAJCHA SALLA:", advice])
     return "\n".join(lines)
 
 
@@ -423,20 +342,15 @@ def send_telegram(text: str) -> None:
     token = os.getenv("TELEGRAM_BOT_TOKEN", "").strip()
     chat_id = os.getenv("TELEGRAM_CHAT_ID", "").strip()
     if not token or not chat_id:
-        print("[WARN] TELEGRAM_BOT_TOKEN or TELEGRAM_CHAT_ID missing; skipping Telegram send.")
+        print("[WARN] Telegram secrets missing.")
         return
-
     chunks = [text[i : i + 3900] for i in range(0, len(text), 3900)]
-    for idx, chunk in enumerate(chunks, 1):
-        r = requests.post(
+    for chunk in chunks:
+        requests.post(
             f"https://api.telegram.org/bot{token}/sendMessage",
             json={"chat_id": chat_id, "text": chunk, "disable_web_page_preview": True},
             timeout=20,
         )
-        if r.status_code != 200:
-            print(f"[ERROR] Telegram chunk {idx} failed: {r.status_code} {r.text}")
-        else:
-            print(f"[OK] Telegram chunk {idx}/{len(chunks)} sent.")
 
 
 def main() -> int:
@@ -444,49 +358,38 @@ def main() -> int:
     client_secret = os.getenv("YOUTUBE_CLIENT_SECRET", "").strip()
     dry_run = os.getenv("DRY_RUN", "false").lower() == "true"
     now_ist = datetime.now(IST)
-    date_str = now_ist.strftime("%d %b %Y, %I:%M %p IST")
+    date_str = now_ist.strftime("%d %b %Y")
 
     if not client_id or not client_secret:
-        print("[ERROR] YOUTUBE_CLIENT_ID or YOUTUBE_CLIENT_SECRET secret is missing!")
+        print("[ERROR] YOUTUBE_CLIENT_ID or YOUTUBE_CLIENT_SECRET missing!")
         return 1
 
     history = load_history()
-    prev_channels = {}
-    if history.get("snapshots"):
-        prev_channels = history["snapshots"][-1].get("channels", {})
+    prev_channels = history["snapshots"][-1].get("channels", {}) if history.get("snapshots") else {}
 
-    print(f"[INFO] Collecting OAuth metrics for {len(CHANNELS)} channels...")
     metrics = collect_empire_metrics(client_id, client_secret, prev_channels)
+    advice = generate_simple_advice(metrics)
+    report_text = format_simple_report(metrics, advice, date_str)
 
-    print("[INFO] Generating Master Empire CEO analysis...")
-    ceo_notes = generate_ceo_analysis(metrics)
-
-    report_text = format_telegram_report(metrics, ceo_notes, date_str)
-    print("\n" + "=" * 60)
+    print("\n" + "=" * 50)
     print(report_text)
-    print("=" * 60 + "\n")
+    print("=" * 50 + "\n")
 
     if dry_run:
-        print("[DRY RUN] Skipping Telegram send and history save.")
         return 0
 
     send_telegram(report_text)
-
-    snapshot = {
-        "timestamp_ist": now_ist.isoformat(),
-        "channels": {
-            m["name"]: {
-                "subs": m.get("subs", 0),
-                "total_views": m.get("total_views", 0),
-                "video_count": m.get("video_count", 0),
-            }
-            for m in metrics
-            if m["status"] == "OK"
-        },
-    }
-    history.setdefault("snapshots", []).append(snapshot)
+    history.setdefault("snapshots", []).append(
+        {
+            "timestamp_ist": now_ist.isoformat(),
+            "channels": {
+                m["name"]: {"subs": m.get("subs", 0), "total_views": m.get("total_views", 0)}
+                for m in metrics
+                if m["status"] == "OK"
+            },
+        }
+    )
     save_history(history)
-    print("[OK] Snapshot saved to data/empire_history.json")
     return 0
 
 
