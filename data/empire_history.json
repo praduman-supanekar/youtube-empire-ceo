@@ -53,6 +53,41 @@
           "video_count": 1
         }
       }
+    },
+    {
+      "timestamp_ist": "2026-11-29T00:21:52.136310+05:30",
+      "channels": {
+        "PanchamDocs": {
+          "subs": 6,
+          "total_views": 587,
+          "video_count": 9
+        },
+        "DoggoLogic": {
+          "subs": 1,
+          "total_views": 2914,
+          "video_count": 6
+        },
+        "MidnightPOV": {
+          "subs": 1,
+          "total_views": 155,
+          "video_count": 2
+        },
+        "ThePancham": {
+          "subs": 1,
+          "total_views": 0,
+          "video_count": 1
+        },
+        "Inside & Beyond": {
+          "subs": 1,
+          "total_views": 0,
+          "video_count": 1
+        },
+        "FlickMind": {
+          "subs": 6,
+          "total_views": 2,
+          "video_count": 1
+        }
+      }
     }
   ]
 }
