@@ -1,3 +1,4 @@
+import html
 import json
 import os
 import sys
@@ -11,16 +12,21 @@ YT_BASE = "https://www.googleapis.com/youtube/v3"
 OAUTH_TOKEN_URL = "https://oauth2.googleapis.com/token"
 
 CHANNELS = [
-    {"name": "PanchamDocs", "token_env": "YT_TOKEN_DOCS", "schedule_ist": "6:15 PM"},
-    {"name": "DoggoLogic", "token_env": "YT_TOKEN_DOGGO", "schedule_ist": "6:45 PM"},
-    {"name": "MidnightPOV", "token_env": "YT_TOKEN_POV", "schedule_ist": "7:15 PM"},
-    {"name": "ThePancham", "token_env": "YT_TOKEN_HORROR", "schedule_ist": "8:00 PM"},
-    {"name": "Inside & Beyond", "token_env": "YT_TOKEN_SCIENCE", "schedule_ist": "8:30 PM"},
-    {"name": "FlickMind", "token_env": "YT_TOKEN_FLICKMIND", "schedule_ist": "9:00 PM"},
+    {"name": "PanchamDocs", "emoji": "📚", "token_env": "YT_TOKEN_DOCS", "schedule_ist": "6:15 PM"},
+    {"name": "DoggoLogic", "emoji": "🐶", "token_env": "YT_TOKEN_DOGGO", "schedule_ist": "6:45 PM"},
+    {"name": "MidnightPOV", "emoji": "🌙", "token_env": "YT_TOKEN_POV", "schedule_ist": "7:15 PM"},
+    {"name": "ThePancham", "emoji": "🎯", "token_env": "YT_TOKEN_HORROR", "schedule_ist": "8:00 PM"},
+    {"name": "Inside & Beyond", "emoji": "🌍", "token_env": "YT_TOKEN_SCIENCE", "schedule_ist": "8:30 PM"},
+    {"name": "FlickMind", "emoji": "🎬", "token_env": "YT_TOKEN_FLICKMIND", "schedule_ist": "9:00 PM"},
 ]
 
 GEMINI_MODELS = ("gemini-3.8-flash", "gemini-2.5-flash", "gemini-2.5-flash-lite", "gemini-2.5-pro")
 GROQ_MODELS = ("openai/gpt-oss-120b", "openai/gpt-oss-20b", "qwen/qwen3.8-27b", "llama-3.3-70b-versatile")
+DIVIDER = "━━━━━━━━━━━━━━━━━━"
+
+
+def esc(text: object) -> str:
+    return html.escape(str(text if text is not None else ""))
 
 
 def load_history() -> dict:
@@ -50,10 +56,10 @@ def get_access_token(client_id: str, client_secret: str, refresh_token: str) -> 
         timeout=20,
     )
     if r.status_code != 200:
-        raise RuntimeError(f"Login token error ({r.status_code})")
+        raise RuntimeError(f"OAuth Error ({r.status_code})")
     token = r.json().get("access_token")
     if not token:
-        raise RuntimeError("Login token milala nahi")
+        raise RuntimeError("Access token मिळाला नाही")
     return token
 
 
@@ -65,7 +71,7 @@ def yt_get(endpoint: str, params: dict, access_token: str) -> dict:
         timeout=20,
     )
     if r.status_code != 200:
-        raise RuntimeError(f"YouTube API error ({r.status_code})")
+        raise RuntimeError(f"YouTube API Error ({r.status_code})")
     return r.json()
 
 
@@ -132,10 +138,17 @@ def collect_empire_metrics(client_id: str, client_secret: str, prev_channels: di
             report.append(
                 {
                     "name": ch["name"],
+                    "emoji": ch["emoji"],
                     "schedule_ist": ch["schedule_ist"],
-                    "status": "ERROR",
-                    "problem": f"{ch['token_env']} secret empty aahe",
+                    "api_ok": False,
+                    "upload_ok": False,
+                    "problem": f"{ch['token_env']} सिक्रेट रिकामे आहे.",
                     "latest_views": -1,
+                    "total_views": 0,
+                    "subs": 0,
+                    "delta_views": 0,
+                    "delta_subs": 0,
+                    "sync_lag": False,
                 }
             )
             continue
@@ -144,8 +157,7 @@ def collect_empire_metrics(client_id: str, client_secret: str, prev_channels: di
             access_token = get_access_token(client_id, client_secret, refresh_token)
             item = fetch_my_channel(access_token)
             if not item:
-                raise RuntimeError("Channel sapadla nahi")
-
+                raise RuntimeError("Channel सापडला नाही")
             stats = item.get("statistics", {})
             uploads_pl = (
                 item.get("contentDetails", {})
@@ -159,10 +171,17 @@ def collect_empire_metrics(client_id: str, client_secret: str, prev_channels: di
             report.append(
                 {
                     "name": ch["name"],
+                    "emoji": ch["emoji"],
                     "schedule_ist": ch["schedule_ist"],
-                    "status": "ERROR",
+                    "api_ok": False,
+                    "upload_ok": False,
                     "problem": str(e),
                     "latest_views": -1,
+                    "total_views": 0,
+                    "subs": 0,
+                    "delta_views": 0,
+                    "delta_subs": 0,
+                    "sync_lag": False,
                 }
             )
             continue
@@ -178,70 +197,103 @@ def collect_empire_metrics(client_id: str, client_secret: str, prev_channels: di
                 hours_ago = round((now_utc - pub_dt).total_seconds() / 3600.0, 1)
 
         if latest_video is None:
-            ok_today = False
-            problem = "Ajun ekahi video upload zala nahi"
-            latest_views = 0
+            upload_ok = False
+            problem = "अजून एकही व्हिडिओ Upload झालेला नाही."
+            latest_views = -1
         elif latest_video.get("privacy") != "public":
-            ok_today = False
-            problem = f"Video ajun {latest_video.get('privacy')} aahe (Public nahi)"
-            latest_views = 0
+            upload_ok = False
+            priv = str(latest_video.get("privacy", "private")).upper()
+            problem = f"व्हिडिओ अजून {priv} आहे (Public नाही)."
+            latest_views = -1
         elif hours_ago is not None and hours_ago <= 26.0:
-            ok_today = True
+            upload_ok = True
             problem = ""
             latest_views = latest_video.get("views", 0)
         else:
-            ok_today = False
-            problem = f"Aajcha upload zala nahi ({int(hours_ago or 0)} tas zale)"
+            upload_ok = False
+            problem = f"आजचा Upload पूर्ण झालेला नाही ({int(hours_ago or 0)} तास झाले)."
             latest_views = latest_video.get("views", 0)
+
+        sync_lag = upload_ok and latest_views > total_views
 
         report.append(
             {
                 "name": ch["name"],
+                "emoji": ch["emoji"],
                 "schedule_ist": ch["schedule_ist"],
-                "status": "OK",
-                "ok_today": ok_today,
+                "api_ok": True,
+                "upload_ok": upload_ok,
                 "problem": problem,
                 "subs": subs,
                 "total_views": total_views,
                 "delta_views": delta_views,
                 "delta_subs": delta_subs,
                 "latest_views": latest_views,
-                "latest_title": (latest_video or {}).get("title", "")[:45],
+                "latest_title": (latest_video or {}).get("title", "")[:48],
+                "sync_lag": sync_lag,
             }
         )
 
-    # Sort: Active channels by highest latest_views first, problem channels at bottom
-    report.sort(key=lambda x: (x.get("ok_today", False), x.get("latest_views", -1)), reverse=True)
+    # Sort: Completed uploads by highest New Video Views first, pending/error channels at bottom
+    report.sort(key=lambda x: (x.get("upload_ok", False), x.get("latest_views", -1)), reverse=True)
     return report
 
 
-def generate_simple_advice(metrics: list[dict]) -> str:
+def _extract_json_block(raw: str) -> dict | None:
+    txt = (raw or "").strip()
+    if "```" in txt:
+        for part in txt.split("```"):
+            s = part.strip()
+            if s.startswith("json"):
+                s = s[4:].strip()
+            if s.startswith("{") and s.endswith("}"):
+                try:
+                    return json.loads(s)
+                except Exception:
+                    pass
+    s, e = txt.find("{"), txt.rfind("}")
+    if s != -1 and e > s:
+        try:
+            return json.loads(txt[s : e + 1])
+        except Exception:
+            return None
+    return None
+
+
+def generate_marathi_ai_insights(metrics: list[dict]) -> dict:
+    """Ask Gemini/Groq for concise Devanagari Marathi per-channel analysis, action plan & main decision."""
     gemini_key = os.getenv("GEMINI_API_KEY", "").strip()
     groq_key = os.getenv("GROQ_API_KEY", "").strip()
 
-    simple_data = [
+    compact = [
         {
-            "channel": m["name"],
-            "aaj_upload_ok": m.get("ok_today", False),
-            "problem": m.get("problem", ""),
-            "navin_video_views": m.get("latest_views", 0),
-            "total_views": m.get("total_views", 0),
-            "subs": m.get("subs", 0),
-            "schedule": m.get("schedule_ist", ""),
+            "name": m["name"],
+            "upload_ok": m["upload_ok"],
+            "new_video_views": m["latest_views"],
+            "total_views": m["total_views"],
+            "subs": m["subs"],
+            "problem": m["problem"],
+            "sync_lag": m["sync_lag"],
+            "schedule": m["schedule_ist"],
         }
         for m in metrics
     ]
 
     prompt = (
-        "Tu Pancham cha dost aani YouTube helper aahes. Khalil 6 channels cha data bagh aani "
-        "EKDAM SOPPYA, ROJCHYA MARATHI (English aksharat, jase WhatsApp var boltat tase) madhe "
-        "fakta 4 CHHOTYA LINES lihi. Kahihi avghad shabda, technical terms, kinva ** stars vaparu nakos!\n\n"
-        "EXACT 4 LINES:\n"
-        "🏆 Best: <konta channel aani kiti views aale, 1 chhoti line>\n"
-        "⚠️ Problem: <kontya channel madhe problem aahe, kinva 'Kahi problem nahi'>\n"
-        "👉 Udya Kay Karayacha: <1 ekdam sopi step>\n"
-        "🛑 Kay Badlu Nakos: <kontya channels la haat lavayacha nahi>\n\n"
-        f"DATA:\n{json.dumps(simple_data, indent=2)}"
+        "तू पंचमचा YouTube Empire CEO आहेस. खालील 6 YouTube Shorts चॅनेल्सच्या डेटावरून "
+        "एकदम सोप्या, स्पष्ट देवनागरी मराठीत (Devanagari Marathi) JSON उत्तर दे.\n"
+        "नियम:\n"
+        "- प्रत्येक चॅनेलसाठी 1 छोटी स्पष्ट ओळ `channel_notes` मध्ये लिही.\n"
+        "- `action_plan` मध्ये उद्याच्या 3 ते 4 ठोस कृती (मराठीत) दे.\n"
+        "- `main_decision` मध्ये 1-2 वाक्यांचा मुख्य निर्णय (मराठीत) दे.\n"
+        "- जर `sync_lag: true` असेल तर सांग की नवीन चॅनेलवर YouTube Total Views अपडेट व्हायला 24-48 तास लागतात (काळजी नको).\n\n"
+        "फक्त वैध JSON परत कर:\n"
+        "{\n"
+        '  "channel_notes": {"PanchamDocs": "...", "DoggoLogic": "...", "MidnightPOV": "...", "ThePancham": "...", "Inside & Beyond": "...", "FlickMind": "..."},\n'
+        '  "action_plan": ["...", "...", "..."],\n'
+        '  "main_decision": "..."\n'
+        "}\n\n"
+        f"DATA:\n{json.dumps(compact, ensure_ascii=False, indent=2)}"
     )
 
     if gemini_key:
@@ -252,17 +304,22 @@ def generate_simple_advice(metrics: list[dict]) -> str:
                     url,
                     json={
                         "contents": [{"role": "user", "parts": [{"text": prompt}]}],
-                        "generationConfig": {"temperature": 0.3, "maxOutputTokens": 1200},
+                        "generationConfig": {
+                            "temperature": 0.3,
+                            "maxOutputTokens": 1200,
+                            "responseMimeType": "application/json",
+                        },
                     },
                     timeout=30,
                 )
                 if r.status_code == 200:
                     parts = (r.json().get("candidates") or [{}])[0].get("content", {}).get("parts") or []
-                    text = "".join(str(p.get("text", "")) for p in parts).strip().replace("**", "")
-                    if text:
-                        return text
-            except Exception:
-                pass
+                    parsed = _extract_json_block("".join(str(p.get("text", "")) for p in parts))
+                    if isinstance(parsed, dict) and parsed.get("channel_notes"):
+                        print(f"[OK] Marathi CEO insights via Gemini ({model})")
+                        return parsed
+            except Exception as e:
+                print(f"[WARN] Gemini:{model} failed: {e}")
 
     if groq_key:
         for model in GROQ_MODELS:
@@ -275,82 +332,243 @@ def generate_simple_advice(metrics: list[dict]) -> str:
                         "messages": [{"role": "user", "content": prompt}],
                         "temperature": 0.3,
                         "max_tokens": 1200,
+                        "response_format": {"type": "json_object"},
                     },
                     timeout=30,
                 )
                 if r.status_code == 200:
-                    text = r.json()["choices"][0]["message"]["content"].strip().replace("**", "")
-                    if text:
-                        return text
-            except Exception:
-                pass
+                    parsed = _extract_json_block(r.json()["choices"][0]["message"]["content"])
+                    if isinstance(parsed, dict) and parsed.get("channel_notes"):
+                        print(f"[OK] Marathi CEO insights via Groq ({model})")
+                        return parsed
+            except Exception as e:
+                print(f"[WARN] Groq:{model} failed: {e}")
 
-    ok_chs = [m for m in metrics if m.get("ok_today")]
-    probs = [f"{m['name']} ({m.get('problem', 'Error')})" for m in metrics if not m.get("ok_today")]
-    best_txt = f"{ok_chs[0]['name']} ({ok_chs[0]['latest_views']:,} views)" if ok_chs else "Ajun data yetoy"
-    prob_txt = ", ".join(probs) if probs else "Kahi problem nahi, sagle 6 channels ok aahet!"
-    return (
-        f"🏆 Best: {best_txt} aaj top la aahe.\n"
-        f"⚠️ Problem: {prob_txt}\n"
-        f"👉 Udya Kay Karayacha: Problem aslelya channel cha udya upload check kar.\n"
-        f"🛑 Kay Badlu Nakos: Je channels chhan chaltayet tyana haat lavu nakos."
-    )
+    return {}
 
 
-def format_simple_report(metrics: list[dict], advice: str, date_str: str) -> str:
-    ok_all = [m for m in metrics if m["status"] == "OK"]
-    total_views = sum(m.get("total_views", 0) for m in ok_all)
-    total_subs = sum(m.get("subs", 0) for m in ok_all)
-    delta_views = sum(m.get("delta_views", 0) for m in ok_all)
-    active_count = sum(1 for m in metrics if m.get("ok_today"))
+def _fallback_channel_note(m: dict, is_top: bool, best_subs_name: str) -> str:
+    if not m["api_ok"]:
+        return f"कनेक्शन एरर: {m['problem']}"
+    if not m["upload_ok"]:
+        return f"{m['problem']} त्यामुळे आजचा Upload पूर्ण झालेला नाही."
+    if is_top:
+        return f"आजच्या नवीन व्हिडिओला सर्वाधिक {m['latest_views']:,} Views मिळाले. हा आजचा Best Performing Channel आहे."
+    if m["latest_views"] <= 10:
+        return "व्हिडिओ Upload झाला आहे, पण अजून Views वाढायचे आहेत. पुढील २४ तासांचा Performance तपासा."
+    if m["sync_lag"]:
+        return f"नवीन व्हिडिओला {m['latest_views']:,} Views मिळाले आहेत (Total Views Sync व्हायला 24-48 तास लागतात)."
+    if m["name"] == best_subs_name and m["subs"] >= 5:
+        return f"{m['subs']:,} Subscribers सह हा Subscribers च्या बाबतीत मजबूत Channel आहे."
+    return f"आजचा व्हिडिओ वेळेवर Upload झाला ({m['latest_views']:,} Views). कामगिरी स्थिर आहे."
 
-    growth_txt = f" (+{delta_views:,} aaj)" if delta_views > 0 else ""
 
+def build_executive_report(metrics: list[dict], ai: dict, date_str: str) -> str:
+    api_ok_list = [m for m in metrics if m["api_ok"]]
+    completed = [m for m in metrics if m["upload_ok"]]
+    pending = [m for m in metrics if not m["upload_ok"]]
+
+    total_views = sum(m["total_views"] for m in api_ok_list)
+    total_subs = sum(m["subs"] for m in api_ok_list)
+    delta_views = sum(m["delta_views"] for m in api_ok_list)
+    delta_subs = sum(m["delta_subs"] for m in api_ok_list)
+
+    top_ch = completed[0] if (completed and completed[0]["latest_views"] > 0) else None
+    best_total_ch = max(api_ok_list, key=lambda x: x["total_views"]) if api_ok_list else None
+    best_subs_ch = max(api_ok_list, key=lambda x: x["subs"]) if api_ok_list else None
+
+    v_growth = f" (+{delta_views:,} आज)" if delta_views > 0 else ""
+    s_growth = f" (+{delta_subs:,} आज)" if delta_subs > 0 else ""
+
+    ai_notes = ai.get("channel_notes") or {}
+
+    # SECTION 1: HEADER & EMPIRE OVERVIEW
     lines = [
-        f"👑 YOUTUBE EMPIRE — {date_str}",
-        f"Total Views: {total_views:,}{growth_txt} | Total Subs: {total_subs:,}",
-        f"Aaj Upload Zalele Channels: {active_count} / {len(metrics)}",
+        "👑 <b>YOUTUBE EMPIRE</b>",
+        "<b>DAILY PERFORMANCE REPORT</b>",
+        f"📅 Date: {esc(date_str)}",
+        DIVIDER,
+        "📊 <b>1. EMPIRE OVERVIEW</b>",
+        f"• Total Channels: <b>{len(metrics)}</b>",
+        f"• Total Views: <b>{total_views:,}</b>{esc(v_growth)}",
+        f"• Total Subscribers: <b>{total_subs:,}</b>{esc(s_growth)}",
+        f"• Upload Completed: <b>{len(completed)}/{len(metrics)}</b>",
+        f"• Upload Pending: <b>{len(pending)}</b>",
+        f"• Best Performing: <b>{esc(top_ch['name'] if top_ch else 'N/A')}</b>",
         "",
-        "📺 6 CHANNELS CHI STHITI:",
+        f"<i>Overall Status: {len(completed)} Channels Updated | {len(pending)} Needs Attention</i>",
+        DIVIDER,
+        "📺 <b>2. INDIVIDUAL CHANNEL REPORT</b>",
     ]
 
+    # SECTION 2: INDIVIDUAL CHANNEL CARDS
     for idx, m in enumerate(metrics, 1):
-        if m["status"] != "OK":
-            lines.append(f"\n❌ {idx}. {m['name']} — ERROR\n   Karan: {m.get('problem', 'Check logs')}")
-            continue
+        is_top = top_ch is not None and m["name"] == top_ch["name"]
+        icon = "🔥" if is_top else m["emoji"]
 
-        if not m.get("ok_today"):
-            lines.append(
-                f"\n⚠️ {idx}. {m['name']} — UPLOAD ZALA NAHI\n"
-                f"   Karan: {m['problem']} | Subs: {m['subs']}"
-            )
-            continue
+        if not m["upload_ok"]:
+            status_badge = "⚠️ ACTION REQUIRED"
+            upload_str = "NOT COMPLETED"
+            new_v_str = "N/A"
+            tot_v_str = f"{m['total_views']:,}" if m["api_ok"] else "N/A"
+            analysis_icon = "🔴"
+        elif is_top:
+            status_badge = "TOP PERFORMER"
+            upload_str = "Completed"
+            new_v_str = f"{m['latest_views']:,}"
+            tot_v_str = f"{m['total_views']:,}" + (" (Sync Lag)" if m["sync_lag"] else "")
+            analysis_icon = "📈"
+        elif m["latest_views"] <= 10:
+            status_badge = "NEEDS GROWTH"
+            upload_str = "Completed"
+            new_v_str = f"{m['latest_views']:,}"
+            tot_v_str = f"{m['total_views']:,}" + (" (Sync Lag)" if m["sync_lag"] else "")
+            analysis_icon = "📈"
+        else:
+            status_badge = "ACTIVE"
+            upload_str = "Completed"
+            new_v_str = f"{m['latest_views']:,}"
+            tot_v_str = f"{m['total_views']:,}" + (" (Sync Lag)" if m["sync_lag"] else "")
+            analysis_icon = "📈"
 
-        is_top = idx == 1 and m["latest_views"] > 0
-        icon = "🔥" if is_top else "✅"
-        top_badge = " — TOP!" if is_top else ""
-        lines.append(
-            f"\n{icon} {idx}. {m['name']}{top_badge}\n"
-            f"   Navin Video: {m['latest_views']:,} views | Total: {m['total_views']:,} | Subs: {m['subs']}"
+        note = str(ai_notes.get(m["name"]) or "").strip() or _fallback_channel_note(
+            m, is_top, best_subs_ch["name"] if best_subs_ch else ""
         )
 
-    lines.extend(["", "💡 AAJCHA SALLA:", advice])
+        lines.append("")
+        lines.append(f"{icon} <b>{idx:02d}. {esc(m['name'])}</b>")
+        lines.append(f"Status: <b>{esc(status_badge)}</b>")
+        lines.append(f"• New Video Views: {esc(new_v_str)}")
+        lines.append(f"• Total Channel Views: {esc(tot_v_str)}")
+        lines.append(f"• Subscribers: {m['subs']:,}")
+        lines.append(f"• Upload Status: {esc(upload_str)}")
+        if m["problem"]:
+            lines.append(f"• Problem: {esc(m['problem'])}")
+        lines.append(f"{analysis_icon} Analysis: {esc(note)}")
+
+    # SECTION 3: TODAY'S PERFORMANCE RANKING
+    lines.extend(["", DIVIDER, "🏆 <b>3. TODAY'S PERFORMANCE RANKING</b>"])
+    medals = {1: "🥇", 2: "🥈", 3: "🥉"}
+    for idx, m in enumerate(metrics, 1):
+        prefix = medals.get(idx, f"{idx}.")
+        score = f"{m['latest_views']:,} Views" if m["upload_ok"] else "Not Uploaded"
+        lines.append(f"{prefix} <b>{esc(m['name'])}</b> — {esc(score)}")
+
+    # SECTION 4: PROBLEM & ALERT CENTER
+    high_pri = [m for m in metrics if not m["upload_ok"]]
+    watch_list = [m for m in metrics if m["upload_ok"] and (m["latest_views"] <= 10 or m["sync_lag"])]
+    green_list = [m for m in metrics if m["upload_ok"] and m not in watch_list]
+
+    lines.extend(["", DIVIDER, "🚨 <b>4. PROBLEM & ALERT CENTER</b>"])
+    lines.append("\n🔴 <b>HIGH PRIORITY</b>")
+    if high_pri:
+        for m in high_pri:
+            lines.append(f"• <b>{esc(m['name'])}</b>: {esc(m['problem'])}")
+    else:
+        lines.append("• कोणताही मोठा प्रॉब्लेम नाही!")
+
+    if watch_list:
+        lines.append("\n🟡 <b>WATCH / DATA CHECK</b>")
+        for m in watch_list:
+            if m["latest_views"] <= 10:
+                lines.append(f"• <b>{esc(m['name'])}</b>: नवीन व्हिडिओला अजून कमी Views आहेत ({m['latest_views']}).")
+            else:
+                lines.append(f"• <b>{esc(m['name'])}</b>: Total Views YouTube Sync Lag मुळे कमी दिसत आहेत (काळजी नको).")
+
+    lines.append("\n🟢 <b>NO IMMEDIATE ACTION</b>")
+    if green_list:
+        for m in green_list:
+            lines.append(f"• {esc(m['name'])}")
+    else:
+        lines.append("• सध्या सर्व चॅनेल्स मॉनिटरिंगवर आहेत.")
+
+    # SECTION 5: TOMORROW'S ACTION PLAN
+    lines.extend(["", DIVIDER, "🎯 <b>5. TOMORROW'S ACTION PLAN</b>"])
+    ai_plan = ai.get("action_plan") if isinstance(ai.get("action_plan"), list) else []
+    if ai_plan:
+        for i, step in enumerate(ai_plan[:5], 1):
+            lines.append(f"{i}. {esc(step)}")
+    else:
+        plan = []
+        for m in high_pri:
+            plan.append(f"{m['name']} चा उद्या {m['schedule_ist']} चा Upload तपासा / Public करा.")
+        for m in watch_list[:2]:
+            plan.append(f"{m['name']} चा पुढील २४ तासांचा Performance तपासा.")
+        if top_ch:
+            plan.append(f"{top_ch['name']} ची आजची चांगली कामगिरी कायम ठेवा (यात काही बदल करू नका).")
+        plan.append("बाकी सर्व Channels चे नियमित ऑटो-अपलोड सुरू ठेवा.")
+        for i, step in enumerate(plan[:5], 1):
+            lines.append(f"{i}. {esc(step)}")
+
+    # SECTION 6: FINAL EMPIRE SUMMARY
+    lines.extend(["", DIVIDER, "👑 <b>6. FINAL EMPIRE SUMMARY</b>", "<b>आज काय झालं?</b>"])
+    lines.append(f"• {len(metrics)} पैकी {len(completed)} Channels चे Upload पूर्ण झाले.")
+    if top_ch:
+        lines.append(f"• {esc(top_ch['name'])} ने {top_ch['latest_views']:,} Views मिळवून पहिला क्रमांक मिळवला.")
+    if best_total_ch and best_total_ch["total_views"] > 0:
+        lines.append(f"• {esc(best_total_ch['name'])} चे Total Views सर्वाधिक ({best_total_ch['total_views']:,}) आहेत.")
+    if best_subs_ch and best_subs_ch["subs"] > 0:
+        lines.append(f"• {esc(best_subs_ch['name'])} कडे सर्वाधिक Subscribers ({best_subs_ch['subs']:,}) आहेत.")
+    if high_pri:
+        names = ", ".join(m["name"] for m in high_pri)
+        lines.append(f"• {esc(names)} चा आजचा Upload अपूर्ण आहे.")
+
+    decision = str(ai.get("main_decision") or "").strip()
+    if not decision:
+        if high_pri:
+            names = ", ".join(m["name"] for m in high_pri)
+            decision = f"उद्या सर्वप्रथम {names} चा Upload तपासा. बाकी Channels चे काम नियमित सुरू ठेवा."
+        else:
+            decision = "सर्व ६ Channels सुरळीत चालू आहेत — उद्या कोणत्याही सेटिंगला हात लावू नका!"
+
+    lines.extend([
+        "",
+        "<b>मुख्य निर्णय:</b>",
+        esc(decision),
+        "",
+        f"<b>REPORT STATUS: {len(completed)}/{len(metrics)} CHANNELS COMPLETED</b>",
+    ])
+
     return "\n".join(lines)
 
 
-def send_telegram(text: str) -> None:
+def send_telegram_html(text: str) -> None:
     token = os.getenv("TELEGRAM_BOT_TOKEN", "").strip()
     chat_id = os.getenv("TELEGRAM_CHAT_ID", "").strip()
     if not token or not chat_id:
         print("[WARN] Telegram secrets missing.")
         return
-    chunks = [text[i : i + 3900] for i in range(0, len(text), 3900)]
-    for chunk in chunks:
-        requests.post(
+
+    # Smart section-aware chunking under Telegram's 4096-char limit
+    sections = text.split(f"\n{DIVIDER}\n")
+    chunks: list[str] = []
+    current = ""
+    for sec in sections:
+        candidate = f"{current}\n{DIVIDER}\n{sec}" if current else sec
+        if len(candidate) <= 3800:
+            current = candidate
+        else:
+            if current:
+                chunks.append(current)
+            current = sec
+    if current:
+        chunks.append(current)
+
+    for idx, chunk in enumerate(chunks, 1):
+        r = requests.post(
             f"https://api.telegram.org/bot{token}/sendMessage",
-            json={"chat_id": chat_id, "text": chunk, "disable_web_page_preview": True},
+            json={
+                "chat_id": chat_id,
+                "text": chunk,
+                "parse_mode": "HTML",
+                "disable_web_page_preview": True,
+            },
             timeout=20,
         )
+        if r.status_code != 200:
+            print(f"[ERROR] Telegram chunk {idx} failed: {r.status_code} {r.text}")
+        else:
+            print(f"[OK] Telegram chunk {idx}/{len(chunks)} sent ({len(chunk)} chars).")
 
 
 def main() -> int:
@@ -358,7 +576,7 @@ def main() -> int:
     client_secret = os.getenv("YOUTUBE_CLIENT_SECRET", "").strip()
     dry_run = os.getenv("DRY_RUN", "false").lower() == "true"
     now_ist = datetime.now(IST)
-    date_str = now_ist.strftime("%d %b %Y")
+    date_str = now_ist.strftime("%d %B %Y")
 
     if not client_id or not client_secret:
         print("[ERROR] YOUTUBE_CLIENT_ID or YOUTUBE_CLIENT_SECRET missing!")
@@ -368,28 +586,30 @@ def main() -> int:
     prev_channels = history["snapshots"][-1].get("channels", {}) if history.get("snapshots") else {}
 
     metrics = collect_empire_metrics(client_id, client_secret, prev_channels)
-    advice = generate_simple_advice(metrics)
-    report_text = format_simple_report(metrics, advice, date_str)
+    ai_insights = generate_marathi_ai_insights(metrics)
+    report_html = build_executive_report(metrics, ai_insights, date_str)
 
-    print("\n" + "=" * 50)
-    print(report_text)
-    print("=" * 50 + "\n")
+    print("\n" + "=" * 60)
+    print(report_html)
+    print("=" * 60 + "\n")
 
     if dry_run:
+        print("[DRY RUN] Skipping Telegram send and history save.")
         return 0
 
-    send_telegram(report_text)
+    send_telegram_html(report_html)
     history.setdefault("snapshots", []).append(
         {
             "timestamp_ist": now_ist.isoformat(),
             "channels": {
-                m["name"]: {"subs": m.get("subs", 0), "total_views": m.get("total_views", 0)}
+                m["name"]: {"subs": m["subs"], "total_views": m["total_views"]}
                 for m in metrics
-                if m["status"] == "OK"
+                if m["api_ok"]
             },
         }
     )
     save_history(history)
+    print("[OK] Snapshot saved to data/empire_history.json")
     return 0
 
 
