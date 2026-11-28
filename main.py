@@ -56,6 +56,9 @@ CHANNELS = [
     },
 ]
 
+GEMINI_MODELS = ("gemini-3.8-flash", "gemini-2.5-flash", "gemini-2.5-flash-lite", "gemini-2.5-pro")
+GROQ_MODELS = ("openai/gpt-oss-120b", "openai/gpt-oss-20b", "qwen/qwen3.8-27b", "llama-3.3-70b-versatile")
+
 
 def load_history() -> dict:
     if HISTORY_PATH.exists():
@@ -268,64 +271,115 @@ def collect_empire_metrics(client_id: str, client_secret: str, prev_channels: di
     return report
 
 
+def _compact_metrics_for_llm(metrics: list[dict]) -> list[dict]:
+    compact = []
+    for m in metrics:
+        if m["status"] != "OK":
+            compact.append({"name": m["name"], "status": "ERROR", "error": m.get("error", "")[:120]})
+            continue
+        lv = m.get("latest_video") or {}
+        compact.append(
+            {
+                "name": m["name"],
+                "niche": m["niche"],
+                "views": m["total_views"],
+                "delta_24h": m["delta_views_24h"],
+                "subs": m["subs"],
+                "health": m["upload_health"],
+                "latest": {"title": lv.get("title", "")[:55], "views": lv.get("views", 0), "privacy": lv.get("privacy", "")},
+            }
+        )
+    return compact
+
+
 def generate_ceo_analysis(metrics: list[dict]) -> str:
     gemini_key = os.getenv("GEMINI_API_KEY", "").strip()
     groq_key = os.getenv("GROQ_API_KEY", "").strip()
+    compact_json = json.dumps(_compact_metrics_for_llm(metrics), indent=2)
 
     prompt = (
         "You are the Master Empire CEO AI managing Pancham's 6 autonomous USA/Global YouTube Shorts channels. "
-        "Review today's JSON metrics below and write a crisp, practical, no-fluff CEO brief in simple Hinglish/Marathi-English "
-        "(under 1,200 characters) with EXACTLY 4 short sections:\n"
+        "Review today's compact metrics JSON below and write a crisp, practical, no-fluff CEO brief in simple Hinglish/English "
+        "(under 1,100 characters) with EXACTLY 4 short sections:\n"
         "1. WINNER OF THE DAY: Which channel/video performed best & why.\n"
-        "2. ALERTS / PROBLEMS: Any missed uploads (>26h), stuck unlisted videos, token errors, or flat channels.\n"
+        "2. ALERTS / PROBLEMS: Any missed uploads (>26h), stuck private/unlisted videos, errors, or flat channels.\n"
         "3. DO TOMORROW (1-2 actions): Concrete, specific change to improve views/retention.\n"
         "4. DO NOT TOUCH: What is working well and should stay untouched.\n\n"
-        f"METRICS JSON:\n{json.dumps(metrics, indent=2)}"
+        f"METRICS JSON:\n{compact_json}"
     )
 
+    errors = []
+
     if gemini_key:
-        for model in ["gemini-2.5-flash", "gemini-2.0-flash"]:
+        for model in GEMINI_MODELS:
             try:
                 url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent?key={gemini_key}"
-                payload = {"contents": [{"parts": [{"text": prompt}]}]}
+                payload = {
+                    "contents": [{"role": "user", "parts": [{"text": prompt}]}],
+                    "generationConfig": {"temperature": 0.4, "maxOutputTokens": 600},
+                }
                 r = requests.post(url, json=payload, timeout=30)
                 if r.status_code == 200:
                     data = r.json()
-                    text = (
-                        data.get("candidates", [{}])[0]
-                        .get("content", {})
-                        .get("parts", [{}])[0]
-                        .get("text", "")
-                        .strip()
-                    )
+                    parts = (data.get("candidates") or [{}])[0].get("content", {}).get("parts") or []
+                    text = "".join(str(p.get("text", "")) for p in parts).strip()
                     if text:
+                        print(f"[OK] CEO Analysis generated via Gemini ({model})")
                         return text
+                else:
+                    msg = f"Gemini:{model} HTTP {r.status_code}"
+                    print(f"[WARN] {msg}: {r.text[:160]}")
+                    errors.append(msg)
             except Exception as e:
-                print(f"[WARN] Gemini {model} failed: {e}")
+                print(f"[WARN] Gemini:{model} exception: {e}")
+                errors.append(f"Gemini:{model} err")
 
     if groq_key:
-        try:
-            r = requests.post(
-                "https://api.groq.com/openai/v1/chat/completions",
-                headers={
-                    "Authorization": f"Bearer {groq_key}",
-                    "Content-Type": "application/json",
-                },
-                json={
-                    "model": "llama-3.3-70b-versatile",
-                    "messages": [{"role": "user", "content": prompt}],
-                    "temperature": 0.4,
-                },
-                timeout=30,
-            )
-            if r.status_code == 200:
-                text = r.json()["choices"][0]["message"]["content"].strip()
-                if text:
-                    return text
-        except Exception as e:
-            print(f"[WARN] Groq failed: {e}")
+        for model in GROQ_MODELS:
+            try:
+                r = requests.post(
+                    "https://api.groq.com/openai/v1/chat/completions",
+                    headers={
+                        "Authorization": f"Bearer {groq_key}",
+                        "Content-Type": "application/json",
+                    },
+                    json={
+                        "model": model,
+                        "messages": [{"role": "user", "content": prompt}],
+                        "temperature": 0.4,
+                        "max_tokens": 600,
+                    },
+                    timeout=30,
+                )
+                if r.status_code == 200:
+                    text = r.json()["choices"][0]["message"]["content"].strip()
+                    if text:
+                        print(f"[OK] CEO Analysis generated via Groq ({model})")
+                        return text
+                else:
+                    msg = f"Groq:{model} HTTP {r.status_code}"
+                    print(f"[WARN] {msg}: {r.text[:160]}")
+                    errors.append(msg)
+            except Exception as e:
+                print(f"[WARN] Groq:{model} exception: {e}")
+                errors.append(f"Groq:{model} err")
 
-    return "AI CEO analysis skipped (check MINI_API_KEY or GROQ_API_KEY secret)."
+    # Deterministic fallback summary if both LLM APIs are temporarily unavailable
+    ok_list = [m for m in metrics if m["status"] == "OK"]
+    best = max(ok_list, key=lambda x: (x.get("latest_video") or {}).get("views", 0)) if ok_list else None
+    issues = [f"{m['name']} ({m.get('upload_health') or m.get('error')})" for m in metrics if m.get("upload_health") != "OK"]
+    best_line = (
+        f"{best['name']} — \"{(best.get('latest_video') or {}).get('title', '')[:40]}\" ({(best.get('latest_video') or {}).get('views', 0):,}v)"
+        if best
+        else "N/A"
+    )
+    issue_line = ", ".join(issues) if issues else "All 6 channels healthy!"
+    err_hint = f" ({', '.join(errors[:2])})" if errors else ""
+    return (
+        f"1. WINNER: {best_line}\n"
+        f"2. ALERTS: {issue_line}\n"
+        f"3. NOTE: LLM fallback mode{err_hint} — check MINI_API_KEY / GROQ_API_KEY in Actions logs."
+    )
 
 
 def format_telegram_report(metrics: list[dict], ceo_notes: str, date_str: str) -> str:
