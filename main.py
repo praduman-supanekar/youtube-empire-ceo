@@ -12,12 +12,13 @@ YT_BASE = "https://www.googleapis.com/youtube/v3"
 OAUTH_TOKEN_URL = "https://oauth2.googleapis.com/token"
 
 CHANNELS = [
-    {"name": "PanchamDocs", "emoji": "📚", "token_env": "YT_TOKEN_DOCS", "schedule_ist": "6:15 PM"},
-    {"name": "DoggoLogic", "emoji": "🐶", "token_env": "YT_TOKEN_DOGGO", "schedule_ist": "6:45 PM"},
-    {"name": "MidnightPOV", "emoji": "🌙", "token_env": "YT_TOKEN_POV", "schedule_ist": "7:15 PM"},
-    {"name": "ThePancham", "emoji": "🎯", "token_env": "YT_TOKEN_HORROR", "schedule_ist": "8:00 PM"},
-    {"name": "Inside & Beyond", "emoji": "🌍", "token_env": "YT_TOKEN_SCIENCE", "schedule_ist": "8:30 PM"},
-    {"name": "FlickMind", "emoji": "🎬", "token_env": "YT_TOKEN_FLICKMIND", "schedule_ist": "9:00 PM"},
+    {"name": "PanchamDocs", "emoji": "📚", "token_env": "YT_TOKEN_DOCS", "schedule_ist": "6:15 PM", "max_hours": 26.0},
+    {"name": "DoggoLogic", "emoji": "🐶", "token_env": "YT_TOKEN_DOGGO", "schedule_ist": "6:45 PM", "max_hours": 26.0},
+    {"name": "MidnightPOV", "emoji": "🌙", "token_env": "YT_TOKEN_POV", "schedule_ist": "7:15 PM", "max_hours": 26.0},
+    {"name": "ThePancham", "emoji": "🎯", "token_env": "YT_TOKEN_HORROR", "schedule_ist": "8:00 PM", "max_hours": 26.0},
+    {"name": "Inside & Beyond", "emoji": "🌍", "token_env": "YT_TOKEN_SCIENCE", "schedule_ist": "8:30 PM", "max_hours": 26.0},
+    {"name": "FlickMind", "emoji": "🎬", "token_env": "YT_TOKEN_FLICKMIND", "schedule_ist": "9:00 PM", "max_hours": 26.0},
+    {"name": "Roughly Smart", "emoji": "💡", "token_env": "YT_TOKEN_ROUGHLY", "schedule_ist": "Wed & Sun 11:00 AM", "max_hours": 108.0},
 ]
 
 GEMINI_MODELS = ("gemini-3.8-flash", "gemini-2.5-flash", "gemini-2.5-flash-lite", "gemini-2.5-pro")
@@ -205,7 +206,7 @@ def collect_empire_metrics(client_id: str, client_secret: str, prev_channels: di
             priv = str(latest_video.get("privacy", "private")).upper()
             problem = f"व्हिडिओ अजून {priv} आहे (Public नाही)."
             latest_views = -1
-        elif hours_ago is not None and hours_ago <= 26.0:
+        elif hours_ago is not None and hours_ago <= float(ch.get("max_hours", 26.0)):
             upload_ok = True
             problem = ""
             latest_views = latest_video.get("views", 0)
@@ -280,7 +281,7 @@ def generate_marathi_ai_insights(metrics: list[dict]) -> dict:
     ]
 
     prompt = (
-        "तू पंचमचा YouTube Empire CEO आहेस. खालील 6 YouTube Shorts चॅनेल्सच्या डेटावरून "
+        "तू पंचमचा YouTube Empire CEO आहेस. खालील 7 YouTube चॅनेल्सच्या (6 Shorts + 1 Long-Form Roughly Smart) डेटावरून "
         "एकदम सोप्या, स्पष्ट देवनागरी मराठीत (Devanagari Marathi) JSON उत्तर दे.\n"
         "नियम:\n"
         "- प्रत्येक चॅनेलसाठी 1 छोटी स्पष्ट ओळ `channel_notes` मध्ये लिही.\n"
@@ -289,7 +290,7 @@ def generate_marathi_ai_insights(metrics: list[dict]) -> dict:
         "- जर `sync_lag: true` असेल तर सांग की नवीन चॅनेलवर YouTube Total Views अपडेट व्हायला 24-48 तास लागतात (काळजी नको).\n\n"
         "फक्त वैध JSON परत कर:\n"
         "{\n"
-        '  "channel_notes": {"PanchamDocs": "...", "DoggoLogic": "...", "MidnightPOV": "...", "ThePancham": "...", "Inside & Beyond": "...", "FlickMind": "..."},\n'
+        '  "channel_notes": {"PanchamDocs": "...", "DoggoLogic": "...", "MidnightPOV": "...", "ThePancham": "...", "Inside & Beyond": "...", "FlickMind": "...", "Roughly Smart": "..."},\n'
         '  "action_plan": ["...", "...", "..."],\n'
         '  "main_decision": "..."\n'
         "}\n\n"
