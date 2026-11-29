@@ -45,6 +45,7 @@ jobs:
           YT_TOKEN_HORROR: ${{ secrets.YT_TOKEN_HORROR }}
           YT_TOKEN_SCIENCE: ${{ secrets.YT_TOKEN_SCIENCE }}
           YT_TOKEN_FLICKMIND: ${{ secrets.YT_TOKEN_FLICKMIND }}
+          YT_TOKEN_ROUGHLY: ${{ secrets.YT_TOKEN_ROUGHLY }}
           DRY_RUN: ${{ github.event.inputs.dry_run || 'false' }}
         run: python main.py
 
