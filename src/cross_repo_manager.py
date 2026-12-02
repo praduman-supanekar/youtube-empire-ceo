@@ -1,7 +1,5 @@
-"""Master Empire CEO Bot v4.0 — Cross-Repo Auto-Directives & 2-Level Safe Auto-Healer.
-1. Pushes data-driven config/ceo_directives.json (Hit remix hooks + Flop avoid lessons) into each connected repo.
-2. Level 1 Auto-Healer: Automatically triggers rerun-failed-jobs on transient GitHub Actions failures (<24h, max 1 retry).
-3. Level 2 Safety Guard: Flags repeated/code failures in Telegram report without risking blind commits to main."""
+"""Master Empire CEO v5.0 (Stage 1) — Governed Cross-Repo Auto-Directives & Safe Auto-Healer.
+Respects Emergency Stop, Feature Flags, 4-Level Permission Policy, Idempotency Keys, and Decision Journal."""
 
 from __future__ import annotations
 
@@ -12,6 +10,15 @@ from datetime import datetime, timezone
 from typing import Any
 
 import requests
+
+from src.decision_engine import compute_confidence, has_executed, record_decision
+from src.security_guard import (
+    get_feature_flags,
+    is_action_permitted,
+    is_emergency_stopped,
+    redact_secrets,
+    sanitize_untrusted_text,
+)
 
 REPO_MAP: dict[str, tuple[str, str]] = {
     "PanchamDocs":     ("panchamsupanekar/daily-shorts-bot", "GH_PAT_PANCHAMSUPANEKAR"),
@@ -29,12 +36,12 @@ def _gh_headers(token: str) -> dict[str, str]:
     return {
         "Authorization": f"Bearer {token}",
         "Accept": "application/vnd.github+json",
-        "User-Agent": "YouTube-Empire-CEO-v4",
+        "User-Agent": "YouTube-Empire-CEO-v5-Stage1",
     }
 
 
-def _check_and_heal_latest_run(repo: str, token: str, dry_run: bool = False) -> str:
-    """Level 1 Auto-Healer: Rerun failed jobs once if the latest workflow failed within 24h."""
+def _check_and_heal_latest_run(name: str, repo: str, token: str, dry_run: bool = False) -> str:
+    flags = get_feature_flags()
     try:
         r = requests.get(
             f"https://api.github.com/repos/{repo}/actions/runs?per_page=1",
@@ -57,7 +64,17 @@ def _check_and_heal_latest_run(repo: str, token: str, dry_run: bool = False) -> 
             return "Healthy ✅"
         if conclusion in ("failure", "timed_out"):
             if attempt >= 2:
+                record_decision(
+                    channel=name, trigger="nightly_health", problem=f"Run #{run_id} failed attempt {attempt}",
+                    chosen_action="escalate_to_owner", permission_level="LEVEL_1_AUTONOMOUS",
+                    confidence=0.92, reason="Repeat failure — blind retry stopped", result="Escalated", dry_run=dry_run
+                )
                 return f"⚠️ Repeat Fail (Attempt {attempt}) — Code check needed!"
+            if not flags.get("auto_retry_enabled", True) or not is_action_permitted("safe_transient_retry"):
+                return f"⏸️ Retry paused by policy (run #{run_id})"
+            idem_key = f"retry:{repo}:{run_id}"
+            if has_executed(idem_key):
+                return f"ℹ️ Already retried run #{run_id}"
             if dry_run:
                 return f"[DRY] Would auto-retry run #{run_id}"
             rr = requests.post(
@@ -65,16 +82,37 @@ def _check_and_heal_latest_run(repo: str, token: str, dry_run: bool = False) -> 
                 headers=_gh_headers(token),
                 timeout=20,
             )
-            if rr.status_code in (201, 202, 204):
-                return f"🔄 Auto-Retried failed run #{run_id}"
-            return f"⚠️ Retry HTTP {rr.status_code}"
+            res_msg = f"🔄 Auto-Retried failed run #{run_id}" if rr.status_code in (201, 202, 204) else f"⚠️ Retry HTTP {rr.status_code}"
+            record_decision(
+                channel=name, trigger="nightly_health", problem=f"Run #{run_id} {conclusion} on attempt 1",
+                chosen_action="safe_transient_retry", permission_level="LEVEL_1_AUTONOMOUS",
+                confidence=0.80, reason="Single safe retry permitted by policy", result=res_msg,
+                idempotency_key=idem_key, dry_run=dry_run
+            )
+            return res_msg
         return f"Status: {conclusion}"
     except Exception as exc:
-        return f"Check error: {str(exc)[:50]}"
+        return f"Check error: {redact_secrets(str(exc))[:50]}"
 
 
-def _push_ceo_directives(repo: str, token: str, metric: dict[str, Any], dry_run: bool = False) -> str:
-    """Commit data-driven config/ceo_directives.json into channel repo (0% code-crash risk)."""
+def _push_ceo_directives(name: str, repo: str, token: str, metric: dict[str, Any], dry_run: bool = False) -> str:
+    flags = get_feature_flags()
+    if not flags.get("auto_directives_enabled", True) or not is_action_permitted("update_ceo_directives"):
+        return "Directives paused by policy"
+
+    conf, conf_reason = compute_confidence(
+        bool(metric.get("api_ok", True)),
+        bool(metric.get("sync_lag", False)),
+        int(metric.get("video_count") or 0),
+    )
+    if conf < 0.35:
+        return f"Directives deferred (low confidence {conf}: {conf_reason})"
+
+    today_key = datetime.now(timezone.utc).strftime("%Y-%m-%d")
+    idem_key = f"directives:{repo}:{today_key}"
+    if not dry_run and has_executed(idem_key):
+        return "Directives already synced today"
+
     path = "config/ceo_directives.json"
     url = f"https://api.github.com/repos/{repo}/contents/{path}"
     headers = _gh_headers(token)
@@ -93,7 +131,7 @@ def _push_ceo_directives(repo: str, token: str, metric: dict[str, Any], dry_run:
 
     latest_views = int(metric.get("latest_views") or 0)
     avg_views = max(1.0, float(metric.get("total_views") or 0) / max(1, int(metric.get("video_count") or 1)))
-    latest_title = str(metric.get("latest_title") or "").strip()
+    latest_title = sanitize_untrusted_text(metric.get("latest_title") or "", max_len=120)
 
     winner_hooks = list(existing_data.get("winner_hooks") or [])
     avoid_lessons = list(existing_data.get("avoid_lessons") or [])
@@ -103,15 +141,18 @@ def _push_ceo_directives(repo: str, token: str, metric: dict[str, Any], dry_run:
         verdict = "HIT (2x+)"
         if latest_title not in winner_hooks:
             winner_hooks.append(latest_title)
-    elif latest_title and latest_views <= max(5, avg_views * 0.35) and metric.get("uploaded_today"):
+    elif latest_title and latest_views <= max(5, avg_views * 0.35) and metric.get("uploaded_today") and not metric.get("sync_lag"):
         verdict = "LOW (<=0.35x)"
         lesson = f"Avoid slow hook style similar to: {latest_title[:70]}"
         if lesson not in avoid_lessons:
             avoid_lessons.append(lesson)
 
     directives = {
+        "schema_version": "5.0.0-stage1",
         "updated_utc": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
-        "channel": metric.get("name"),
+        "channel": name,
+        "confidence": conf,
+        "confidence_reason": conf_reason,
         "latest_verdict": verdict,
         "latest_views": latest_views,
         "avg_views": round(avg_views, 1),
@@ -125,26 +166,31 @@ def _push_ceo_directives(repo: str, token: str, metric: dict[str, Any], dry_run:
     }
 
     if dry_run:
-        return f"[DRY] Directives ready ({verdict})"
+        return f"[DRY] Directives ready ({verdict}, conf={conf})"
 
     try:
         content_b64 = base64.b64encode(json.dumps(directives, indent=2).encode("utf-8")).decode("ascii")
         body: dict[str, Any] = {
-            "message": f"CEO Bot v4.0: update directives ({verdict})",
+            "message": f"CEO v5.0: update directives ({verdict}, conf={conf})",
             "content": content_b64,
         }
         if sha:
             body["sha"] = sha
         put_r = requests.put(url, headers=headers, json=body, timeout=20)
-        if put_r.status_code in (200, 201):
-            return f"Directives synced ({verdict})"
-        return f"Sync HTTP {put_r.status_code}"
+        res_msg = f"Directives synced ({verdict}, conf={conf})" if put_r.status_code in (200, 201) else f"Sync HTTP {put_r.status_code}"
+        record_decision(
+            channel=name, trigger="nightly_directives", problem=f"Latest video verdict={verdict}",
+            chosen_action="update_ceo_directives", permission_level="LEVEL_2_CONTROLLED",
+            confidence=conf, reason=conf_reason, result=res_msg, idempotency_key=idem_key, dry_run=dry_run
+        )
+        return res_msg
     except Exception as exc:
-        return f"Sync error: {str(exc)[:45]}"
+        return f"Sync error: {redact_secrets(str(exc))[:45]}"
 
 
 def run_cross_repo_autopilot(metrics: list[dict[str, Any]], dry_run: bool = False) -> list[str]:
-    """Run Auto-Healer + Directives sync across all channels whose GitHub PAT secret is configured."""
+    if is_emergency_stopped():
+        return ["🛑 <b>EMERGENCY STOP ACTIVE:</b> All cross-repo retries & writes are paused (read-only monitoring active). Send /resume on Telegram to re-enable."]
     lines: list[str] = []
     for m in metrics:
         name = m.get("name", "")
@@ -154,7 +200,7 @@ def run_cross_repo_autopilot(metrics: list[dict[str, Any]], dry_run: bool = Fals
         token = os.getenv(env_key, "").strip()
         if not token:
             continue
-        heal_msg = _check_and_heal_latest_run(repo, token, dry_run=dry_run)
-        dir_msg = _push_ceo_directives(repo, token, m, dry_run=dry_run)
+        heal_msg = _check_and_heal_latest_run(name, repo, token, dry_run=dry_run)
+        dir_msg = _push_ceo_directives(name, repo, token, m, dry_run=dry_run)
         lines.append(f"• <b>{name}:</b> {heal_msg} | {dir_msg}")
     return lines
