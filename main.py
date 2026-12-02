@@ -135,6 +135,8 @@ def collect_empire_metrics(client_id: str, client_secret: str, prev_channels: di
 
     for ch in CHANNELS:
         refresh_token = os.getenv(ch["token_env"], "").strip()
+        if ch.get("optional") and not refresh_token:
+            continue
         if not refresh_token:
             report.append(
                 {
@@ -589,6 +591,13 @@ def main() -> int:
     metrics = collect_empire_metrics(client_id, client_secret, prev_channels)
     ai_insights = generate_marathi_ai_insights(metrics)
     report_html = build_executive_report(metrics, ai_insights, date_str)
+    try:
+        from src.cross_repo_manager import run_cross_repo_autopilot
+        auto_lines = run_cross_repo_autopilot(metrics, dry_run=dry_run)
+        if auto_lines:
+            report_html += '\n━━━━━━━━━━━━━━━━━━\n🤖 <b>7. CEO v4.0 AUTO-HEALER &amp; DIRECTIVES</b>\n' + '\n'.join(auto_lines)
+    except Exception as _ce:
+        print(f'[WARN] Cross-repo autopilot skipped: {_ce}')
 
     print("\n" + "=" * 60)
     print(report_html)
