@@ -1,9 +1,119 @@
 {
-  "schema_version": "5.0.0-stage3",
-  "note": "Public YouTube Data API v3 only — never claims private competitor analytics.",
-  "watch": [
-    {"niche": "Roughly Smart", "handle": "@MaybeSmartAnimation"},
-    {"niche": "PanchamDocs", "handle": "@ZackDFilms"},
-    {"niche": "MidnightPOV", "handle": "@MidnightPOV"}
-  ]
+  "schema_version": "6.0.0-pack3",
+  "note": "Public YouTube Data API v3 only — 8 separate niche opponent groups; never claims private competitor analytics.",
+  "outlier_multiplier_threshold": 2.5,
+  "niches": {
+    "PanchamDocs": {
+      "niche_label": "3D Facts & Visual Explainers",
+      "opponents": [
+        "@ZackDFilms",
+        "@FactFixx",
+        "@RealLifeLore"
+      ],
+      "keywords": [
+        "how does",
+        "what happens if",
+        "hidden truth",
+        "3d explained"
+      ]
+    },
+    "DoggoLogic": {
+      "niche_label": "Funny Dog Banter & Pet POV",
+      "opponents": [
+        "@TuckerBudzyn",
+        "@MayaPolarBear",
+        "@RapidLiquid"
+      ],
+      "keywords": [
+        "dog thoughts",
+        "shiba",
+        "pug logic",
+        "pet banter"
+      ]
+    },
+    "MidnightPOV": {
+      "niche_label": "Late Night Aesthetic & Relatable POV",
+      "opponents": [
+        "@MidnightPOV",
+        "@LofiGirl",
+        "@ChillhopMusic"
+      ],
+      "keywords": [
+        "3am thoughts",
+        "midnight pov",
+        "late night vibe",
+        "alone at 2am"
+      ]
+    },
+    "ThePancham": {
+      "niche_label": "Psychological Horror & Dark Stories",
+      "opponents": [
+        "@MrNightmare",
+        "@BeBusta",
+        "@Chills"
+      ],
+      "keywords": [
+        "true scary story",
+        "2 sentence horror",
+        "creepy twist",
+        "night shift"
+      ]
+    },
+    "Inside & Beyond": {
+      "niche_label": "Space, Physics & Science Mysteries",
+      "opponents": [
+        "@Kurzgesagt",
+        "@Veritasium",
+        "@Ridddle"
+      ],
+      "keywords": [
+        "space mystery",
+        "quantum",
+        "black hole",
+        "deep ocean"
+      ]
+    },
+    "FlickMind": {
+      "niche_label": "Movie Recaps & Plot Twist Breakdowns",
+      "opponents": [
+        "@MysteryRecapped",
+        "@MovieRecaps",
+        "@StoryRecapped"
+      ],
+      "keywords": [
+        "movie recap",
+        "ending explained",
+        "plot twist",
+        "sci-fi thriller"
+      ]
+    },
+    "Roughly Smart": {
+      "niche_label": "Long-Form Smart Animated Explainers",
+      "opponents": [
+        "@MaybeSmartAnimation",
+        "@SamONellaAcademy",
+        "@Brew"
+      ],
+      "keywords": [
+        "why did",
+        "weird history",
+        "smart animation",
+        "explained"
+      ]
+    },
+    "BloxTwist": {
+      "niche_label": "Roblox Cinematic Drama & Twist Stories",
+      "opponents": [
+        "@Flamingo",
+        "@KreekCraft",
+        "@LankyBox"
+      ],
+      "keywords": [
+        "roblox story",
+        "brookhaven twist",
+        "blox drama",
+        "secret ending"
+      ]
+    }
+  }
 }
