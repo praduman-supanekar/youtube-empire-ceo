@@ -1,4 +1,4 @@
-"""Master Empire CEO v5.0 (Stage 1) — Governed Cross-Repo Auto-Directives & Safe Auto-Healer.
+"""Master Empire CEO v6.0 — Governed Cross-Repo Auto-Directives (with 8-Niche Radar Bridge) & Safe Auto-Healer.
 Respects Emergency Stop, Feature Flags, 4-Level Permission Policy, Idempotency Keys, and Decision Journal."""
 
 from __future__ import annotations
@@ -7,6 +7,7 @@ import base64
 import json
 import os
 from datetime import datetime, timezone
+from pathlib import Path
 from typing import Any
 
 import requests
@@ -16,7 +17,6 @@ from src.autonomy_governor import authorize_autonomous_action
 from src.decision_engine import compute_confidence, has_executed, record_decision
 from src.security_guard import (
     get_feature_flags,
-    is_action_permitted,
     is_emergency_stopped,
     redact_secrets,
     sanitize_untrusted_text,
@@ -38,8 +38,27 @@ def _gh_headers(token: str) -> dict[str, str]:
     return {
         "Authorization": f"Bearer {token}",
         "Accept": "application/vnd.github+json",
-        "User-Agent": "YouTube-Empire-CEO-v5-Stage1",
+        "User-Agent": "YouTube-Empire-CEO-v6-RadarBridge",
     }
+
+
+def _load_radar_for_channel(channel_name: str) -> dict[str, Any]:
+    radar_path = Path("data/opportunity_radar.json")
+    if not radar_path.exists():
+        return {}
+    try:
+        data = json.loads(radar_path.read_text(encoding="utf-8"))
+        ch_op = (data.get("channel_opportunities") or {}).get(channel_name) or {}
+        if not ch_op:
+            return {}
+        return {
+            "niche_label": ch_op.get("niche_label", channel_name),
+            "recommended_angle": sanitize_untrusted_text(ch_op.get("recommended_directive_angle", ""), max_len=140),
+            "top_outliers": ch_op.get("top_outliers", [])[:2],
+            "originality_rule": "NEVER copy competitor script or visuals — create a 100% original angle inspired by this niche demand.",
+        }
+    except Exception:
+        return {}
 
 
 def _check_and_heal_latest_run(name: str, repo: str, token: str, dry_run: bool = False) -> str:
@@ -72,7 +91,7 @@ def _check_and_heal_latest_run(name: str, repo: str, token: str, dry_run: bool =
                     confidence=0.92, reason="Repeat failure — blind retry stopped", result="Escalated", dry_run=dry_run
                 )
                 return f"⚠️ Repeat Fail (Attempt {attempt}) — Code check needed!"
-            ok_gov, _ = authorize_autonomous_action(actor='cross_repo_manager', action='safe_transient_retry', target=repo, dry_run=dry_run)
+            ok_gov, _ = authorize_autonomous_action(actor="cross_repo_manager", action="safe_transient_retry", target=repo, dry_run=dry_run)
             if not flags.get("auto_retry_enabled", True) or not ok_gov:
                 return f"⏸️ Retry paused by policy (run #{run_id})"
             idem_key = f"retry:{repo}:{run_id}"
@@ -100,7 +119,7 @@ def _check_and_heal_latest_run(name: str, repo: str, token: str, dry_run: bool =
 
 def _push_ceo_directives(name: str, repo: str, token: str, metric: dict[str, Any], dry_run: bool = False) -> str:
     flags = get_feature_flags()
-    ok_gov, _ = authorize_autonomous_action(actor='cross_repo_manager', action='update_ceo_directives', target=repo, dry_run=dry_run)
+    ok_gov, _ = authorize_autonomous_action(actor="cross_repo_manager", action="update_ceo_directives", target=repo, dry_run=dry_run)
     if not flags.get("auto_directives_enabled", True) or not ok_gov:
         return "Directives paused by policy"
 
@@ -151,8 +170,9 @@ def _push_ceo_directives(name: str, repo: str, token: str, metric: dict[str, Any
         if lesson not in avoid_lessons:
             avoid_lessons.append(lesson)
 
+    radar_op = _load_radar_for_channel(name)
     directives = {
-        "schema_version": "5.0.0-stage1",
+        "schema_version": "6.0.0-radar-bridge",
         "updated_utc": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
         "channel": name,
         "confidence": conf,
@@ -162,6 +182,7 @@ def _push_ceo_directives(name: str, repo: str, token: str, metric: dict[str, Any
         "avg_views": round(avg_views, 1),
         "winner_hooks": winner_hooks[-10:],
         "avoid_lessons": avoid_lessons[-10:],
+        "radar_opportunity": radar_op,
         "phase2_rules": [
             "Open with 0-2.5s Four-S curiosity hook",
             "Trigger visual punch-in at 3.0s and rehook at 20s",
@@ -170,20 +191,20 @@ def _push_ceo_directives(name: str, repo: str, token: str, metric: dict[str, Any
     }
 
     if dry_run:
-        return f"[DRY] Directives ready ({verdict}, conf={conf})"
+        return f"[DRY] Directives + Radar ready ({verdict}, conf={conf})"
 
     try:
-        content_b64 = base64.b64encode(json.dumps(directives, indent=2).encode("utf-8")).decode("ascii")
+        content_b64 = base64.b64encode(json.dumps(directives, indent=2, ensure_ascii=False).encode("utf-8")).decode("ascii")
         body: dict[str, Any] = {
-            "message": f"CEO v5.0: update directives ({verdict}, conf={conf})",
+            "message": f"CEO v6.0: sync directives & niche radar ({verdict}, conf={conf})",
             "content": content_b64,
         }
         if sha:
             body["sha"] = sha
         put_r = requests.put(url, headers=headers, json=body, timeout=20)
-        res_msg = f"Directives synced ({verdict}, conf={conf})" if put_r.status_code in (200, 201) else f"Sync HTTP {put_r.status_code}"
+        res_msg = f"Directives + Radar synced ({verdict}, conf={conf})" if put_r.status_code in (200, 201) else f"Sync HTTP {put_r.status_code}"
         record_decision(
-            channel=name, trigger="nightly_directives", problem=f"Latest video verdict={verdict}",
+            channel=name, trigger="preflight_or_nightly_directives", problem=f"Latest video verdict={verdict}",
             chosen_action="update_ceo_directives", permission_level="LEVEL_2_CONTROLLED",
             confidence=conf, reason=conf_reason, result=res_msg, idempotency_key=idem_key, dry_run=dry_run
         )
