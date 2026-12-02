@@ -46,6 +46,13 @@ jobs:
           YT_TOKEN_SCIENCE: ${{ secrets.YT_TOKEN_SCIENCE }}
           YT_TOKEN_FLICKMIND: ${{ secrets.YT_TOKEN_FLICKMIND }}
           YT_TOKEN_ROUGHLY: ${{ secrets.YT_TOKEN_ROUGHLY }}
+          YT_TOKEN_BLOXTWIST: ${{ secrets.YT_TOKEN_BLOXTWIST }}
+          GH_PAT_PANCHAMSUPANEKAR: ${{ secrets.GH_PAT_PANCHAMSUPANEKAR }}
+          GH_PAT_PANCHAM2008: ${{ secrets.GH_PAT_PANCHAM2008 }}
+          GH_PAT_ACC2: ${{ secrets.GH_PAT_ACC2 }}
+          GH_PAT_ACC3: ${{ secrets.GH_PAT_ACC3 }}
+          GH_PAT_ROUGHLYSMART: ${{ secrets.GH_PAT_ROUGHLYSMART }}
+          GH_PAT_BLOXTWIST: ${{ secrets.GH_PAT_BLOXTWIST }}
           DRY_RUN: ${{ github.event.inputs.dry_run || 'false' }}
         run: python main.py
 
