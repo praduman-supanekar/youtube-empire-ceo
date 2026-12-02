@@ -2,15 +2,13 @@ name: Daily Empire CEO Report
 
 on:
   schedule:
-    # 10:00 PM IST daily (16:30 UTC)
-    - cron: '30 16 * * *'
+    - cron: '30 16 * * *' # Daily 10:00 PM IST
   workflow_dispatch:
     inputs:
       dry_run:
-        description: 'Dry run (true = print report in logs only, no Telegram / no commit)'
+        description: 'Dry run (true = test only, no Telegram/commit)'
         required: false
-        default: false
-        type: boolean
+        default: 'false'
 
 permissions:
   contents: write
@@ -18,9 +16,8 @@ permissions:
 jobs:
   ceo-report:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
     steps:
-      - name: Checkout repo
+      - name: Checkout repository
         uses: actions/checkout@v4
 
       - name: Set up Python
@@ -31,14 +28,18 @@ jobs:
       - name: Install dependencies
         run: pip install -r requirements.txt
 
-      - name: Run Master Empire CEO Bot
+      - name: Run v6.0 Automated Safety & Reliability Tests (29 tests)
+        run: python -m unittest discover -s tests -v
+
+      - name: Run Master Empire CEO Bot v6.0
         env:
-          GEMINI_API_KEY: ${{ secrets.MINI_API_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           YOUTUBE_CLIENT_ID: ${{ secrets.YOUTUBE_CLIENT_ID }}
           YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
+          YT_API_KEY: ${{ secrets.YT_API_KEY }}
           YT_TOKEN_DOCS: ${{ secrets.YT_TOKEN_DOCS }}
           YT_TOKEN_DOGGO: ${{ secrets.YT_TOKEN_DOGGO }}
           YT_TOKEN_POV: ${{ secrets.YT_TOKEN_POV }}
@@ -53,15 +54,14 @@ jobs:
           GH_PAT_ACC3: ${{ secrets.GH_PAT_ACC3 }}
           GH_PAT_ROUGHLYSMART: ${{ secrets.GH_PAT_ROUGHLYSMART }}
           GH_PAT_BLOXTWIST: ${{ secrets.GH_PAT_BLOXTWIST }}
-          YT_API_KEY: ${{ secrets.YT_API_KEY }}
           DRY_RUN: ${{ github.event.inputs.dry_run || 'false' }}
         run: python main.py
 
-      - name: Save daily snapshot history
+      - name: Save daily snapshot, reports & backups
         if: ${{ github.event.inputs.dry_run != 'true' }}
         run: |
           git config user.name "empire-ceo-bot"
           git config user.email "empire-ceo-bot@users.noreply.github.com"
-          git add data/ docs/
-          git diff --staged --quiet || git commit -m "chore: update daily empire snapshot"
+          git add data/ docs/ config/
+          git diff --staged --quiet || git commit -m "chore: update daily empire v6.0 snapshot & reports"
           git push
