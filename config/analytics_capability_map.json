@@ -1,0 +1,262 @@
+{
+  "schema_version": "6.0.0-pack2",
+  "budget_ceiling_inr": 0,
+  "channels": [
+    {
+      "name": "PanchamDocs",
+      "handle": "@PanchamDocs",
+      "repo": "panchamsupanekar/daily-shorts-bot",
+      "pat_env": "GH_PAT_PANCHAMSUPANEKAR",
+      "token_env": "YT_TOKEN_DOCS",
+      "cadence": "daily_shorts",
+      "schedule_ist": "18:15",
+      "max_hours": 26.0,
+      "voice_engine": "edge-tts:en-US-BrianMultilingualNeural",
+      "apis": {
+        "youtube_data_v3": true,
+        "youtube_analytics_v2": false
+      },
+      "available_metrics": [
+        "subs",
+        "total_views",
+        "latest_views",
+        "likes",
+        "comments",
+        "privacy"
+      ],
+      "unavailable_metrics": [
+        "ctr_pct",
+        "avg_view_duration_sec",
+        "rpm_usd"
+      ],
+      "monetization_target": {
+        "subs": 1000,
+        "shorts_views_90d": 10000000
+      }
+    },
+    {
+      "name": "DoggoLogic",
+      "handle": "@doggologictv",
+      "repo": "theuntolditihasofficial-ship-it/doggo-banter-bot",
+      "pat_env": "GH_PAT_ACC2",
+      "token_env": "YT_TOKEN_DOGGO",
+      "cadence": "daily_shorts",
+      "schedule_ist": "18:45",
+      "max_hours": 26.0,
+      "voice_engine": "edge-tts:en-US-AnaNeural+en-US-GuyNeural",
+      "apis": {
+        "youtube_data_v3": true,
+        "youtube_analytics_v2": false
+      },
+      "available_metrics": [
+        "subs",
+        "total_views",
+        "latest_views",
+        "likes",
+        "comments",
+        "privacy"
+      ],
+      "unavailable_metrics": [
+        "ctr_pct",
+        "avg_view_duration_sec",
+        "rpm_usd"
+      ],
+      "monetization_target": {
+        "subs": 1000,
+        "shorts_views_90d": 10000000
+      }
+    },
+    {
+      "name": "MidnightPOV",
+      "handle": "@MidnightPOV",
+      "repo": "theuntolditihasofficial-ship-it/midnight-pov-shorts",
+      "pat_env": "GH_PAT_ACC2",
+      "token_env": "YT_TOKEN_POV",
+      "cadence": "daily_shorts",
+      "schedule_ist": "19:15",
+      "max_hours": 26.0,
+      "voice_engine": "music_only",
+      "apis": {
+        "youtube_data_v3": true,
+        "youtube_analytics_v2": false
+      },
+      "available_metrics": [
+        "subs",
+        "total_views",
+        "latest_views",
+        "likes",
+        "comments",
+        "privacy"
+      ],
+      "unavailable_metrics": [
+        "ctr_pct",
+        "avg_view_duration_sec",
+        "rpm_usd"
+      ],
+      "monetization_target": {
+        "subs": 1000,
+        "shorts_views_90d": 10000000
+      }
+    },
+    {
+      "name": "ThePancham",
+      "handle": "@ThePancham",
+      "repo": "pradumansupanekar/horror-stories-bot",
+      "pat_env": "GH_PAT_ACC3",
+      "token_env": "YT_TOKEN_HORROR",
+      "cadence": "daily_shorts",
+      "schedule_ist": "20:00",
+      "max_hours": 26.0,
+      "voice_engine": "edge-tts:en-US-ChristopherNeural",
+      "apis": {
+        "youtube_data_v3": true,
+        "youtube_analytics_v2": false
+      },
+      "available_metrics": [
+        "subs",
+        "total_views",
+        "latest_views",
+        "likes",
+        "comments",
+        "privacy"
+      ],
+      "unavailable_metrics": [
+        "ctr_pct",
+        "avg_view_duration_sec",
+        "rpm_usd"
+      ],
+      "monetization_target": {
+        "subs": 1000,
+        "shorts_views_90d": 10000000
+      }
+    },
+    {
+      "name": "Inside & Beyond",
+      "handle": "@Inside_And_Beyond_01",
+      "repo": "pradumansupanekar/inside-and-beyond-bot",
+      "pat_env": "GH_PAT_ACC3",
+      "token_env": "YT_TOKEN_SCIENCE",
+      "cadence": "daily_shorts",
+      "schedule_ist": "20:30",
+      "max_hours": 26.0,
+      "voice_engine": "edge-tts:en-US-EricNeural",
+      "apis": {
+        "youtube_data_v3": true,
+        "youtube_analytics_v2": false
+      },
+      "available_metrics": [
+        "subs",
+        "total_views",
+        "latest_views",
+        "likes",
+        "comments",
+        "privacy"
+      ],
+      "unavailable_metrics": [
+        "ctr_pct",
+        "avg_view_duration_sec",
+        "rpm_usd"
+      ],
+      "monetization_target": {
+        "subs": 1000,
+        "shorts_views_90d": 10000000
+      }
+    },
+    {
+      "name": "FlickMind",
+      "handle": "@FlickMindRecaps",
+      "repo": "pancham2008/flickmind-recaps-bot",
+      "pat_env": "GH_PAT_PANCHAM2008",
+      "token_env": "YT_TOKEN_FLICKMIND",
+      "cadence": "daily_shorts",
+      "schedule_ist": "21:00",
+      "max_hours": 26.0,
+      "voice_engine": "edge-tts:en-US-SteffanNeural",
+      "apis": {
+        "youtube_data_v3": true,
+        "youtube_analytics_v2": false
+      },
+      "available_metrics": [
+        "subs",
+        "total_views",
+        "latest_views",
+        "likes",
+        "comments",
+        "privacy"
+      ],
+      "unavailable_metrics": [
+        "ctr_pct",
+        "avg_view_duration_sec",
+        "rpm_usd"
+      ],
+      "monetization_target": {
+        "subs": 1000,
+        "shorts_views_90d": 10000000
+      }
+    },
+    {
+      "name": "Roughly Smart",
+      "handle": "@RoughlySmart",
+      "repo": "roughlysmartyt/roughly-smart-bot",
+      "pat_env": "GH_PAT_ROUGHLYSMART",
+      "token_env": "YT_TOKEN_ROUGHLY",
+      "cadence": "biweekly_longform",
+      "schedule_ist": "Wed/Sun 11:00",
+      "max_hours": 108.0,
+      "voice_engine": "edge-tts:en-US-AndrewMultilingualNeural",
+      "apis": {
+        "youtube_data_v3": true,
+        "youtube_analytics_v2": false
+      },
+      "available_metrics": [
+        "subs",
+        "total_views",
+        "latest_views",
+        "likes",
+        "comments",
+        "privacy"
+      ],
+      "unavailable_metrics": [
+        "ctr_pct",
+        "avg_view_duration_sec",
+        "rpm_usd"
+      ],
+      "monetization_target": {
+        "subs": 1000,
+        "watch_hours_365d": 4000
+      }
+    },
+    {
+      "name": "BloxTwist",
+      "handle": "@BloxTwistStories",
+      "repo": "nannyasupanekar/bloxcine-telegram-youtube-factory",
+      "pat_env": "GH_PAT_BLOXTWIST",
+      "token_env": "YT_TOKEN_BLOXTWIST",
+      "cadence": "on_demand",
+      "schedule_ist": "On-Demand",
+      "max_hours": 72.0,
+      "voice_engine": "edge-tts:multi-character",
+      "apis": {
+        "youtube_data_v3": true,
+        "youtube_analytics_v2": false
+      },
+      "available_metrics": [
+        "subs",
+        "total_views",
+        "latest_views",
+        "likes",
+        "comments",
+        "privacy"
+      ],
+      "unavailable_metrics": [
+        "ctr_pct",
+        "avg_view_duration_sec",
+        "rpm_usd"
+      ],
+      "monetization_target": {
+        "subs": 1000,
+        "shorts_views_90d": 10000000
+      }
+    }
+  ]
+}

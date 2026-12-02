@@ -1,5 +1,5 @@
 {
-  "schema_version": "5.0.0-stage1",
+  "schema_version": "6.0.0-pack2",
   "emergency_stop": false,
   "auto_retry_enabled": true,
   "auto_directives_enabled": true,
@@ -7,5 +7,9 @@
   "secret_redaction_enabled": true,
   "voice_commands_enabled": true,
   "self_coding_pr_enabled": false,
-  "competitor_tracker_enabled": false
+  "competitor_tracker_enabled": false,
+  "canary_rollout_enabled": true,
+  "auto_rollback_enabled": true,
+  "backup_verify_enabled": true,
+  "strict_zero_cost_cfo": true
 }
