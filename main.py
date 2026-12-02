@@ -597,7 +597,11 @@ def main() -> int:
         from src.dashboard_builder import build_empire_dashboard
         ch_mems = update_all_channel_memories(metrics, dry_run=dry_run)
         build_empire_dashboard(metrics, ch_mems, date_str, dry_run=dry_run)
-        print(f'[OK] Updated {len(ch_mems)} isolated channel memories & docs/index.html dashboard.')
+        from src.ceo_audit import save_ceo_audit
+        from src.competitor_intel import run_public_competitor_scan
+        audit_res = save_ceo_audit(metrics, history, dry_run=dry_run)
+        run_public_competitor_scan(dry_run=dry_run)
+        print(f'[OK] Stage 2+3: {len(ch_mems)} memories, docs/index.html, CEO Score {audit_res["ceo_score"]}/100 ({audit_res["grade"]}).')
     except Exception as _me:
         print(f'[WARN] Channel memories/dashboard skipped: {_me}')
     try:
