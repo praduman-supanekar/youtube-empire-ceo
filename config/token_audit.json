@@ -1,0 +1,14 @@
+{
+  "schema_version": "6.0.0-pack1",
+  "note": "Stores secret NAMES, least-privilege scopes, and rotation cadence only. NEVER store secret values here.",
+  "rotation_days_default": 90,
+  "credentials": [
+    {"name": "GH_PAT_PANCHAM2008", "scope": "repo, workflow (Account #1)", "last_rotated": "2026-12-02"},
+    {"name": "GH_PAT_PANCHAMSUPANEKAR", "scope": "repo, workflow (PanchamDocs)", "last_rotated": "2026-12-02"},
+    {"name": "GH_PAT_ACC2", "scope": "repo, workflow (DoggoLogic + MidnightPOV)", "last_rotated": "2026-12-02"},
+    {"name": "GH_PAT_ACC3", "scope": "repo, workflow (ThePancham + InsideAndBeyond)", "last_rotated": "2026-12-02"},
+    {"name": "GH_PAT_ROUGHLYSMART", "scope": "repo, workflow (RoughlySmart)", "last_rotated": "2026-12-02"},
+    {"name": "GH_PAT_BLOXTWIST", "scope": "repo, workflow (BloxTwist)", "last_rotated": "2026-12-02"},
+    {"name": "DASHBOARD_KEY", "scope": "Cloudflare Worker /dashboard owner lock", "last_rotated": "2026-12-02"}
+  ]
+}
