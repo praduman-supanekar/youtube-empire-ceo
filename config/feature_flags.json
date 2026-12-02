@@ -1,0 +1,11 @@
+{
+  "schema_version": "5.0.0-stage1",
+  "emergency_stop": false,
+  "auto_retry_enabled": true,
+  "auto_directives_enabled": true,
+  "decision_journal_enabled": true,
+  "secret_redaction_enabled": true,
+  "voice_commands_enabled": true,
+  "self_coding_pr_enabled": false,
+  "competitor_tracker_enabled": false
+}

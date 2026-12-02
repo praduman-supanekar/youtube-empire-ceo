@@ -1,0 +1,46 @@
+{
+  "schema_version": "5.0.0-stage1",
+  "budget_policy": {
+    "target_cost_inr": 0,
+    "allow_paid_without_owner_approval": false
+  },
+  "permission_levels": {
+    "LEVEL_1_AUTONOMOUS": [
+      "read_analytics",
+      "generate_reports",
+      "health_check",
+      "safe_transient_retry",
+      "record_decision_journal"
+    ],
+    "LEVEL_2_CONTROLLED": [
+      "update_ceo_directives",
+      "create_fix_branch_and_pr",
+      "update_channel_memory"
+    ],
+    "LEVEL_3_OWNER_APPROVAL": [
+      "merge_code_pr",
+      "multi_channel_strategy_change",
+      "add_new_oauth_scope",
+      "enable_new_external_service"
+    ],
+    "LEVEL_4_OWNER_ONLY": [
+      "share_or_rotate_secrets",
+      "delete_channel_or_repo",
+      "paid_subscription",
+      "disable_emergency_stop",
+      "change_owner_identity"
+    ]
+  },
+  "monetization_safety_policy": {
+    "rule_name": "All-5-NO Standard",
+    "required_answers": {
+      "Q1_same_structure_names_only": "NO",
+      "Q2_identical_layout_last_20": "NO",
+      "Q3_identical_visuals_thumbnails": "NO",
+      "Q4_identical_mood_color_grade": "NO",
+      "Q5_shared_voice_or_fixed_sfx": "NO"
+    }
+  },
+  "approval_expiry_hours": 24,
+  "max_retry_attempts_per_run": 1
+}

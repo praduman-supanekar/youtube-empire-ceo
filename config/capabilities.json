@@ -1,0 +1,13 @@
+{
+  "schema_version": "5.0.0-stage1",
+  "apis": {
+    "youtube_data_v3": {"status": "available", "daily_quota": 10000},
+    "youtube_analytics_v2": {"status": "planned_stage2", "note": "Enable in Google Cloud + add yt-analytics.readonly scope"},
+    "github_rest_api": {"status": "available", "auth": "per_account_pat"},
+    "cloudflare_workers": {"status": "available", "daily_free_requests": 100000},
+    "groq_llm_and_whisper": {"status": "available", "models": ["openai/gpt-oss-120b", "qwen/qwen3.8-27b", "whisper-large-v3-turbo"]},
+    "gemini_llm": {"status": "available", "models": ["gemini-3.8-flash"]},
+    "telegram_bot_api": {"status": "available", "mode": "webhook + nightly_report"}
+  },
+  "channels_count": 8
+}
