@@ -593,6 +593,14 @@ def main() -> int:
     ai_insights = generate_marathi_ai_insights(metrics)
     report_html = build_executive_report(metrics, ai_insights, date_str)
     try:
+        from src.channel_managers import update_all_channel_memories
+        from src.dashboard_builder import build_empire_dashboard
+        ch_mems = update_all_channel_memories(metrics, dry_run=dry_run)
+        build_empire_dashboard(metrics, ch_mems, date_str, dry_run=dry_run)
+        print(f'[OK] Updated {len(ch_mems)} isolated channel memories & docs/index.html dashboard.')
+    except Exception as _me:
+        print(f'[WARN] Channel memories/dashboard skipped: {_me}')
+    try:
         from src.cross_repo_manager import run_cross_repo_autopilot
         auto_lines = run_cross_repo_autopilot(metrics, dry_run=dry_run)
         if auto_lines:
