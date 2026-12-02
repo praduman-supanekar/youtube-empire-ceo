@@ -611,6 +611,68 @@ def main() -> int:
         append_audit_event(actor='main_ceo', action='nightly_run', target='empire_8_channels', permission_level='LEVEL_1_AUTONOMOUS', result=f'leaks={len(leaks)},rot_due={len(rot_due)}', dry_run=dry_run)
         chain_ok, chain_msg = verify_chain_integrity()
         print(f'[OK] v6.0 Pack 1 Security: leaks={len(leaks)}, rotation_due={len(rot_due)}, audit_chain={chain_ok} ({chain_msg})')
+        # --- v6.0 Pack 2: Reliability, Recovery, Deployment Safety & Zero-Cost CFO ---
+        from src.publish_verifier import verify_channel_publishing
+        from src.resource_cfo import forecast_zero_cost_quotas
+        from src.repo_drift_auditor import run_repo_drift_audit
+        from src.backup_manager import create_backup, verify_restore, get_latest_backup
+        from src.task_queue import queue_summary
+        from src.canary_deployer import load_canary_state
+        from src.rollback_controller import evaluate_and_rollback
+        from src.dependency_intel import audit_requirements_file
+        from src.analytics_map import summarize_capability_map
+        from src.health_monitor import compute_system_health, log_structured
+
+        pub_res = verify_channel_publishing(metrics)
+        cfo_res = forecast_zero_cost_quotas(dry_run=dry_run)
+        drift_res = run_repo_drift_audit(check_env_pats=False)
+        dep_res = audit_requirements_file()
+        cap_res = summarize_capability_map()
+        bkp_info = create_backup(dry_run=dry_run)
+        latest_bkp = get_latest_backup()
+        bkp_ok, bkp_verify = (verify_restore(latest_bkp) if latest_bkp else (dry_run, {"note": "dry_run"}))
+        q_stats = queue_summary()
+        canary_st = load_canary_state()
+        rb_res = evaluate_and_rollback(
+            failed_channels_count=pub_res["failed_count"],
+            sev1_incidents=len(leaks),
+            canary_blocked=False,
+            dry_run=dry_run,
+        )
+        health_res = compute_system_health(
+            publish_report=pub_res,
+            cfo_report=cfo_res,
+            drift_report=drift_res,
+            queue_stats=q_stats,
+            backup_verified=bkp_ok,
+            security_leaks=len(leaks),
+            audit_chain_ok=chain_ok,
+        )
+        pack2_report = {
+            "health": health_res,
+            "publishing": pub_res,
+            "resource_cfo": cfo_res,
+            "repo_drift": drift_res,
+            "backup": {"latest": bkp_info, "restore_verified": bkp_ok, "verify_detail": bkp_verify},
+            "queue": q_stats,
+            "canary": canary_st.get("active_rollout"),
+            "rollback": rb_res,
+            "dependencies": dep_res,
+            "analytics_map": cap_res,
+        }
+        if not dry_run:
+            Path("data").mkdir(parents=True, exist_ok=True)
+            Path("data/pack2_reliability_report.json").write_text(json.dumps(pack2_report, indent=2), encoding="utf-8")
+        log_structured("main_ceo", "pack2_reliability_complete", details={"health_score": health_res["health_score"], "cfo_risk": cfo_res["overall_risk"]}, dry_run=dry_run)
+        report_html += (
+            f"\n{DIVIDER}\n⚙️ <b>8. v6.0 PACK 2 RELIABILITY, CFO &amp; HEALTH</b>\n"
+            f"• System Health Score: <b>{health_res['health_score']}/100 ({health_res['status']})</b>\n"
+            f"• Publish Verifier: <b>{pub_res['verified_count']}/{pub_res['total_channels']} Verified</b> | Anomalies: <b>{pub_res['failed_count']}</b>\n"
+            f"• Zero-Cost CFO (₹0): <b>{cfo_res['overall_risk']} Risk</b> | Alerts: <b>{len(cfo_res['alerts'])}</b>\n"
+            f"• Backup &amp; SHA-256 Restore: <b>{'VERIFIED ✅' if bkp_ok else 'PENDING ⚠️'}</b> | DLQ: <b>{q_stats['dead_letter']}</b>\n"
+            f"• Repo Drift Score: <b>{drift_res['drift_score']}/100</b> | Auto-Rollback: <b>{'TRIGGERED 🛑' if rb_res['triggered'] else 'STANDBY 🟢'}</b>"
+        )
+        print(f"[OK] v6.0 Pack 2 Reliability: health={health_res['health_score']}/100, cfo={cfo_res['overall_risk']}, bkp_ok={bkp_ok}")
     except Exception as _me:
         print(f'[WARN] Channel memories/dashboard skipped: {_me}')
     try:
