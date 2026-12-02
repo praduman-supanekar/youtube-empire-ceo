@@ -673,6 +673,71 @@ def main() -> int:
             f"• Repo Drift Score: <b>{drift_res['drift_score']}/100</b> | Auto-Rollback: <b>{'TRIGGERED 🛑' if rb_res['triggered'] else 'STANDBY 🟢'}</b>"
         )
         print(f"[OK] v6.0 Pack 2 Reliability: health={health_res['health_score']}/100, cfo={cfo_res['overall_risk']}, bkp_ok={bkp_ok}")
+        # --- v6.0 Pack 3: AI Board, 8-Niche Competitor Opportunity Radar & Intelligence ---
+        from src.opportunity_radar import run_opportunity_radar
+        from src.content_genome import analyze_empire_genome
+        from src.audience_psychology import analyze_audience_psychology
+        from src.fatigue_predictor import predict_audience_fatigue
+        from src.video_autopsy import run_video_autopsy
+        from src.goal_manager import evaluate_empire_goals
+        from src.decision_simulator import simulate_action_scenarios
+        from src.ai_board import convene_ai_board
+        from src.ceo_memory import remember_lesson
+        from src.provider_router import select_healthy_provider
+        from src.revenue_intel import estimate_revenue_readiness
+
+        radar_res = run_opportunity_radar(dry_run=dry_run)
+        genome_res = analyze_empire_genome(metrics)
+        psych_res = analyze_audience_psychology(metrics)
+        fatigue_res = predict_audience_fatigue(metrics, history)
+        autopsy_res = run_video_autopsy(metrics)
+        goals_res = evaluate_empire_goals(metrics)
+        rev_res = estimate_revenue_readiness(metrics)
+        llm_route = select_healthy_provider("llm_text")
+        top_niche = goals_res.get("top_momentum_niche", "DoggoLogic")
+        sim_res = simulate_action_scenarios(
+            channel=top_niche,
+            current_avg_views=autopsy_res.get("empire_avg_latest_views", 100.0),
+            fatigue_risk=fatigue_res.get("channels", {}).get(top_niche, {}).get("fatigue_risk", "LOW"),
+            has_outlier=bool(radar_res.get("hottest_breakouts")),
+        )
+        board_res = convene_ai_board(
+            goals=goals_res,
+            radar=radar_res,
+            fatigue=fatigue_res,
+            cfo=cfo_res,
+            health=health_res,
+            security_leaks=len(leaks),
+        )
+        remember_lesson(
+            channel=top_niche,
+            category="nightly_momentum",
+            lesson=f"Top momentum niche={top_niche}; winning DNA={genome_res['top_winning_archetype']}; board={board_res['resolution']}",
+            dry_run=dry_run,
+        )
+        pack3_report = {
+            "ai_board": board_res,
+            "opportunity_radar": radar_res,
+            "content_genome": genome_res,
+            "audience_psychology": psych_res,
+            "fatigue_predictor": fatigue_res,
+            "video_autopsy": autopsy_res,
+            "goals": goals_res,
+            "simulation": sim_res,
+            "provider_router": llm_route,
+            "revenue_intel": rev_res,
+        }
+        if not dry_run:
+            Path("data/pack3_intelligence_report.json").write_text(json.dumps(pack3_report, indent=2, ensure_ascii=False), encoding="utf-8")
+        report_html += (
+            f"\n{DIVIDER}\n🧠 <b>9. v6.0 PACK 3 AI BOARD, 8-NICHE RADAR &amp; INTELLIGENCE</b>\n"
+            f"• AI Board Resolution: <b>{esc(board_res['resolution'])}</b> ({board_res['seats_count']}/5 seats)\n"
+            f"• Top Momentum Niche: <b>{esc(top_niche)}</b> | Winning DNA: <b>{esc(genome_res['top_winning_archetype'])}</b>\n"
+            f"• 8-Niche Opportunity Radar: <b>{radar_res.get('niches_mapped', 8)} Niches Mapped</b> | Breakouts: <b>{len(radar_res.get('hottest_breakouts', []))}</b>\n"
+            f"• Audience Fatigue Alerts: <b>{fatigue_res['high_risk_count']}</b> | Autopsy Winners: <b>{autopsy_res['winners_count']}</b>\n"
+            f"• Free Provider Router (₹0): <b>{esc(llm_route['selected'])}</b> | YPP Unlocked: <b>{rev_res['ypp_unlocked_count']}/8</b>"
+        )
+        print(f"[OK] v6.0 Pack 3 Intelligence: board={board_res['resolution']}, top_niche={top_niche}, radar_niches={radar_res.get('niches_mapped', 0)}")
     except Exception as _me:
         print(f'[WARN] Channel memories/dashboard skipped: {_me}')
     try:
