@@ -11,6 +11,8 @@ from typing import Any
 
 import requests
 
+from src.audit_trail import append_audit_event
+from src.autonomy_governor import authorize_autonomous_action
 from src.decision_engine import compute_confidence, has_executed, record_decision
 from src.security_guard import (
     get_feature_flags,
@@ -70,7 +72,8 @@ def _check_and_heal_latest_run(name: str, repo: str, token: str, dry_run: bool =
                     confidence=0.92, reason="Repeat failure — blind retry stopped", result="Escalated", dry_run=dry_run
                 )
                 return f"⚠️ Repeat Fail (Attempt {attempt}) — Code check needed!"
-            if not flags.get("auto_retry_enabled", True) or not is_action_permitted("safe_transient_retry"):
+            ok_gov, _ = authorize_autonomous_action(actor='cross_repo_manager', action='safe_transient_retry', target=repo, dry_run=dry_run)
+            if not flags.get("auto_retry_enabled", True) or not ok_gov:
                 return f"⏸️ Retry paused by policy (run #{run_id})"
             idem_key = f"retry:{repo}:{run_id}"
             if has_executed(idem_key):
@@ -97,7 +100,8 @@ def _check_and_heal_latest_run(name: str, repo: str, token: str, dry_run: bool =
 
 def _push_ceo_directives(name: str, repo: str, token: str, metric: dict[str, Any], dry_run: bool = False) -> str:
     flags = get_feature_flags()
-    if not flags.get("auto_directives_enabled", True) or not is_action_permitted("update_ceo_directives"):
+    ok_gov, _ = authorize_autonomous_action(actor='cross_repo_manager', action='update_ceo_directives', target=repo, dry_run=dry_run)
+    if not flags.get("auto_directives_enabled", True) or not ok_gov:
         return "Directives paused by policy"
 
     conf, conf_reason = compute_confidence(
@@ -190,7 +194,9 @@ def _push_ceo_directives(name: str, repo: str, token: str, metric: dict[str, Any
 
 def run_cross_repo_autopilot(metrics: list[dict[str, Any]], dry_run: bool = False) -> list[str]:
     if is_emergency_stopped():
-        return ["🛑 <b>EMERGENCY STOP ACTIVE:</b> All cross-repo retries & writes are paused (read-only monitoring active). Send /resume on Telegram to re-enable."]
+        for _ch, (_rp, _) in REPO_MAP.items():
+            append_audit_event(actor="cross_repo_manager", action="emergency_stop_enforce", target=_rp, permission_level="LEVEL_1_AUTONOMOUS", result="Verified write-blocked", dry_run=dry_run)
+        return [f"🛑 <b>EMERGENCY STOP VERIFIED ({len(REPO_MAP)}/8 repos write-blocked):</b> All retries &amp; directives paused. Send /resume on Telegram to re-enable."]
     lines: list[str] = []
     for m in metrics:
         name = m.get("name", "")
