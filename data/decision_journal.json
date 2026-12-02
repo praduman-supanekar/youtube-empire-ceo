@@ -1,0 +1,119 @@
+{
+  "schema_version": "5.0.0",
+  "entries": [
+    {
+      "decision_id": "dec_85e1f430ee",
+      "timestamp_utc": "2026-12-02T09:41:21Z",
+      "channel": "DoggoLogic",
+      "trigger": "nightly_directives",
+      "problem": "Latest video verdict=NORMAL",
+      "chosen_action": "update_ceo_directives",
+      "permission_level": "LEVEL_2_CONTROLLED",
+      "confidence": 0.5,
+      "reason": "very small sample (<3 videos)",
+      "result": "Directives synced (NORMAL, conf=0.5)",
+      "dry_run": false
+    },
+    {
+      "decision_id": "dec_df0bda466c",
+      "timestamp_utc": "2026-12-02T09:41:22Z",
+      "channel": "MidnightPOV",
+      "trigger": "nightly_directives",
+      "problem": "Latest video verdict=NORMAL",
+      "chosen_action": "update_ceo_directives",
+      "permission_level": "LEVEL_2_CONTROLLED",
+      "confidence": 0.5,
+      "reason": "very small sample (<3 videos)",
+      "result": "Directives synced (NORMAL, conf=0.5)",
+      "dry_run": false
+    },
+    {
+      "decision_id": "dec_59edee85d3",
+      "timestamp_utc": "2026-12-02T09:41:23Z",
+      "channel": "ThePancham",
+      "trigger": "nightly_directives",
+      "problem": "Latest video verdict=NORMAL",
+      "chosen_action": "update_ceo_directives",
+      "permission_level": "LEVEL_2_CONTROLLED",
+      "confidence": 0.5,
+      "reason": "very small sample (<3 videos)",
+      "result": "Directives synced (NORMAL, conf=0.5)",
+      "dry_run": false
+    },
+    {
+      "decision_id": "dec_a8d318d3d9",
+      "timestamp_utc": "2026-12-02T09:41:24Z",
+      "channel": "Inside & Beyond",
+      "trigger": "nightly_directives",
+      "problem": "Latest video verdict=NORMAL",
+      "chosen_action": "update_ceo_directives",
+      "permission_level": "LEVEL_2_CONTROLLED",
+      "confidence": 0.5,
+      "reason": "very small sample (<3 videos)",
+      "result": "Directives synced (NORMAL, conf=0.5)",
+      "dry_run": false
+    },
+    {
+      "decision_id": "dec_59707ebcc6",
+      "timestamp_utc": "2026-12-02T09:41:26Z",
+      "channel": "FlickMind",
+      "trigger": "nightly_directives",
+      "problem": "Latest video verdict=NORMAL",
+      "chosen_action": "update_ceo_directives",
+      "permission_level": "LEVEL_2_CONTROLLED",
+      "confidence": 0.5,
+      "reason": "very small sample (<3 videos)",
+      "result": "Directives synced (NORMAL, conf=0.5)",
+      "dry_run": false
+    },
+    {
+      "decision_id": "dec_48a5451101",
+      "timestamp_utc": "2026-12-02T09:41:27Z",
+      "channel": "PanchamDocs",
+      "trigger": "nightly_directives",
+      "problem": "Latest video verdict=NORMAL",
+      "chosen_action": "update_ceo_directives",
+      "permission_level": "LEVEL_2_CONTROLLED",
+      "confidence": 0.5,
+      "reason": "very small sample (<3 videos)",
+      "result": "Directives synced (NORMAL, conf=0.5)",
+      "dry_run": false
+    },
+    {
+      "decision_id": "dec_808d8b8f18",
+      "timestamp_utc": "2026-12-02T09:41:28Z",
+      "channel": "Roughly Smart",
+      "trigger": "nightly_directives",
+      "problem": "Latest video verdict=NORMAL",
+      "chosen_action": "update_ceo_directives",
+      "permission_level": "LEVEL_2_CONTROLLED",
+      "confidence": 0.5,
+      "reason": "very small sample (<3 videos)",
+      "result": "Directives synced (NORMAL, conf=0.5)",
+      "dry_run": false
+    },
+    {
+      "decision_id": "dec_26048535be",
+      "timestamp_utc": "2026-12-02T09:41:29Z",
+      "channel": "BloxTwist",
+      "trigger": "nightly_directives",
+      "problem": "Latest video verdict=NORMAL",
+      "chosen_action": "update_ceo_directives",
+      "permission_level": "LEVEL_2_CONTROLLED",
+      "confidence": 0.5,
+      "reason": "very small sample (<3 videos)",
+      "result": "Directives synced (NORMAL, conf=0.5)",
+      "dry_run": false
+    }
+  ],
+  "idempotency_keys": [
+    "directives:theuntolditihasofficial-ship-it/doggo-banter-bot:2026-12-02",
+    "directives:theuntolditihasofficial-ship-it/midnight-pov-shorts:2026-12-02",
+    "directives:pradumansupanekar/horror-stories-bot:2026-12-02",
+    "directives:pradumansupanekar/inside-and-beyond-bot:2026-12-02",
+    "directives:pancham2008/flickmind-recaps-bot:2026-12-02",
+    "directives:panchamsupanekar/daily-shorts-bot:2026-12-02",
+    "directives:roughlysmartyt/roughly-smart-bot:2026-12-02",
+    "directives:nannyasupanekar/bloxcine-telegram-youtube-factory:2026-12-02"
+  ]
+}

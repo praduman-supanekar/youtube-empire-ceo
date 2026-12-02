@@ -1,0 +1,29 @@
+{
+  "schema_version": "5.0.0-stage2",
+  "updated_utc": "2026-12-02T09:41:20Z",
+  "channel": "PanchamDocs",
+  "format": "shorts_3d_documentary",
+  "voice_lock": "en-US-BrianMultilingualNeural",
+  "brand_rules": [
+    "3D stylized documentary",
+    "5-mood color rotation",
+    "factual verification"
+  ],
+  "stats": {
+    "subs": 7,
+    "total_views": 756,
+    "latest_views": 3,
+    "avg_views": 756.0,
+    "sync_lag": false
+  },
+  "ypp_progress": {
+    "subs_current": 7,
+    "subs_target": 1000,
+    "subs_pct": 0.7,
+    "views_current": 756,
+    "views_target": 10000000,
+    "views_pct": 0.008
+  },
+  "winning_patterns": [],
+  "failure_lessons": []
+}

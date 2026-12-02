@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Master Empire CEO v5.0 — Live Dashboard</title>
+<style>
+  :root { --bg:#080b14; --card:#111827; --border:#1f2937; --text:#f3f4f6; --dim:#9ca3af; --accent:#00e5ff; --ok:#10b981; --warn:#f59e0b; }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  body { background:var(--bg); color:var(--text); font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif; padding:18px; max-width:960px; margin:0 auto; }
+  header { display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:10px; margin-bottom:18px; border-bottom:1px solid var(--border); padding-bottom:14px; }
+  h1 { font-size:1.25rem; letter-spacing:0.3px; }
+  .pill { background:#0f172a; border:1px solid var(--border); padding:6px 12px; border-radius:999px; font-size:0.78rem; color:var(--accent); font-weight:700; }
+  .hero { display:grid; grid-template-columns:repeat(auto-fit,minmax(150px,1fr)); gap:12px; margin-bottom:20px; }
+  .stat { background:var(--card); border:1px solid var(--border); border-radius:14px; padding:14px; }
+  .stat .lbl { color:var(--dim); font-size:0.75rem; text-transform:uppercase; }
+  .stat .val { font-size:1.45rem; font-weight:800; margin-top:4px; color:#fff; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:14px; margin-bottom:22px; }
+  .card { background:var(--card); border:1px solid var(--border); border-radius:14px; padding:15px; }
+  .card-head { display:flex; justify-content:space-between; align-items:center; margin-bottom:12px; gap:8px; }
+  .ch-name { font-weight:800; font-size:1rem; }
+  .badge { font-size:0.72rem; padding:4px 9px; border-radius:999px; font-weight:700; }
+  .badge.ok { background:rgba(16,185,129,.16); color:#34d399; }
+  .badge.warn { background:rgba(245,158,11,.16); color:#fbbf24; }
+  .kpi-row { display:grid; grid-template-columns:repeat(3,1fr); gap:8px; margin-bottom:10px; }
+  .k-lbl { font-size:0.7rem; color:var(--dim); }
+  .k-val { font-size:1.05rem; font-weight:700; margin-top:2px; }
+  .meta { font-size:0.75rem; color:var(--dim); margin-bottom:10px; }
+  .bar-lbl { font-size:0.72rem; color:var(--dim); margin-bottom:4px; }
+  .bar { height:7px; background:#1f2937; border-radius:999px; overflow:hidden; }
+  .fill { height:100%; background:linear-gradient(90deg,#00e5ff,#3b82f6); }
+  .panel { background:var(--card); border:1px solid var(--border); border-radius:14px; padding:16px; }
+  .panel h2 { font-size:1rem; margin-bottom:10px; color:var(--accent); }
+  ul { list-style:none; display:flex; flex-direction:column; gap:8px; font-size:0.86rem; line-height:1.4; }
+  .dim { color:var(--dim); }
+  footer { text-align:center; color:var(--dim); font-size:0.75rem; margin-top:20px; }
+</style>
+</head>
+<body>
+  <header>
+    <div>
+      <h1>👑 Master Empire CEO v5.0</h1>
+      <div class="dim" style="font-size:0.8rem;margin-top:3px;">Date: 02 December 2026 · Updated: 2026-12-02 09:41 UTC · Budget: ₹0</div>
+    </div>
+    <span class="pill">🟢 AUTOPILOT ACTIVE</span>
+  </header>
+
+  <section class="hero">
+    <div class="stat"><div class="lbl">Total Empire Views</div><div class="val">6,789</div></div>
+    <div class="stat"><div class="lbl">24h View Delta</div><div class="val">+0</div></div>
+    <div class="stat"><div class="lbl">Total Subscribers</div><div class="val">20</div></div>
+    <div class="stat"><div class="lbl">Uploads Today</div><div class="val">0/8</div></div>
+  </section>
+
+  <section class="grid">
+        <div class="card">
+          <div class="card-head">
+            <span class="ch-name">🐶 DoggoLogic</span>
+            <span class="badge warn">Pending / Watch ⚠️</span>
+          </div>
+          <div class="kpi-row">
+            <div><div class="k-lbl">Total Views</div><div class="k-val">3,461</div></div>
+            <div><div class="k-lbl">Latest Video</div><div class="k-val">188</div></div>
+            <div><div class="k-lbl">Subscribers</div><div class="k-val">2</div></div>
+          </div>
+          <div class="meta">🎙️ Voice: en-US-AnaNeural + en-US-GuyNeural</div>
+          <div class="bar-wrap">
+            <div class="bar-lbl">YPP Subs (0.2%)</div>
+            <div class="bar"><div class="fill" style="width:0.2%"></div></div>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-head">
+            <span class="ch-name">🌙 MidnightPOV</span>
+            <span class="badge warn">Pending / Watch ⚠️</span>
+          </div>
+          <div class="kpi-row">
+            <div><div class="k-lbl">Total Views</div><div class="k-val">1,234</div></div>
+            <div><div class="k-lbl">Latest Video</div><div class="k-val">178</div></div>
+            <div><div class="k-lbl">Subscribers</div><div class="k-val">1</div></div>
+          </div>
+          <div class="meta">🎙️ Voice: music_only</div>
+          <div class="bar-wrap">
+            <div class="bar-lbl">YPP Subs (0.1%)</div>
+            <div class="bar"><div class="fill" style="width:0.1%"></div></div>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-head">
+            <span class="ch-name">🎯 ThePancham</span>
+            <span class="badge warn">Pending / Watch ⚠️</span>
+          </div>
+          <div class="kpi-row">
+            <div><div class="k-lbl">Total Views</div><div class="k-val">1,125</div></div>
+            <div><div class="k-lbl">Latest Video</div><div class="k-val">139</div></div>
+            <div><div class="k-lbl">Subscribers</div><div class="k-val">2</div></div>
+          </div>
+          <div class="meta">🎙️ Voice: en-US-ChristopherNeural</div>
+          <div class="bar-wrap">
+            <div class="bar-lbl">YPP Subs (0.2%)</div>
+            <div class="bar"><div class="fill" style="width:0.2%"></div></div>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-head">
+            <span class="ch-name">📚 PanchamDocs</span>
+            <span class="badge warn">Pending / Watch ⚠️</span>
+          </div>
+          <div class="kpi-row">
+            <div><div class="k-lbl">Total Views</div><div class="k-val">756</div></div>
+            <div><div class="k-lbl">Latest Video</div><div class="k-val">3</div></div>
+            <div><div class="k-lbl">Subscribers</div><div class="k-val">7</div></div>
+          </div>
+          <div class="meta">🎙️ Voice: en-US-BrianMultilingualNeural</div>
+          <div class="bar-wrap">
+            <div class="bar-lbl">YPP Subs (0.7%)</div>
+            <div class="bar"><div class="fill" style="width:0.7%"></div></div>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-head">
+            <span class="ch-name">🌍 Inside &amp; Beyond</span>
+            <span class="badge warn">Pending / Watch ⚠️</span>
+          </div>
+          <div class="kpi-row">
+            <div><div class="k-lbl">Total Views</div><div class="k-val">145</div></div>
+            <div><div class="k-lbl">Latest Video</div><div class="k-val">76</div></div>
+            <div><div class="k-lbl">Subscribers</div><div class="k-val">2</div></div>
+          </div>
+          <div class="meta">🎙️ Voice: en-US-EricNeural</div>
+          <div class="bar-wrap">
+            <div class="bar-lbl">YPP Subs (0.2%)</div>
+            <div class="bar"><div class="fill" style="width:0.2%"></div></div>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-head">
+            <span class="ch-name">🎬 FlickMind</span>
+            <span class="badge warn">Pending / Watch ⚠️</span>
+          </div>
+          <div class="kpi-row">
+            <div><div class="k-lbl">Total Views</div><div class="k-val">68</div></div>
+            <div><div class="k-lbl">Latest Video</div><div class="k-val">42</div></div>
+            <div><div class="k-lbl">Subscribers</div><div class="k-val">6</div></div>
+          </div>
+          <div class="meta">🎙️ Voice: en-US-SteffanNeural</div>
+          <div class="bar-wrap">
+            <div class="bar-lbl">YPP Subs (0.6%)</div>
+            <div class="bar"><div class="fill" style="width:0.6%"></div></div>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-head">
+            <span class="ch-name">💡 Roughly Smart</span>
+            <span class="badge warn">Pending / Watch ⚠️</span>
+          </div>
+          <div class="kpi-row">
+            <div><div class="k-lbl">Total Views</div><div class="k-val">0</div></div>
+            <div><div class="k-lbl">Latest Video</div><div class="k-val">-1</div></div>
+            <div><div class="k-lbl">Subscribers</div><div class="k-val">0</div></div>
+          </div>
+          <div class="meta">🎙️ Voice: en-US-AndrewMultilingualNeural</div>
+          <div class="bar-wrap">
+            <div class="bar-lbl">YPP Subs (0.0%)</div>
+            <div class="bar"><div class="fill" style="width:0.0%"></div></div>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-head">
+            <span class="ch-name">🧱 BloxTwist</span>
+            <span class="badge warn">Pending / Watch ⚠️</span>
+          </div>
+          <div class="kpi-row">
+            <div><div class="k-lbl">Total Views</div><div class="k-val">0</div></div>
+            <div><div class="k-lbl">Latest Video</div><div class="k-val">-1</div></div>
+            <div><div class="k-lbl">Subscribers</div><div class="k-val">0</div></div>
+          </div>
+          <div class="meta">🎙️ Voice: en-US-ChristopherNeural</div>
+          <div class="bar-wrap">
+            <div class="bar-lbl">YPP Subs (0.0%)</div>
+            <div class="bar"><div class="fill" style="width:0.0%"></div></div>
+          </div>
+        </div></section>
+
+  <section class="panel">
+    <h2>📋 Recent CEO Decision Journal</h2>
+    <ul><li class='dim'>No live decisions logged yet — first entries populate on tonight's 10 PM IST run.</li></ul>
+  </section>
+
+  <footer>Autonomous YouTube Empire Operating System (AYEOS v5.0) · 100% ₹0 GitHub Pages Dashboard</footer>
+</body>
+</html>

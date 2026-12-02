@@ -1,0 +1,29 @@
+{
+  "schema_version": "5.0.0-stage2",
+  "updated_utc": "2026-12-02T09:41:20Z",
+  "channel": "MidnightPOV",
+  "format": "shorts_music_only_pov",
+  "voice_lock": "music_only",
+  "brand_rules": [
+    "9.5s music-only POV",
+    "3 visual layout rotation",
+    "429-proof art"
+  ],
+  "stats": {
+    "subs": 1,
+    "total_views": 1234,
+    "latest_views": 178,
+    "avg_views": 1234.0,
+    "sync_lag": false
+  },
+  "ypp_progress": {
+    "subs_current": 1,
+    "subs_target": 1000,
+    "subs_pct": 0.1,
+    "views_current": 1234,
+    "views_target": 10000000,
+    "views_pct": 0.012
+  },
+  "winning_patterns": [],
+  "failure_lessons": []
+}

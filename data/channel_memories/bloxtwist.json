@@ -1,0 +1,29 @@
+{
+  "schema_version": "5.0.0-stage2",
+  "updated_utc": "2026-12-02T09:41:20Z",
+  "channel": "BloxTwist",
+  "format": "shorts_3d_blocky_story",
+  "voice_lock": "en-US-ChristopherNeural",
+  "brand_rules": [
+    "BloxCine Pro v4.2 1080p",
+    "glare-free moods",
+    "All-5-NO audit >=85"
+  ],
+  "stats": {
+    "subs": 0,
+    "total_views": 0,
+    "latest_views": -1,
+    "avg_views": 0.0,
+    "sync_lag": false
+  },
+  "ypp_progress": {
+    "subs_current": 0,
+    "subs_target": 1000,
+    "subs_pct": 0.0,
+    "views_current": 0,
+    "views_target": 10000000,
+    "views_pct": 0.0
+  },
+  "winning_patterns": [],
+  "failure_lessons": []
+}

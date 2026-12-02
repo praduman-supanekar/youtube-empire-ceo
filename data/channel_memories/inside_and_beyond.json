@@ -1,0 +1,29 @@
+{
+  "schema_version": "5.0.0-stage2",
+  "updated_utc": "2026-12-02T09:41:20Z",
+  "channel": "Inside & Beyond",
+  "format": "shorts_3d_science",
+  "voice_lock": "en-US-EricNeural",
+  "brand_rules": [
+    "extreme 3D science",
+    "What Happens If curiosity hooks",
+    "factual accuracy"
+  ],
+  "stats": {
+    "subs": 2,
+    "total_views": 145,
+    "latest_views": 76,
+    "avg_views": 145.0,
+    "sync_lag": false
+  },
+  "ypp_progress": {
+    "subs_current": 2,
+    "subs_target": 1000,
+    "subs_pct": 0.2,
+    "views_current": 145,
+    "views_target": 10000000,
+    "views_pct": 0.001
+  },
+  "winning_patterns": [],
+  "failure_lessons": []
+}

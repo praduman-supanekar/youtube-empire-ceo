@@ -1,0 +1,18 @@
+{
+  "schema_version": "5.0.0-stage3",
+  "updated_utc": "2026-12-02T09:41:20Z",
+  "ceo_score": 65.0,
+  "grade": "C",
+  "breakdown": {
+    "data_health_40": 40.0,
+    "ops_delivery_35": 0.0,
+    "governance_25": 25.0
+  },
+  "journal_decisions_logged": 0,
+  "forecast_30d_views_estimate": {
+    "current_verified_views": 6789,
+    "estimated_low": 17730,
+    "estimated_high": 27108,
+    "note": "Estimate only (+/-30% uncertainty band); not a guarantee."
+  }
+}
