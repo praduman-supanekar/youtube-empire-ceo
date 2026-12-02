@@ -1,0 +1,9 @@
+{
+  "schema_version": "5.0.0-stage3",
+  "note": "Public YouTube Data API v3 only — never claims private competitor analytics.",
+  "watch": [
+    {"niche": "Roughly Smart", "handle": "@MaybeSmartAnimation"},
+    {"niche": "PanchamDocs", "handle": "@ZackDFilms"},
+    {"niche": "MidnightPOV", "handle": "@MidnightPOV"}
+  ]
+}
