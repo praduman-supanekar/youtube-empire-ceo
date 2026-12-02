@@ -104,6 +104,32 @@
       "reason": "very small sample (<3 videos)",
       "result": "Directives synced (NORMAL, conf=0.5)",
       "dry_run": false
+    },
+    {
+      "decision_id": "dec_c1d6bf778d",
+      "timestamp_utc": "2026-12-02T18:26:43Z",
+      "channel": "Inside & Beyond",
+      "trigger": "nightly_health",
+      "problem": "Run #46930562678 failure on attempt 1",
+      "chosen_action": "safe_transient_retry",
+      "permission_level": "LEVEL_1_AUTONOMOUS",
+      "confidence": 0.8,
+      "reason": "Single safe retry permitted by policy",
+      "result": "🔄 Auto-Retried failed run #46930562678",
+      "dry_run": false
+    },
+    {
+      "decision_id": "dec_e6659536b9",
+      "timestamp_utc": "2026-12-02T18:26:44Z",
+      "channel": "FlickMind",
+      "trigger": "nightly_health",
+      "problem": "Run #46933264843 failure on attempt 1",
+      "chosen_action": "safe_transient_retry",
+      "permission_level": "LEVEL_1_AUTONOMOUS",
+      "confidence": 0.8,
+      "reason": "Single safe retry permitted by policy",
+      "result": "🔄 Auto-Retried failed run #46933264843",
+      "dry_run": false
     }
   ],
   "idempotency_keys": [
@@ -114,6 +140,8 @@
     "directives:pancham2008/flickmind-recaps-bot:2026-12-02",
     "directives:panchamsupanekar/daily-shorts-bot:2026-12-02",
     "directives:roughlysmartyt/roughly-smart-bot:2026-12-02",
-    "directives:nannyasupanekar/bloxcine-telegram-youtube-factory:2026-12-02"
+    "directives:nannyasupanekar/bloxcine-telegram-youtube-factory:2026-12-02",
+    "retry:pradumansupanekar/inside-and-beyond-bot:46930562678",
+    "retry:pancham2008/flickmind-recaps-bot:46933264843"
   ]
 }
