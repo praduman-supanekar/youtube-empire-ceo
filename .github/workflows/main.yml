@@ -1,8 +1,8 @@
 name: Daily Empire CEO Report
 
 on:
-  schedule:
-    - cron: '30 16 * * *' # Daily 10:00 PM IST
+  # schedule:
+  #   - cron: '45 12 * * *'
   workflow_dispatch:
     inputs:
       dry_run:
