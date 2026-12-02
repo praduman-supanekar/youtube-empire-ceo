@@ -53,6 +53,7 @@ jobs:
           GH_PAT_ACC3: ${{ secrets.GH_PAT_ACC3 }}
           GH_PAT_ROUGHLYSMART: ${{ secrets.GH_PAT_ROUGHLYSMART }}
           GH_PAT_BLOXTWIST: ${{ secrets.GH_PAT_BLOXTWIST }}
+          YT_API_KEY: ${{ secrets.YT_API_KEY }}
           DRY_RUN: ${{ github.event.inputs.dry_run || 'false' }}
         run: python main.py
 
