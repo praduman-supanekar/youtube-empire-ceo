@@ -19,6 +19,7 @@ CHANNELS = [
     {"name": "Inside & Beyond", "emoji": "🌍", "token_env": "YT_TOKEN_SCIENCE", "schedule_ist": "8:30 PM", "max_hours": 26.0},
     {"name": "FlickMind", "emoji": "🎬", "token_env": "YT_TOKEN_FLICKMIND", "schedule_ist": "9:00 PM", "max_hours": 26.0},
     {"name": "Roughly Smart", "emoji": "💡", "token_env": "YT_TOKEN_ROUGHLY", "schedule_ist": "Wed & Sun 11:00 AM", "max_hours": 108.0},
+    {"name": "BloxTwist", "emoji": "🧱", "token_env": "YT_TOKEN_BLOXTWIST", "schedule_ist": "On-Demand", "max_hours": 72.0, "optional": True},
 ]
 
 GEMINI_MODELS = ("gemini-3.8-flash", "gemini-2.5-flash", "gemini-2.5-flash-lite", "gemini-2.5-pro")
@@ -595,7 +596,7 @@ def main() -> int:
         from src.cross_repo_manager import run_cross_repo_autopilot
         auto_lines = run_cross_repo_autopilot(metrics, dry_run=dry_run)
         if auto_lines:
-            report_html += '\n━━━━━━━━━━━━━━━━━━\n🤖 <b>7. CEO v4.0 AUTO-HEALER &amp; DIRECTIVES</b>\n' + '\n'.join(auto_lines)
+            report_html += '\n━━━━━━━━━━━━━━━━━━\n🤖 <b>7. CEO v5.0 GOVERNANCE, AUTO-HEALER &amp; DIRECTIVES</b>\n' + '\n'.join(auto_lines)
     except Exception as _ce:
         print(f'[WARN] Cross-repo autopilot skipped: {_ce}')
 
@@ -607,7 +608,8 @@ def main() -> int:
         print("[DRY RUN] Skipping Telegram send and history save.")
         return 0
 
-    send_telegram_html(report_html)
+    from src.security_guard import redact_secrets
+    send_telegram_html(redact_secrets(report_html))
     history.setdefault("snapshots", []).append(
         {
             "timestamp_ist": now_ist.isoformat(),
