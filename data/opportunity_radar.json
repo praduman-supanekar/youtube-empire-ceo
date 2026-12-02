@@ -1,0 +1,226 @@
+{
+  "updated_at": "2026-12-02T20:26:41.740189+05:30",
+  "niches_mapped": 8,
+  "live_api_used": true,
+  "hottest_breakouts": [
+    {
+      "channel": "MidnightPOV",
+      "top_multiplier": 47.37,
+      "title": "a rainy night 🌧️ lofi rain for deep focus"
+    },
+    {
+      "channel": "Roughly Smart",
+      "top_multiplier": 16.63,
+      "title": "Banned and Controversial Foods"
+    },
+    {
+      "channel": "Inside & Beyond",
+      "top_multiplier": 14.6,
+      "title": "Scientists Said This Wave Was Impossible"
+    },
+    {
+      "channel": "FlickMind",
+      "top_multiplier": 10.05,
+      "title": "The Human Centipede 2 is Gross #horrorecaps"
+    },
+    {
+      "channel": "DoggoLogic",
+      "top_multiplier": 4.64,
+      "title": "Todd on his way to heal everyone's broken heart ❤️‍🩹"
+    }
+  ],
+  "channel_opportunities": {
+    "PanchamDocs": {
+      "niche_label": "3D Facts & Visual Explainers",
+      "opponents_mapped": [
+        "@ZackDFilms",
+        "@FactFixx",
+        "@RealLifeLore"
+      ],
+      "videos_scanned": 8,
+      "outliers_found": 0,
+      "top_outliers": [],
+      "recommended_directive_angle": "Test high-curiosity angle around: how does, what happens if"
+    },
+    "DoggoLogic": {
+      "niche_label": "Funny Dog Banter & Pet POV",
+      "opponents_mapped": [
+        "@TuckerBudzyn",
+        "@MayaPolarBear",
+        "@RapidLiquid"
+      ],
+      "videos_scanned": 16,
+      "outliers_found": 2,
+      "top_outliers": [
+        {
+          "title": "Todd on his way to heal everyone's broken heart ❤️‍🩹",
+          "views": 1407313,
+          "views_per_hour": 6533.5,
+          "outlier_multiplier": 4.64,
+          "source_handle": "@TuckerBudzyn"
+        },
+        {
+          "title": "They understood the assignment 🤭",
+          "views": 828810,
+          "views_per_hour": 37.3,
+          "outlier_multiplier": 2.73,
+          "source_handle": "@MayaPolarBear"
+        }
+      ],
+      "recommended_directive_angle": "Todd on his way to heal everyone's broken heart ❤️‍🩹"
+    },
+    "MidnightPOV": {
+      "niche_label": "Late Night Aesthetic & Relatable POV",
+      "opponents_mapped": [
+        "@MidnightPOV",
+        "@LofiGirl",
+        "@ChillhopMusic"
+      ],
+      "videos_scanned": 16,
+      "outliers_found": 6,
+      "top_outliers": [
+        {
+          "title": "a rainy night 🌧️ lofi rain for deep focus",
+          "views": 627864,
+          "views_per_hour": 1891.7,
+          "outlier_multiplier": 47.37,
+          "source_handle": "@LofiGirl"
+        },
+        {
+          "title": "christmas lofi 🎄 8 hours of cozy holiday music",
+          "views": 166448,
+          "views_per_hour": 7600.4,
+          "outlier_multiplier": 12.56,
+          "source_handle": "@LofiGirl"
+        },
+        {
+          "title": "oh no... not the flu... i'm devastated... *cough cough* #gta6 #gtavi #lifehack",
+          "views": 66613,
+          "views_per_hour": 199.8,
+          "outlier_multiplier": 5.03,
+          "source_handle": "@LofiGirl"
+        }
+      ],
+      "recommended_directive_angle": "a rainy night 🌧️ lofi rain for deep focus"
+    },
+    "ThePancham": {
+      "niche_label": "Psychological Horror & Dark Stories",
+      "opponents_mapped": [
+        "@MrNightmare",
+        "@BeBusta",
+        "@Chills"
+      ],
+      "videos_scanned": 8,
+      "outliers_found": 0,
+      "top_outliers": [],
+      "recommended_directive_angle": "Test high-curiosity angle around: true scary story, 2 sentence horror"
+    },
+    "Inside & Beyond": {
+      "niche_label": "Space, Physics & Science Mysteries",
+      "opponents_mapped": [
+        "@Kurzgesagt",
+        "@Veritasium",
+        "@Ridddle"
+      ],
+      "videos_scanned": 16,
+      "outliers_found": 4,
+      "top_outliers": [
+        {
+          "title": "Scientists Said This Wave Was Impossible",
+          "views": 11636558,
+          "views_per_hour": 68896.1,
+          "outlier_multiplier": 14.6,
+          "source_handle": "@Veritasium"
+        },
+        {
+          "title": "Dying Is Complicated",
+          "views": 6901205,
+          "views_per_hour": 13072.9,
+          "outlier_multiplier": 8.66,
+          "source_handle": "@Kurzgesagt"
+        },
+        {
+          "title": "Randomness is a lie. Let me explain",
+          "views": 5562904,
+          "views_per_hour": 16836.9,
+          "outlier_multiplier": 6.98,
+          "source_handle": "@Veritasium"
+        }
+      ],
+      "recommended_directive_angle": "Scientists Said This Wave Was Impossible"
+    },
+    "FlickMind": {
+      "niche_label": "Movie Recaps & Plot Twist Breakdowns",
+      "opponents_mapped": [
+        "@MysteryRecapped",
+        "@MovieRecaps",
+        "@StoryRecapped"
+      ],
+      "videos_scanned": 8,
+      "outliers_found": 2,
+      "top_outliers": [
+        {
+          "title": "The Human Centipede 2 is Gross #horrorecaps",
+          "views": 22909,
+          "views_per_hour": 0.5,
+          "outlier_multiplier": 10.05,
+          "source_handle": "@MovieRecaps"
+        },
+        {
+          "title": "TEETH | Horror Recaps | Ep. 18",
+          "views": 8180,
+          "views_per_hour": 0.2,
+          "outlier_multiplier": 3.59,
+          "source_handle": "@MovieRecaps"
+        }
+      ],
+      "recommended_directive_angle": "The Human Centipede 2 is Gross #horrorecaps"
+    },
+    "Roughly Smart": {
+      "niche_label": "Long-Form Smart Animated Explainers",
+      "opponents_mapped": [
+        "@MaybeSmartAnimation",
+        "@SamONellaAcademy",
+        "@Brew"
+      ],
+      "videos_scanned": 16,
+      "outliers_found": 7,
+      "top_outliers": [
+        {
+          "title": "Banned and Controversial Foods",
+          "views": 10411111,
+          "views_per_hour": 441.0,
+          "outlier_multiplier": 16.63,
+          "source_handle": "@SamONellaAcademy"
+        },
+        {
+          "title": "Pliny Explains it All: The Historia Naturalis Abridged (Books I-II)",
+          "views": 9528683,
+          "views_per_hour": 561.3,
+          "outlier_multiplier": 15.22,
+          "source_handle": "@SamONellaAcademy"
+        },
+        {
+          "title": "Presidential Pets: a Brief History",
+          "views": 6033616,
+          "views_per_hour": 232.6,
+          "outlier_multiplier": 9.64,
+          "source_handle": "@SamONellaAcademy"
+        }
+      ],
+      "recommended_directive_angle": "Banned and Controversial Foods"
+    },
+    "BloxTwist": {
+      "niche_label": "Roblox Cinematic Drama & Twist Stories",
+      "opponents_mapped": [
+        "@Flamingo",
+        "@KreekCraft",
+        "@LankyBox"
+      ],
+      "videos_scanned": 16,
+      "outliers_found": 0,
+      "top_outliers": [],
+      "recommended_directive_angle": "Test high-curiosity angle around: roblox story, brookhaven twist"
+    }
+  }
+}

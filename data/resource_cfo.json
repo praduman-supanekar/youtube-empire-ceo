@@ -1,0 +1,55 @@
+{
+  "updated_at": "2026-12-02T20:26:37.484498+05:30",
+  "budget_inr": 0,
+  "strict_zero_cost": true,
+  "overall_risk": "LOW",
+  "quotas": {
+    "github_actions_min_monthly": {
+      "used": 72.0,
+      "limit": 2000.0,
+      "unit": "min",
+      "period": "monthly",
+      "utilization_pct": 3.6,
+      "projected_pct": 54.0,
+      "risk": "LOW"
+    },
+    "youtube_api_units_daily": {
+      "used": 1650.0,
+      "limit": 10000.0,
+      "unit": "units",
+      "period": "daily",
+      "utilization_pct": 16.5,
+      "projected_pct": 16.5,
+      "risk": "LOW"
+    },
+    "cloudflare_workers_req_daily": {
+      "used": 250.0,
+      "limit": 100000.0,
+      "unit": "req",
+      "period": "daily",
+      "utilization_pct": 0.2,
+      "projected_pct": 0.2,
+      "risk": "LOW"
+    },
+    "cloudflare_neurons_daily": {
+      "used": 2400.0,
+      "limit": 10000.0,
+      "unit": "neurons",
+      "period": "daily",
+      "utilization_pct": 24.0,
+      "projected_pct": 24.0,
+      "risk": "LOW"
+    },
+    "groq_requests_daily": {
+      "used": 45.0,
+      "limit": 1000.0,
+      "unit": "req",
+      "period": "daily",
+      "utilization_pct": 4.5,
+      "projected_pct": 4.5,
+      "risk": "LOW"
+    }
+  },
+  "alerts": [],
+  "throttle_recommendations": []
+}

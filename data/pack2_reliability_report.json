@@ -1,0 +1,187 @@
+{
+  "health": {
+    "checked_at": "2026-12-02T20:26:37.490433+05:30",
+    "health_score": 100,
+    "status": "HEALTHY",
+    "deductions": []
+  },
+  "publishing": {
+    "checked_at": "2026-12-02T20:26:37.484472+05:30",
+    "total_channels": 8,
+    "verified_count": 8,
+    "failed_count": 0,
+    "anomalies": [],
+    "channels": [
+      {
+        "channel": "ThePancham",
+        "status": "VERIFIED",
+        "privacy": "unknown",
+        "hours_since_upload": null,
+        "issues": []
+      },
+      {
+        "channel": "DoggoLogic",
+        "status": "VERIFIED",
+        "privacy": "unknown",
+        "hours_since_upload": null,
+        "issues": []
+      },
+      {
+        "channel": "MidnightPOV",
+        "status": "VERIFIED",
+        "privacy": "unknown",
+        "hours_since_upload": null,
+        "issues": []
+      },
+      {
+        "channel": "Inside & Beyond",
+        "status": "VERIFIED",
+        "privacy": "unknown",
+        "hours_since_upload": null,
+        "issues": []
+      },
+      {
+        "channel": "FlickMind",
+        "status": "VERIFIED",
+        "privacy": "unknown",
+        "hours_since_upload": null,
+        "issues": []
+      },
+      {
+        "channel": "PanchamDocs",
+        "status": "VERIFIED",
+        "privacy": "unknown",
+        "hours_since_upload": null,
+        "issues": []
+      },
+      {
+        "channel": "Roughly Smart",
+        "status": "VERIFIED",
+        "privacy": "unknown",
+        "hours_since_upload": null,
+        "issues": []
+      },
+      {
+        "channel": "BloxTwist",
+        "status": "VERIFIED",
+        "privacy": "unknown",
+        "hours_since_upload": null,
+        "issues": []
+      }
+    ]
+  },
+  "resource_cfo": {
+    "updated_at": "2026-12-02T20:26:37.484498+05:30",
+    "budget_inr": 0,
+    "strict_zero_cost": true,
+    "overall_risk": "LOW",
+    "quotas": {
+      "github_actions_min_monthly": {
+        "used": 72.0,
+        "limit": 2000.0,
+        "unit": "min",
+        "period": "monthly",
+        "utilization_pct": 3.6,
+        "projected_pct": 54.0,
+        "risk": "LOW"
+      },
+      "youtube_api_units_daily": {
+        "used": 1650.0,
+        "limit": 10000.0,
+        "unit": "units",
+        "period": "daily",
+        "utilization_pct": 16.5,
+        "projected_pct": 16.5,
+        "risk": "LOW"
+      },
+      "cloudflare_workers_req_daily": {
+        "used": 250.0,
+        "limit": 100000.0,
+        "unit": "req",
+        "period": "daily",
+        "utilization_pct": 0.2,
+        "projected_pct": 0.2,
+        "risk": "LOW"
+      },
+      "cloudflare_neurons_daily": {
+        "used": 2400.0,
+        "limit": 10000.0,
+        "unit": "neurons",
+        "period": "daily",
+        "utilization_pct": 24.0,
+        "projected_pct": 24.0,
+        "risk": "LOW"
+      },
+      "groq_requests_daily": {
+        "used": 45.0,
+        "limit": 1000.0,
+        "unit": "req",
+        "period": "daily",
+        "utilization_pct": 4.5,
+        "projected_pct": 4.5,
+        "risk": "LOW"
+      }
+    },
+    "alerts": [],
+    "throttle_recommendations": []
+  },
+  "repo_drift": {
+    "audited_at": "2026-12-02T20:26:37.484756+05:30",
+    "channels_audited": 8,
+    "drift_score": 100,
+    "findings_count": 0,
+    "findings": [],
+    "missing_runtime_pats": []
+  },
+  "backup": {
+    "latest": {
+      "timestamp_ist": "2026-12-02T20:26:37.484918+05:30",
+      "archive": "data/backups/empire_backup_20261202_202637.zip",
+      "file_count": 21,
+      "dry_run": false,
+      "manifest_hash": "35ee6f0bb906995a4cc2e5796eda208c1de020fea69959125142aa3a958e4c31"
+    },
+    "restore_verified": true,
+    "verify_detail": {
+      "archive": "data/backups/empire_backup_20261202_202637.zip",
+      "verified_files": 21,
+      "total_files": 21,
+      "mismatches": []
+    }
+  },
+  "queue": {
+    "pending": 0,
+    "in_progress": 0,
+    "completed": 0,
+    "dead_letter": 0
+  },
+  "canary": null,
+  "rollback": {
+    "triggered": false,
+    "action": "NONE",
+    "reasons": []
+  },
+  "dependencies": {
+    "total_packages": 1,
+    "pinned": 0,
+    "unpinned": 1,
+    "advisories": [
+      {
+        "severity": "LOW",
+        "package": "requests",
+        "line": 1,
+        "note": "Unpinned version \u2014 pin with == for reproducible builds"
+      }
+    ]
+  },
+  "analytics_map": {
+    "total_channels": 8,
+    "youtube_data_v3_ready": 8,
+    "youtube_analytics_v2_ready": 0,
+    "cadence_breakdown": {
+      "daily_shorts": 6,
+      "biweekly_longform": 1,
+      "on_demand": 1
+    }
+  }
+}
