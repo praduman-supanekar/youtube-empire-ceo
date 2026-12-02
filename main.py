@@ -601,7 +601,16 @@ def main() -> int:
         from src.competitor_intel import run_public_competitor_scan
         audit_res = save_ceo_audit(metrics, history, dry_run=dry_run)
         run_public_competitor_scan(dry_run=dry_run)
-        print(f'[OK] Stage 2+3: {len(ch_mems)} memories, docs/index.html, CEO Score {audit_res["ceo_score"]}/100 ({audit_res["grade"]}).')
+        from src.secret_scanner import scan_repository_for_secrets, check_credential_rotation
+        from src.audit_trail import append_audit_event, verify_chain_integrity
+        from src.autonomy_governor import log_security_incident
+        leaks = scan_repository_for_secrets()
+        rot_due = check_credential_rotation()
+        if leaks:
+            log_security_incident(severity='SEV-1', category='secret_leak', detail=str(leaks), dry_run=dry_run)
+        append_audit_event(actor='main_ceo', action='nightly_run', target='empire_8_channels', permission_level='LEVEL_1_AUTONOMOUS', result=f'leaks={len(leaks)},rot_due={len(rot_due)}', dry_run=dry_run)
+        chain_ok, chain_msg = verify_chain_integrity()
+        print(f'[OK] v6.0 Pack 1 Security: leaks={len(leaks)}, rotation_due={len(rot_due)}, audit_chain={chain_ok} ({chain_msg})')
     except Exception as _me:
         print(f'[WARN] Channel memories/dashboard skipped: {_me}')
     try:
