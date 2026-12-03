@@ -3,7 +3,7 @@ import tempfile
 import unittest
 from pathlib import Path
 
-from src.opportunity_radar import run_opportunity_radar, score_outlier_videos
+from src.opportunity_radar import rank_and_prune_competitors, run_opportunity_radar, score_outlier_videos
 from src.content_genome import analyze_empire_genome
 from src.audience_psychology import analyze_audience_psychology
 from src.fatigue_predictor import predict_audience_fatigue
@@ -117,6 +117,19 @@ class TestV6Pack3Intelligence(unittest.TestCase):
         rev = estimate_revenue_readiness(SAMPLE_METRICS)
         self.assertEqual(rev["highest_rpm_format_channel"], "Roughly Smart")
         self.assertEqual(rev["ypp_unlocked_count"], 0)
+
+
+    def test_auto_discovery_filters_small_breakouts_and_prunes_stale(self):
+        candidates = [
+            {"channel_id": "UC_TOO_TINY", "handle": "@tiny", "subs": 120, "video_count": 5, "sample_video_views": 50000},
+            {"channel_id": "UC_MEGA", "handle": "@mega", "subs": 5_000_000, "video_count": 500, "sample_video_views": 1_000_000},
+            {"channel_id": "UC_FAST_SMALL", "handle": "@fastsmall", "subs": 8_000, "video_count": 20, "sample_video_views": 320_000},
+            {"channel_id": "UC_SLOW_MID", "handle": "@slowmid", "subs": 200_000, "video_count": 50, "sample_video_views": 10_000},
+        ]
+        ranked = rank_and_prune_competitors(candidates, max_keep=6)
+        self.assertEqual(len(ranked), 2)
+        self.assertEqual(ranked[0]["channel_id"], "UC_FAST_SMALL")
+        self.assertEqual(ranked[0]["breakout_ratio"], 40.0)
 
 
 if __name__ == "__main__":
