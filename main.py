@@ -741,6 +741,14 @@ def main() -> int:
     except Exception as _me:
         print(f'[WARN] Channel memories/dashboard skipped: {_me}')
     try:
+        from src.analytics_v2 import run_analytics_v2
+        an_res = run_analytics_v2(metrics, dry_run=dry_run)
+        if an_res.get("report_lines"):
+            report_html += f"\n{DIVIDER}\n📈 <b>10. ANALYTICS v2 (Shorts retention &amp; growth)</b>\n" + "\n".join(an_res["report_lines"])
+        print(f"[OK] Analytics v2: status={an_res['status']} ok={an_res['ok']}/{an_res['configured']}")
+    except Exception as _ae:
+        print(f"[WARN] Analytics v2 skipped: {_ae}")
+    try:
         from src.cross_repo_manager import run_cross_repo_autopilot
         auto_lines = run_cross_repo_autopilot(metrics, dry_run=dry_run)
         if auto_lines:
