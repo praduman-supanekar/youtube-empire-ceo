@@ -1,21 +1,21 @@
 {
-  "updated_at": "2026-12-02T23:56:42.746956+05:30",
+  "updated_at": "2026-12-03T11:16:44.953447+05:30",
   "niches_mapped": 8,
   "live_api_used": true,
   "hottest_breakouts": [
     {
       "channel": "MidnightPOV",
-      "top_multiplier": 47.57,
+      "top_multiplier": 47.96,
       "title": "a rainy night 🌧️ lofi rain for deep focus"
     },
     {
       "channel": "Roughly Smart",
-      "top_multiplier": 16.61,
+      "top_multiplier": 16.55,
       "title": "Banned and Controversial Foods"
     },
     {
       "channel": "Inside & Beyond",
-      "top_multiplier": 14.57,
+      "top_multiplier": 14.01,
       "title": "Scientists Said This Wave Was Impossible"
     },
     {
@@ -25,7 +25,7 @@
     },
     {
       "channel": "DoggoLogic",
-      "top_multiplier": 4.64,
+      "top_multiplier": 4.65,
       "title": "Todd on his way to heal everyone's broken heart ❤️‍🩹"
     }
   ],
@@ -54,16 +54,16 @@
       "top_outliers": [
         {
           "title": "Todd on his way to heal everyone's broken heart ❤️‍🩹",
-          "views": 1409805,
-          "views_per_hour": 6440.4,
-          "outlier_multiplier": 4.64,
+          "views": 1415483,
+          "views_per_hour": 6148.9,
+          "outlier_multiplier": 4.65,
           "source_handle": "@TuckerBudzyn"
         },
         {
           "title": "They understood the assignment 🤭",
-          "views": 828818,
+          "views": 828846,
           "views_per_hour": 37.3,
-          "outlier_multiplier": 2.73,
+          "outlier_multiplier": 2.72,
           "source_handle": "@MayaPolarBear"
         }
       ],
@@ -81,23 +81,23 @@
       "top_outliers": [
         {
           "title": "a rainy night 🌧️ lofi rain for deep focus",
-          "views": 630994,
-          "views_per_hour": 1881.3,
-          "outlier_multiplier": 47.57,
+          "views": 638840,
+          "views_per_hour": 1842.1,
+          "outlier_multiplier": 47.96,
           "source_handle": "@LofiGirl"
         },
         {
           "title": "christmas lofi 🎄 8 hours of cozy holiday music",
-          "views": 183946,
-          "views_per_hour": 7242.0,
-          "outlier_multiplier": 13.87,
+          "views": 234293,
+          "views_per_hour": 6366.7,
+          "outlier_multiplier": 17.59,
           "source_handle": "@LofiGirl"
         },
         {
           "title": "oh no... not the flu... i'm devastated... *cough cough* #gta6 #gtavi #lifehack",
-          "views": 66682,
-          "views_per_hour": 197.9,
-          "outlier_multiplier": 5.03,
+          "views": 67126,
+          "views_per_hour": 192.7,
+          "outlier_multiplier": 5.04,
           "source_handle": "@LofiGirl"
         }
       ],
@@ -127,23 +127,23 @@
       "top_outliers": [
         {
           "title": "Scientists Said This Wave Was Impossible",
-          "views": 11702778,
-          "views_per_hour": 67881.5,
-          "outlier_multiplier": 14.57,
+          "views": 11911913,
+          "views_per_hour": 64809.1,
+          "outlier_multiplier": 14.01,
           "source_handle": "@Veritasium"
         },
         {
           "title": "Dying Is Complicated",
-          "views": 6907928,
-          "views_per_hour": 12999.5,
-          "outlier_multiplier": 8.6,
+          "views": 6929618,
+          "views_per_hour": 12766.4,
+          "outlier_multiplier": 8.15,
           "source_handle": "@Kurzgesagt"
         },
         {
           "title": "Randomness is a lie. Let me explain",
-          "views": 5576842,
-          "views_per_hour": 16702.1,
-          "outlier_multiplier": 6.94,
+          "views": 5627318,
+          "views_per_hour": 16296.9,
+          "outlier_multiplier": 6.62,
           "source_handle": "@Veritasium"
         }
       ],
@@ -161,14 +161,14 @@
       "top_outliers": [
         {
           "title": "The Human Centipede 2 is Gross #horrorecaps",
-          "views": 22909,
+          "views": 22910,
           "views_per_hour": 0.5,
           "outlier_multiplier": 10.05,
           "source_handle": "@MovieRecaps"
         },
         {
           "title": "TEETH | Horror Recaps | Ep. 18",
-          "views": 8182,
+          "views": 8186,
           "views_per_hour": 0.2,
           "outlier_multiplier": 3.59,
           "source_handle": "@MovieRecaps"
@@ -188,23 +188,23 @@
       "top_outliers": [
         {
           "title": "Banned and Controversial Foods",
-          "views": 10411352,
-          "views_per_hour": 441.0,
-          "outlier_multiplier": 16.61,
+          "views": 10412798,
+          "views_per_hour": 440.8,
+          "outlier_multiplier": 16.55,
           "source_handle": "@SamONellaAcademy"
         },
         {
           "title": "Pliny Explains it All: The Historia Naturalis Abridged (Books I-II)",
-          "views": 9528925,
-          "views_per_hour": 561.2,
-          "outlier_multiplier": 15.2,
+          "views": 9529966,
+          "views_per_hour": 560.9,
+          "outlier_multiplier": 15.14,
           "source_handle": "@SamONellaAcademy"
         },
         {
           "title": "Presidential Pets: a Brief History",
-          "views": 6033715,
-          "views_per_hour": 232.6,
-          "outlier_multiplier": 9.62,
+          "views": 6034321,
+          "views_per_hour": 232.5,
+          "outlier_multiplier": 9.59,
           "source_handle": "@SamONellaAcademy"
         }
       ],
@@ -218,9 +218,17 @@
         "@LankyBox"
       ],
       "videos_scanned": 16,
-      "outliers_found": 0,
-      "top_outliers": [],
-      "recommended_directive_angle": "Test high-curiosity angle around: roblox story, brookhaven twist"
+      "outliers_found": 1,
+      "top_outliers": [
+        {
+          "title": "GTA VI",
+          "views": 1728511,
+          "views_per_hour": 14428.3,
+          "outlier_multiplier": 2.94,
+          "source_handle": "@Flamingo"
+        }
+      ],
+      "recommended_directive_angle": "GTA VI"
     }
   }
 }

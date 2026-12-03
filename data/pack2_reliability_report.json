@@ -1,12 +1,12 @@
 {
   "health": {
-    "checked_at": "2026-12-02T23:56:38.397450+05:30",
+    "checked_at": "2026-12-03T11:16:39.366730+05:30",
     "health_score": 100,
     "status": "HEALTHY",
     "deductions": []
   },
   "publishing": {
-    "checked_at": "2026-12-02T23:56:38.389924+05:30",
+    "checked_at": "2026-12-03T11:16:39.356582+05:30",
     "total_channels": 8,
     "verified_count": 8,
     "failed_count": 0,
@@ -20,13 +20,6 @@
         "issues": []
       },
       {
-        "channel": "Inside & Beyond",
-        "status": "VERIFIED",
-        "privacy": "unknown",
-        "hours_since_upload": null,
-        "issues": []
-      },
-      {
         "channel": "MidnightPOV",
         "status": "VERIFIED",
         "privacy": "unknown",
@@ -34,7 +27,21 @@
         "issues": []
       },
       {
+        "channel": "ThePancham",
+        "status": "VERIFIED",
+        "privacy": "unknown",
+        "hours_since_upload": null,
+        "issues": []
+      },
+      {
         "channel": "FlickMind",
+        "status": "VERIFIED",
+        "privacy": "unknown",
+        "hours_since_upload": null,
+        "issues": []
+      },
+      {
+        "channel": "Inside & Beyond",
         "status": "VERIFIED",
         "privacy": "unknown",
         "hours_since_upload": null,
@@ -55,13 +62,6 @@
         "issues": []
       },
       {
-        "channel": "ThePancham",
-        "status": "VERIFIED",
-        "privacy": "unknown",
-        "hours_since_upload": null,
-        "issues": []
-      },
-      {
         "channel": "BloxTwist",
         "status": "VERIFIED",
         "privacy": "unknown",
@@ -71,17 +71,17 @@
     ]
   },
   "resource_cfo": {
-    "updated_at": "2026-12-02T23:56:38.389952+05:30",
+    "updated_at": "2026-12-03T11:16:39.356610+05:30",
     "budget_inr": 0,
     "strict_zero_cost": true,
     "overall_risk": "LOW",
     "quotas": {
       "github_actions_min_monthly": {
-        "used": 72.0,
+        "used": 108.0,
         "limit": 2000.0,
         "unit": "min",
         "period": "monthly",
-        "utilization_pct": 3.6,
+        "utilization_pct": 5.4,
         "projected_pct": 54.0,
         "risk": "LOW"
       },
@@ -126,7 +126,7 @@
     "throttle_recommendations": []
   },
   "repo_drift": {
-    "audited_at": "2026-12-02T23:56:38.390214+05:30",
+    "audited_at": "2026-12-03T11:16:39.356908+05:30",
     "channels_audited": 8,
     "drift_score": 100,
     "findings_count": 0,
@@ -135,15 +135,15 @@
   },
   "backup": {
     "latest": {
-      "timestamp_ist": "2026-12-02T23:56:38.390416+05:30",
-      "archive": "data/backups/empire_backup_20261202_235638.zip",
+      "timestamp_ist": "2026-12-03T11:16:39.357149+05:30",
+      "archive": "data/backups/empire_backup_20261203_111639.zip",
       "file_count": 26,
       "dry_run": false,
-      "manifest_hash": "59fa9970a2ec2703dabe405dbf670848fac2a769f25396bdd50e0ab7007f044f"
+      "manifest_hash": "486a58cc89c6008aa6edf9956a9212f9aabff487725a1fbc219740c905bb1ecb"
     },
     "restore_verified": true,
     "verify_detail": {
-      "archive": "data/backups/empire_backup_20261202_235638.zip",
+      "archive": "data/backups/empire_backup_20261203_111639.zip",
       "verified_files": 26,
       "total_files": 26,
       "mismatches": []
