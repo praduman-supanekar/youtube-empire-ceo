@@ -23,14 +23,14 @@ from src.security_guard import (
 )
 
 REPO_MAP: dict[str, tuple[str, str]] = {
-    "PanchamDocs":     ("panchamsupanekar/daily-shorts-bot", "GH_PAT_PANCHAMSUPANEKAR"),
-    "DoggoLogic":      ("theuntolditihasofficial-ship-it/doggo-banter-bot", "GH_PAT_ACC2"),
-    "MidnightPOV":     ("theuntolditihasofficial-ship-it/midnight-pov-shorts", "GH_PAT_ACC2"),
-    "ThePancham":      ("pradumansupanekar/horror-stories-bot", "GH_PAT_ACC3"),
-    "Inside & Beyond": ("pradumansupanekar/inside-and-beyond-bot", "GH_PAT_ACC3"),
+    "PanchamDocs":     ("pancham2008/daily-shorts-bot", "GH_PAT_PANCHAM2008"),
+    "DoggoLogic":      ("pancham2008/doggo-banter-bot", "GH_PAT_PANCHAM2008"),
+    "MidnightPOV":     ("pancham2008/midnight-pov-shorts", "GH_PAT_PANCHAM2008"),
+    "ThePancham":      ("pancham2008/horror-stories-bot", "GH_PAT_PANCHAM2008"),
+    "Inside & Beyond": ("pancham2008/inside-and-beyond-bot", "GH_PAT_PANCHAM2008"),
     "FlickMind":       ("pancham2008/flickmind-recaps-bot", "GH_PAT_PANCHAM2008"),
-    "Roughly Smart":   ("roughlysmartyt/roughly-smart-bot", "GH_PAT_ROUGHLYSMART"),
-    "BloxTwist":       ("nannyasupanekar/bloxcine-telegram-youtube-factory", "GH_PAT_BLOXTWIST"),
+    "Roughly Smart":   ("pancham2008/roughly-smart-bot", "GH_PAT_PANCHAM2008"),
+    "BloxTwist":       ("pancham2008/bloxcine-telegram-youtube-factory", "GH_PAT_PANCHAM2008"),
 }
 
 
