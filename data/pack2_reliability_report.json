@@ -1,12 +1,12 @@
 {
   "health": {
-    "checked_at": "2026-12-03T16:30:31.170682+05:30",
+    "checked_at": "2026-12-03T16:49:30.329645+05:30",
     "health_score": 100,
     "status": "HEALTHY",
     "deductions": []
   },
   "publishing": {
-    "checked_at": "2026-12-03T16:30:31.164858+05:30",
+    "checked_at": "2026-12-03T16:49:30.321982+05:30",
     "total_channels": 8,
     "verified_count": 8,
     "failed_count": 0,
@@ -71,7 +71,7 @@
     ]
   },
   "resource_cfo": {
-    "updated_at": "2026-12-03T16:30:31.164881+05:30",
+    "updated_at": "2026-12-03T16:49:30.322011+05:30",
     "budget_inr": 0,
     "strict_zero_cost": true,
     "overall_risk": "LOW",
@@ -126,7 +126,7 @@
     "throttle_recommendations": []
   },
   "repo_drift": {
-    "audited_at": "2026-12-03T16:30:31.165084+05:30",
+    "audited_at": "2026-12-03T16:49:30.322283+05:30",
     "channels_audited": 8,
     "drift_score": 100,
     "findings_count": 0,
@@ -135,15 +135,15 @@
   },
   "backup": {
     "latest": {
-      "timestamp_ist": "2026-12-03T16:30:31.165232+05:30",
-      "archive": "data/backups/empire_backup_20261203_163031.zip",
+      "timestamp_ist": "2026-12-03T16:49:30.322491+05:30",
+      "archive": "data/backups/empire_backup_20261203_164930.zip",
       "file_count": 26,
       "dry_run": false,
-      "manifest_hash": "7ff7dffa308784fa55521cae9810e262133c3048f85220e95425827883ff28e9"
+      "manifest_hash": "f0307a6e74e57ee703a22503c11efaa52a5d8003228532a9af8e8bbe3f77520c"
     },
     "restore_verified": true,
     "verify_detail": {
-      "archive": "data/backups/empire_backup_20261203_163031.zip",
+      "archive": "data/backups/empire_backup_20261203_164930.zip",
       "verified_files": 26,
       "total_files": 26,
       "mismatches": []

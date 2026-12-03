@@ -1,6 +1,6 @@
 {
   "ai_board": {
-    "convened_at": "2026-12-03T16:30:36.808990+05:30",
+    "convened_at": "2026-12-03T16:49:35.118284+05:30",
     "resolution": "SCALE_WINNING_NICHES_AT_ZERO_COST",
     "seats_count": 5,
     "votes": [
@@ -32,13 +32,13 @@
     ]
   },
   "opportunity_radar": {
-    "updated_at": "2026-12-03T16:30:36.808022+05:30",
+    "updated_at": "2026-12-03T16:49:35.116627+05:30",
     "niches_mapped": 8,
     "live_api_used": true,
     "hottest_breakouts": [
       {
         "channel": "MidnightPOV",
-        "top_multiplier": 48.13,
+        "top_multiplier": 48.07,
         "title": "a rainy night 🌧️ lofi rain for deep focus"
       },
       {
@@ -53,7 +53,7 @@
       },
       {
         "channel": "FlickMind",
-        "top_multiplier": 10.05,
+        "top_multiplier": 10.04,
         "title": "The Human Centipede 2 is Gross #horrorecaps"
       },
       {
@@ -87,8 +87,8 @@
         "top_outliers": [
           {
             "title": "Todd on his way to heal everyone's broken heart ❤️‍🩹",
-            "views": 1417401,
-            "views_per_hour": 6018.7,
+            "views": 1417427,
+            "views_per_hour": 6011.1,
             "outlier_multiplier": 4.65,
             "source_handle": "@TuckerBudzyn"
           },
@@ -114,22 +114,22 @@
         "top_outliers": [
           {
             "title": "a rainy night 🌧️ lofi rain for deep focus",
-            "views": 641628,
-            "views_per_hour": 1822.8,
-            "outlier_multiplier": 48.13,
+            "views": 641776,
+            "views_per_hour": 1821.7,
+            "outlier_multiplier": 48.07,
             "source_handle": "@LofiGirl"
           },
           {
             "title": "christmas lofi 🎄 8 hours of cozy holiday music",
-            "views": 246604,
-            "views_per_hour": 5871.5,
-            "outlier_multiplier": 18.5,
+            "views": 247176,
+            "views_per_hour": 5843.4,
+            "outlier_multiplier": 18.51,
             "source_handle": "@LofiGirl"
           },
           {
             "title": "oh no... not the flu... i'm devastated... *cough cough* #gta6 #gtavi #lifehack",
             "views": 67249,
-            "views_per_hour": 190.2,
+            "views_per_hour": 190.1,
             "outlier_multiplier": 5.04,
             "source_handle": "@LofiGirl"
           }
@@ -160,22 +160,22 @@
         "top_outliers": [
           {
             "title": "Scientists Said This Wave Was Impossible",
-            "views": 12014151,
-            "views_per_hour": 63566.9,
+            "views": 12017738,
+            "views_per_hour": 63485.1,
             "outlier_multiplier": 13.96,
             "source_handle": "@Veritasium"
           },
           {
             "title": "Dying Is Complicated",
-            "views": 6937767,
-            "views_per_hour": 12660.2,
+            "views": 6937946,
+            "views_per_hour": 12653.6,
             "outlier_multiplier": 8.06,
             "source_handle": "@Kurzgesagt"
           },
           {
             "title": "Randomness is a lie. Let me explain",
-            "views": 5647097,
-            "views_per_hour": 16111.5,
+            "views": 5647806,
+            "views_per_hour": 16099.8,
             "outlier_multiplier": 6.56,
             "source_handle": "@Veritasium"
           }
@@ -196,7 +196,7 @@
             "title": "The Human Centipede 2 is Gross #horrorecaps",
             "views": 22910,
             "views_per_hour": 0.5,
-            "outlier_multiplier": 10.05,
+            "outlier_multiplier": 10.04,
             "source_handle": "@MovieRecaps"
           },
           {
@@ -221,23 +221,23 @@
         "top_outliers": [
           {
             "title": "Banned and Controversial Foods",
-            "views": 10413681,
+            "views": 10413699,
             "views_per_hour": 440.8,
             "outlier_multiplier": 16.51,
             "source_handle": "@SamONellaAcademy"
           },
           {
             "title": "Pliny Explains it All: The Historia Naturalis Abridged (Books I-II)",
-            "views": 9530512,
+            "views": 9530527,
             "views_per_hour": 560.8,
             "outlier_multiplier": 15.11,
             "source_handle": "@SamONellaAcademy"
           },
           {
             "title": "Presidential Pets: a Brief History",
-            "views": 6034691,
+            "views": 6034699,
             "views_per_hour": 232.5,
-            "outlier_multiplier": 9.57,
+            "outlier_multiplier": 9.56,
             "source_handle": "@SamONellaAcademy"
           }
         ],
@@ -255,8 +255,8 @@
         "top_outliers": [
           {
             "title": "GTA VI",
-            "views": 1745171,
-            "views_per_hour": 13950.2,
+            "views": 1745534,
+            "views_per_hour": 13919.7,
             "outlier_multiplier": 2.93,
             "source_handle": "@Flamingo"
           }
@@ -270,7 +270,7 @@
     "archetype_ranking": [
       {
         "archetype": "direct_statement",
-        "avg_views": 177.0,
+        "avg_views": 182.5,
         "samples": 4
       },
       {
@@ -280,14 +280,14 @@
       },
       {
         "archetype": "curiosity_gap",
-        "avg_views": 45.0,
+        "avg_views": 45.7,
         "samples": 3
       }
     ],
     "channels": {
       "DoggoLogic": {
         "title": "Money vs Friends? Choose Fast! 😂 #Shorts",
-        "views": 686,
+        "views": 708,
         "archetypes": [
           "direct_statement"
         ],
@@ -309,7 +309,7 @@
       },
       "ThePancham": {
         "title": "Midnight Doorbell Glitch Reveals Hidden Listener",
-        "views": 123,
+        "views": 125,
         "archetypes": [
           "curiosity_gap"
         ],
@@ -433,14 +433,14 @@
     "alerts": [],
     "channels": {
       "DoggoLogic": {
-        "fatigue_risk": "LOW",
-        "decay_streak": 0,
-        "recommended_action": "Keep current winning format"
+        "fatigue_risk": "MEDIUM",
+        "decay_streak": 1,
+        "recommended_action": "Test fresh sub-topic angle next upload"
       },
       "MidnightPOV": {
-        "fatigue_risk": "LOW",
-        "decay_streak": 0,
-        "recommended_action": "Keep current winning format"
+        "fatigue_risk": "MEDIUM",
+        "decay_streak": 1,
+        "recommended_action": "Test fresh sub-topic angle next upload"
       },
       "ThePancham": {
         "fatigue_risk": "LOW",
@@ -448,14 +448,14 @@
         "recommended_action": "Keep current winning format"
       },
       "FlickMind": {
-        "fatigue_risk": "LOW",
-        "decay_streak": 0,
-        "recommended_action": "Keep current winning format"
+        "fatigue_risk": "MEDIUM",
+        "decay_streak": 1,
+        "recommended_action": "Test fresh sub-topic angle next upload"
       },
       "Inside & Beyond": {
-        "fatigue_risk": "LOW",
-        "decay_streak": 0,
-        "recommended_action": "Keep current winning format"
+        "fatigue_risk": "MEDIUM",
+        "decay_streak": 1,
+        "recommended_action": "Test fresh sub-topic angle next upload"
       },
       "PanchamDocs": {
         "fatigue_risk": "LOW",
@@ -475,15 +475,15 @@
     }
   },
   "video_autopsy": {
-    "empire_avg_latest_views": 155.7,
+    "empire_avg_latest_views": 159.1,
     "winners_count": 1,
     "underperformers_count": 5,
     "autopsies": [
       {
         "channel": "DoggoLogic",
         "verdict": "BREAKOUT_WINNER",
-        "views": 686,
-        "diagnosis": "Outperformed empire average (155.7) — replicate hook & pacing DNA",
+        "views": 708,
+        "diagnosis": "Outperformed empire average (159.1) — replicate hook & pacing DNA",
         "title": "Money vs Friends? Choose Fast! 😂 #Shorts"
       },
       {
@@ -539,28 +539,28 @@
         "channel": "DoggoLogic",
         "subs": 5,
         "total_views": 3473,
-        "latest_views": 686,
+        "latest_views": 708,
         "ypp_sub_progress_pct": 0.5,
         "ypp_view_progress_pct": 0.035,
-        "momentum_score": 660.2
+        "momentum_score": 673.5
       },
       {
         "channel": "MidnightPOV",
         "subs": 1,
-        "total_views": 1575,
+        "total_views": 1414,
         "latest_views": 246,
         "ypp_sub_progress_pct": 0.1,
-        "ypp_view_progress_pct": 0.016,
-        "momentum_score": 241.3
+        "ypp_view_progress_pct": 0.014,
+        "momentum_score": 233.3
       },
       {
         "channel": "ThePancham",
         "subs": 2,
         "total_views": 2333,
-        "latest_views": 123,
+        "latest_views": 125,
         "ypp_sub_progress_pct": 0.2,
         "ypp_view_progress_pct": 0.023,
-        "momentum_score": 220.4
+        "momentum_score": 221.7
       },
       {
         "channel": "PanchamDocs",
@@ -592,11 +592,11 @@
       {
         "channel": "Roughly Smart",
         "subs": 0,
-        "total_views": 1,
+        "total_views": 0,
         "latest_views": 1,
         "ypp_sub_progress_pct": 0.0,
         "ypp_view_progress_pct": 0.0,
-        "momentum_score": 0.7
+        "momentum_score": 0.6
       },
       {
         "channel": "BloxTwist",
@@ -618,23 +618,23 @@
         "expected_uplift_pct": 35.0,
         "risk_score": 0.2,
         "cost_inr": 0,
-        "projected_views": 210.2,
+        "projected_views": 214.8,
         "utility_score": 31.0
       },
       {
         "action": "rotate_hook_dna_and_layout",
-        "expected_uplift_pct": 10.0,
+        "expected_uplift_pct": 25.0,
         "risk_score": 0.25,
         "cost_inr": 0,
-        "projected_views": 171.3,
-        "utility_score": 5.0
+        "projected_views": 198.9,
+        "utility_score": 20.0
       },
       {
         "action": "keep_current_cadence",
         "expected_uplift_pct": 5.0,
         "risk_score": 0.1,
         "cost_inr": 0,
-        "projected_views": 163.5,
+        "projected_views": 167.1,
         "utility_score": 3.0
       }
     ]

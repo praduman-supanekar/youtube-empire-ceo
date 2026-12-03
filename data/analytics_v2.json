@@ -1,0 +1,354 @@
+{
+  "generated_utc": "2026-12-03T11:19:35Z",
+  "window_days": 28,
+  "channels": {
+    "PanchamDocs": {
+      "window_days": 28,
+      "start": "2026-11-05",
+      "end": "2026-12-02",
+      "totals": {
+        "views": 2029,
+        "minutes_watched": 758,
+        "avg_duration_sec": 38.0,
+        "avg_view_pct": 70.7,
+        "likes": 86,
+        "comments": 4,
+        "shares": 2,
+        "subs_gained": 8,
+        "subs_lost": 1
+      },
+      "traffic": {
+        "shorts_feed_pct": 92.4,
+        "top_sources": [
+          {
+            "source": "SHORTS",
+            "pct": 92.4
+          },
+          {
+            "source": "YT_SEARCH",
+            "pct": 4.2
+          },
+          {
+            "source": "EXT_URL",
+            "pct": 1.7
+          }
+        ]
+      },
+      "verdict": {
+        "status": "ok",
+        "eligible": 9,
+        "needed": 5,
+        "median_avp": 73.4,
+        "winners": [
+          {
+            "video_id": "E4fdIeblvuk",
+            "title": "72 Days Adrift: Andes Miracle Survival Story #Shorts",
+            "views": 407,
+            "avp": 111.6,
+            "avg_duration_sec": 68.0,
+            "subs_gained": 4
+          },
+          {
+            "video_id": "wLsT5OSy2VI",
+            "title": "The $30M Gold Lost on SS Central America #Shorts",
+            "views": 34,
+            "avp": 92.6,
+            "avg_duration_sec": 62.0,
+            "subs_gained": 0
+          }
+        ],
+        "weak": [
+          {
+            "video_id": "fjSI5nigKbM",
+            "title": "The $200 Doorbell That Costs $1,200 #Shorts",
+            "views": 918,
+            "avp": 44.7,
+            "avg_duration_sec": 19.0,
+            "subs_gained": 0
+          },
+          {
+            "video_id": "rMn0zVW8slM",
+            "title": "The $299 Bill That Will Bankrupt You #Shorts",
+            "views": 45,
+            "avp": 45.5,
+            "avg_duration_sec": 20.0,
+            "subs_gained": 0
+          }
+        ]
+      }
+    },
+    "DoggoLogic": {
+      "window_days": 28,
+      "start": "2026-11-05",
+      "end": "2026-12-02",
+      "totals": {
+        "views": 3279,
+        "minutes_watched": 463,
+        "avg_duration_sec": 17.0,
+        "avg_view_pct": 43.3,
+        "likes": 56,
+        "comments": 8,
+        "shares": 0,
+        "subs_gained": 1,
+        "subs_lost": 0
+      },
+      "traffic": {
+        "shorts_feed_pct": 95.4,
+        "top_sources": [
+          {
+            "source": "SHORTS",
+            "pct": 95.4
+          },
+          {
+            "source": "YT_SEARCH",
+            "pct": 3.0
+          },
+          {
+            "source": "YT_OTHER_PAGE",
+            "pct": 1.3
+          }
+        ]
+      },
+      "verdict": {
+        "status": "ok",
+        "eligible": 7,
+        "needed": 5,
+        "median_avp": 34.7,
+        "winners": [
+          {
+            "video_id": "mWq5NN0f01c",
+            "title": "Infinite Pizza vs Cash? 🤔 #Shorts",
+            "views": 1321,
+            "avp": 51.5,
+            "avg_duration_sec": 17.0,
+            "subs_gained": 0
+          },
+          {
+            "video_id": "kfS6JryZLbo",
+            "title": "When Your AI Therapist Calls a Fire “Growth Opportunity” 😂 #Shorts",
+            "views": 30,
+            "avp": 43.9,
+            "avg_duration_sec": 27.0,
+            "subs_gained": 0
+          }
+        ],
+        "weak": []
+      }
+    },
+    "MidnightPOV": {
+      "window_days": 28,
+      "start": "2026-11-05",
+      "end": "2026-12-02",
+      "totals": {
+        "views": 1235,
+        "minutes_watched": 78,
+        "avg_duration_sec": 10.0,
+        "avg_view_pct": 105.5,
+        "likes": 17,
+        "comments": 2,
+        "shares": 0,
+        "subs_gained": 1,
+        "subs_lost": 0
+      },
+      "traffic": {
+        "shorts_feed_pct": 96.6,
+        "top_sources": [
+          {
+            "source": "SHORTS",
+            "pct": 96.6
+          },
+          {
+            "source": "YT_CHANNEL",
+            "pct": 1.1
+          },
+          {
+            "source": "YT_SEARCH",
+            "pct": 1.1
+          }
+        ]
+      },
+      "verdict": {
+        "status": "insufficient_data",
+        "eligible": 3,
+        "needed": 5,
+        "winners": [],
+        "weak": []
+      }
+    },
+    "ThePancham": {
+      "window_days": 28,
+      "start": "2026-11-05",
+      "end": "2026-12-02",
+      "totals": {
+        "views": 986,
+        "minutes_watched": 148,
+        "avg_duration_sec": 20.0,
+        "avg_view_pct": 39.8,
+        "likes": 7,
+        "comments": 2,
+        "shares": 2,
+        "subs_gained": 2,
+        "subs_lost": 1
+      },
+      "traffic": {
+        "shorts_feed_pct": 94.3,
+        "top_sources": [
+          {
+            "source": "SHORTS",
+            "pct": 94.3
+          },
+          {
+            "source": "YT_SEARCH",
+            "pct": 5.7
+          },
+          {
+            "source": "NO_LINK_OTHER",
+            "pct": 0.0
+          }
+        ]
+      },
+      "verdict": {
+        "status": "insufficient_data",
+        "eligible": 2,
+        "needed": 5,
+        "winners": [],
+        "weak": []
+      }
+    },
+    "Inside & Beyond": {
+      "window_days": 28,
+      "start": "2026-11-05",
+      "end": "2026-12-02",
+      "totals": {
+        "views": 97,
+        "minutes_watched": 18,
+        "avg_duration_sec": 28.0,
+        "avg_view_pct": 62.7,
+        "likes": 4,
+        "comments": 2,
+        "shares": 0,
+        "subs_gained": 3,
+        "subs_lost": 2
+      },
+      "traffic": {
+        "shorts_feed_pct": 92.8,
+        "top_sources": [
+          {
+            "source": "SHORTS",
+            "pct": 92.8
+          },
+          {
+            "source": "YT_SEARCH",
+            "pct": 4.1
+          },
+          {
+            "source": "EXT_URL",
+            "pct": 2.1
+          }
+        ]
+      },
+      "verdict": {
+        "status": "insufficient_data",
+        "eligible": 2,
+        "needed": 5,
+        "winners": [],
+        "weak": []
+      }
+    },
+    "FlickMind": {
+      "window_days": 28,
+      "start": "2026-11-05",
+      "end": "2026-12-02",
+      "totals": {
+        "views": 1401,
+        "minutes_watched": 314,
+        "avg_duration_sec": 24.0,
+        "avg_view_pct": 66.6,
+        "likes": 21,
+        "comments": 2,
+        "shares": 0,
+        "subs_gained": 2,
+        "subs_lost": 1
+      },
+      "traffic": {
+        "shorts_feed_pct": 88.0,
+        "top_sources": [
+          {
+            "source": "SHORTS",
+            "pct": 88.0
+          },
+          {
+            "source": "YT_SEARCH",
+            "pct": 11.0
+          },
+          {
+            "source": "YT_OTHER_PAGE",
+            "pct": 0.5
+          }
+        ]
+      },
+      "verdict": {
+        "status": "insufficient_data",
+        "eligible": 2,
+        "needed": 5,
+        "winners": [],
+        "weak": []
+      }
+    },
+    "Roughly Smart": {
+      "window_days": 28,
+      "start": "2026-11-05",
+      "end": "2026-12-02",
+      "totals": {
+        "views": 0,
+        "minutes_watched": 0,
+        "avg_duration_sec": 0.0,
+        "avg_view_pct": 0.0,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "subs_gained": 0,
+        "subs_lost": 0
+      },
+      "traffic": {
+        "shorts_feed_pct": 0.0,
+        "top_sources": []
+      },
+      "verdict": {
+        "status": "insufficient_data",
+        "eligible": 0,
+        "needed": 5,
+        "winners": [],
+        "weak": []
+      }
+    },
+    "BloxTwist": {
+      "window_days": 28,
+      "start": "2026-11-05",
+      "end": "2026-12-02",
+      "totals": {
+        "views": 0,
+        "minutes_watched": 0,
+        "avg_duration_sec": 0.0,
+        "avg_view_pct": 0.0,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "subs_gained": 0,
+        "subs_lost": 0
+      },
+      "traffic": {
+        "shorts_feed_pct": 0.0,
+        "top_sources": []
+      },
+      "verdict": {
+        "status": "insufficient_data",
+        "eligible": 0,
+        "needed": 5,
+        "winners": [],
+        "weak": []
+      }
+    }
+  },
+  "errors": {}
+}

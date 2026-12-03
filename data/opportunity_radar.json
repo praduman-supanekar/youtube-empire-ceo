@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-03T16:30:36.808022+05:30",
+  "updated_at": "2026-12-03T16:49:35.116627+05:30",
   "niches_mapped": 8,
   "live_api_used": true,
   "hottest_breakouts": [
     {
       "channel": "MidnightPOV",
-      "top_multiplier": 48.13,
+      "top_multiplier": 48.07,
       "title": "a rainy night 🌧️ lofi rain for deep focus"
     },
     {
@@ -20,7 +20,7 @@
     },
     {
       "channel": "FlickMind",
-      "top_multiplier": 10.05,
+      "top_multiplier": 10.04,
       "title": "The Human Centipede 2 is Gross #horrorecaps"
     },
     {
@@ -54,8 +54,8 @@
       "top_outliers": [
         {
           "title": "Todd on his way to heal everyone's broken heart ❤️‍🩹",
-          "views": 1417401,
-          "views_per_hour": 6018.7,
+          "views": 1417427,
+          "views_per_hour": 6011.1,
           "outlier_multiplier": 4.65,
           "source_handle": "@TuckerBudzyn"
         },
@@ -81,22 +81,22 @@
       "top_outliers": [
         {
           "title": "a rainy night 🌧️ lofi rain for deep focus",
-          "views": 641628,
-          "views_per_hour": 1822.8,
-          "outlier_multiplier": 48.13,
+          "views": 641776,
+          "views_per_hour": 1821.7,
+          "outlier_multiplier": 48.07,
           "source_handle": "@LofiGirl"
         },
         {
           "title": "christmas lofi 🎄 8 hours of cozy holiday music",
-          "views": 246604,
-          "views_per_hour": 5871.5,
-          "outlier_multiplier": 18.5,
+          "views": 247176,
+          "views_per_hour": 5843.4,
+          "outlier_multiplier": 18.51,
           "source_handle": "@LofiGirl"
         },
         {
           "title": "oh no... not the flu... i'm devastated... *cough cough* #gta6 #gtavi #lifehack",
           "views": 67249,
-          "views_per_hour": 190.2,
+          "views_per_hour": 190.1,
           "outlier_multiplier": 5.04,
           "source_handle": "@LofiGirl"
         }
@@ -127,22 +127,22 @@
       "top_outliers": [
         {
           "title": "Scientists Said This Wave Was Impossible",
-          "views": 12014151,
-          "views_per_hour": 63566.9,
+          "views": 12017738,
+          "views_per_hour": 63485.1,
           "outlier_multiplier": 13.96,
           "source_handle": "@Veritasium"
         },
         {
           "title": "Dying Is Complicated",
-          "views": 6937767,
-          "views_per_hour": 12660.2,
+          "views": 6937946,
+          "views_per_hour": 12653.6,
           "outlier_multiplier": 8.06,
           "source_handle": "@Kurzgesagt"
         },
         {
           "title": "Randomness is a lie. Let me explain",
-          "views": 5647097,
-          "views_per_hour": 16111.5,
+          "views": 5647806,
+          "views_per_hour": 16099.8,
           "outlier_multiplier": 6.56,
           "source_handle": "@Veritasium"
         }
@@ -163,7 +163,7 @@
           "title": "The Human Centipede 2 is Gross #horrorecaps",
           "views": 22910,
           "views_per_hour": 0.5,
-          "outlier_multiplier": 10.05,
+          "outlier_multiplier": 10.04,
           "source_handle": "@MovieRecaps"
         },
         {
@@ -188,23 +188,23 @@
       "top_outliers": [
         {
           "title": "Banned and Controversial Foods",
-          "views": 10413681,
+          "views": 10413699,
           "views_per_hour": 440.8,
           "outlier_multiplier": 16.51,
           "source_handle": "@SamONellaAcademy"
         },
         {
           "title": "Pliny Explains it All: The Historia Naturalis Abridged (Books I-II)",
-          "views": 9530512,
+          "views": 9530527,
           "views_per_hour": 560.8,
           "outlier_multiplier": 15.11,
           "source_handle": "@SamONellaAcademy"
         },
         {
           "title": "Presidential Pets: a Brief History",
-          "views": 6034691,
+          "views": 6034699,
           "views_per_hour": 232.5,
-          "outlier_multiplier": 9.57,
+          "outlier_multiplier": 9.56,
           "source_handle": "@SamONellaAcademy"
         }
       ],
@@ -222,8 +222,8 @@
       "top_outliers": [
         {
           "title": "GTA VI",
-          "views": 1745171,
-          "views_per_hour": 13950.2,
+          "views": 1745534,
+          "views_per_hour": 13919.7,
           "outlier_multiplier": 2.93,
           "source_handle": "@Flamingo"
         }

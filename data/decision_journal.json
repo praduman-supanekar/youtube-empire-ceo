@@ -286,6 +286,32 @@
       "reason": "very small sample (<3 videos)",
       "result": "Directives + Radar synced (NORMAL, conf=0.5)",
       "dry_run": false
+    },
+    {
+      "decision_id": "dec_eead3fd9c8",
+      "timestamp_utc": "2026-12-03T11:19:43Z",
+      "channel": "FlickMind",
+      "trigger": "nightly_health",
+      "problem": "Run #46933264843 failed attempt 2",
+      "chosen_action": "escalate_to_owner",
+      "permission_level": "LEVEL_1_AUTONOMOUS",
+      "confidence": 0.92,
+      "reason": "Repeat failure — blind retry stopped",
+      "result": "Escalated",
+      "dry_run": false
+    },
+    {
+      "decision_id": "dec_3d379b915c",
+      "timestamp_utc": "2026-12-03T11:19:44Z",
+      "channel": "Inside & Beyond",
+      "trigger": "nightly_health",
+      "problem": "Run #46930562678 failed attempt 2",
+      "chosen_action": "escalate_to_owner",
+      "permission_level": "LEVEL_1_AUTONOMOUS",
+      "confidence": 0.92,
+      "reason": "Repeat failure — blind retry stopped",
+      "result": "Escalated",
+      "dry_run": false
     }
   ],
   "idempotency_keys": [
