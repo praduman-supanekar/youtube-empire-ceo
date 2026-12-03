@@ -749,6 +749,17 @@ def main() -> int:
     except Exception as _ae:
         print(f"[WARN] Analytics v2 skipped: {_ae}")
     try:
+        from src.comment_manager import run_comment_manager
+        cm_res = run_comment_manager(dry_run=dry_run)
+        if cm_res.get("status") == "ok":
+            report_html += (
+                f"\n{DIVIDER}\n💬 <b>11. CENTRALIZED COMMENT MANAGER (Phase B)</b>\n"
+                f"• Spam Held: <b>{cm_res['held_spam']}</b> | Human Drafts Sent for Approval: <b>{cm_res['drafts_queued']}</b> | Self/Already-Replied Skipped: <b>{cm_res['skipped_self']}</b>"
+            )
+        print(f"[OK] Comment Manager: {cm_res}")
+    except Exception as _cm_e:
+        print(f"[WARN] Comment Manager skipped: {_cm_e}")
+    try:
         from src.cross_repo_manager import run_cross_repo_autopilot
         auto_lines = run_cross_repo_autopilot(metrics, dry_run=dry_run)
         if auto_lines:
