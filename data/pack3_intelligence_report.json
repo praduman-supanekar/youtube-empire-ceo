@@ -1,6 +1,6 @@
 {
   "ai_board": {
-    "convened_at": "2026-12-03T11:16:44.954885+05:30",
+    "convened_at": "2026-12-03T16:30:36.808990+05:30",
     "resolution": "SCALE_WINNING_NICHES_AT_ZERO_COST",
     "seats_count": 5,
     "votes": [
@@ -32,23 +32,23 @@
     ]
   },
   "opportunity_radar": {
-    "updated_at": "2026-12-03T11:16:44.953447+05:30",
+    "updated_at": "2026-12-03T16:30:36.808022+05:30",
     "niches_mapped": 8,
     "live_api_used": true,
     "hottest_breakouts": [
       {
         "channel": "MidnightPOV",
-        "top_multiplier": 47.96,
+        "top_multiplier": 48.13,
         "title": "a rainy night 🌧️ lofi rain for deep focus"
       },
       {
         "channel": "Roughly Smart",
-        "top_multiplier": 16.55,
+        "top_multiplier": 16.51,
         "title": "Banned and Controversial Foods"
       },
       {
         "channel": "Inside & Beyond",
-        "top_multiplier": 14.01,
+        "top_multiplier": 13.96,
         "title": "Scientists Said This Wave Was Impossible"
       },
       {
@@ -87,14 +87,14 @@
         "top_outliers": [
           {
             "title": "Todd on his way to heal everyone's broken heart ❤️‍🩹",
-            "views": 1415483,
-            "views_per_hour": 6148.9,
+            "views": 1417401,
+            "views_per_hour": 6018.7,
             "outlier_multiplier": 4.65,
             "source_handle": "@TuckerBudzyn"
           },
           {
             "title": "They understood the assignment 🤭",
-            "views": 828846,
+            "views": 828858,
             "views_per_hour": 37.3,
             "outlier_multiplier": 2.72,
             "source_handle": "@MayaPolarBear"
@@ -114,22 +114,22 @@
         "top_outliers": [
           {
             "title": "a rainy night 🌧️ lofi rain for deep focus",
-            "views": 638840,
-            "views_per_hour": 1842.1,
-            "outlier_multiplier": 47.96,
+            "views": 641628,
+            "views_per_hour": 1822.8,
+            "outlier_multiplier": 48.13,
             "source_handle": "@LofiGirl"
           },
           {
             "title": "christmas lofi 🎄 8 hours of cozy holiday music",
-            "views": 234293,
-            "views_per_hour": 6366.7,
-            "outlier_multiplier": 17.59,
+            "views": 246604,
+            "views_per_hour": 5871.5,
+            "outlier_multiplier": 18.5,
             "source_handle": "@LofiGirl"
           },
           {
             "title": "oh no... not the flu... i'm devastated... *cough cough* #gta6 #gtavi #lifehack",
-            "views": 67126,
-            "views_per_hour": 192.7,
+            "views": 67249,
+            "views_per_hour": 190.2,
             "outlier_multiplier": 5.04,
             "source_handle": "@LofiGirl"
           }
@@ -160,23 +160,23 @@
         "top_outliers": [
           {
             "title": "Scientists Said This Wave Was Impossible",
-            "views": 11911913,
-            "views_per_hour": 64809.1,
-            "outlier_multiplier": 14.01,
+            "views": 12014151,
+            "views_per_hour": 63566.9,
+            "outlier_multiplier": 13.96,
             "source_handle": "@Veritasium"
           },
           {
             "title": "Dying Is Complicated",
-            "views": 6929618,
-            "views_per_hour": 12766.4,
-            "outlier_multiplier": 8.15,
+            "views": 6937767,
+            "views_per_hour": 12660.2,
+            "outlier_multiplier": 8.06,
             "source_handle": "@Kurzgesagt"
           },
           {
             "title": "Randomness is a lie. Let me explain",
-            "views": 5627318,
-            "views_per_hour": 16296.9,
-            "outlier_multiplier": 6.62,
+            "views": 5647097,
+            "views_per_hour": 16111.5,
+            "outlier_multiplier": 6.56,
             "source_handle": "@Veritasium"
           }
         ],
@@ -221,23 +221,23 @@
         "top_outliers": [
           {
             "title": "Banned and Controversial Foods",
-            "views": 10412798,
+            "views": 10413681,
             "views_per_hour": 440.8,
-            "outlier_multiplier": 16.55,
+            "outlier_multiplier": 16.51,
             "source_handle": "@SamONellaAcademy"
           },
           {
             "title": "Pliny Explains it All: The Historia Naturalis Abridged (Books I-II)",
-            "views": 9529966,
-            "views_per_hour": 560.9,
-            "outlier_multiplier": 15.14,
+            "views": 9530512,
+            "views_per_hour": 560.8,
+            "outlier_multiplier": 15.11,
             "source_handle": "@SamONellaAcademy"
           },
           {
             "title": "Presidential Pets: a Brief History",
-            "views": 6034321,
+            "views": 6034691,
             "views_per_hour": 232.5,
-            "outlier_multiplier": 9.59,
+            "outlier_multiplier": 9.57,
             "source_handle": "@SamONellaAcademy"
           }
         ],
@@ -255,9 +255,9 @@
         "top_outliers": [
           {
             "title": "GTA VI",
-            "views": 1728511,
-            "views_per_hour": 14428.3,
-            "outlier_multiplier": 2.94,
+            "views": 1745171,
+            "views_per_hour": 13950.2,
+            "outlier_multiplier": 2.93,
             "source_handle": "@Flamingo"
           }
         ],
@@ -270,24 +270,24 @@
     "archetype_ranking": [
       {
         "archetype": "direct_statement",
-        "avg_views": 168.8,
+        "avg_views": 177.0,
         "samples": 4
       },
       {
         "archetype": "fear_suspense",
-        "avg_views": 109.0,
+        "avg_views": 122.5,
         "samples": 2
       },
       {
         "archetype": "curiosity_gap",
-        "avg_views": 38.0,
+        "avg_views": 45.0,
         "samples": 3
       }
     ],
     "channels": {
       "DoggoLogic": {
         "title": "Money vs Friends? Choose Fast! 😂 #Shorts",
-        "views": 656,
+        "views": 686,
         "archetypes": [
           "direct_statement"
         ],
@@ -298,7 +298,7 @@
       },
       "MidnightPOV": {
         "title": "When the night whispers back 🌧️ #Shorts",
-        "views": 219,
+        "views": 246,
         "archetypes": [
           "fear_suspense"
         ],
@@ -309,7 +309,7 @@
       },
       "ThePancham": {
         "title": "Midnight Doorbell Glitch Reveals Hidden Listener",
-        "views": 102,
+        "views": 123,
         "archetypes": [
           "curiosity_gap"
         ],
@@ -320,7 +320,7 @@
       },
       "FlickMind": {
         "title": "One Observation Saves Him 🔎 #Shorts",
-        "views": 16,
+        "views": 19,
         "archetypes": [
           "direct_statement"
         ],
@@ -475,21 +475,21 @@
     }
   },
   "video_autopsy": {
-    "empire_avg_latest_views": 144.1,
+    "empire_avg_latest_views": 155.7,
     "winners_count": 1,
     "underperformers_count": 5,
     "autopsies": [
       {
         "channel": "DoggoLogic",
         "verdict": "BREAKOUT_WINNER",
-        "views": 656,
-        "diagnosis": "Outperformed empire average (144.1) — replicate hook & pacing DNA",
+        "views": 686,
+        "diagnosis": "Outperformed empire average (155.7) — replicate hook & pacing DNA",
         "title": "Money vs Friends? Choose Fast! 😂 #Shorts"
       },
       {
         "channel": "FlickMind",
         "verdict": "UNDERPERFORMER",
-        "views": 16,
+        "views": 19,
         "diagnosis": "weak_3s_hook_or_low_topic_demand",
         "fix": "Apply high-outlier topic from Opportunity Radar + punchier 3s opening",
         "title": "One Observation Saves Him 🔎 #Shorts"
@@ -539,64 +539,64 @@
         "channel": "DoggoLogic",
         "subs": 5,
         "total_views": 3473,
-        "latest_views": 656,
+        "latest_views": 686,
         "ypp_sub_progress_pct": 0.5,
         "ypp_view_progress_pct": 0.035,
-        "momentum_score": 642.2
+        "momentum_score": 660.2
       },
       {
         "channel": "MidnightPOV",
         "subs": 1,
-        "total_views": 1414,
-        "latest_views": 219,
+        "total_views": 1575,
+        "latest_views": 246,
         "ypp_sub_progress_pct": 0.1,
-        "ypp_view_progress_pct": 0.014,
-        "momentum_score": 217.1
+        "ypp_view_progress_pct": 0.016,
+        "momentum_score": 241.3
       },
       {
         "channel": "ThePancham",
         "subs": 2,
-        "total_views": 1380,
-        "latest_views": 102,
+        "total_views": 2333,
+        "latest_views": 123,
         "ypp_sub_progress_pct": 0.2,
-        "ypp_view_progress_pct": 0.014,
-        "momentum_score": 160.2
+        "ypp_view_progress_pct": 0.023,
+        "momentum_score": 220.4
       },
       {
         "channel": "PanchamDocs",
         "subs": 7,
-        "total_views": 756,
+        "total_views": 759,
         "latest_views": 2,
         "ypp_sub_progress_pct": 0.7,
         "ypp_view_progress_pct": 0.008,
-        "momentum_score": 144.0
+        "momentum_score": 144.2
       },
       {
         "channel": "FlickMind",
         "subs": 6,
         "total_views": 113,
-        "latest_views": 16,
+        "latest_views": 19,
         "ypp_sub_progress_pct": 0.6,
         "ypp_view_progress_pct": 0.001,
-        "momentum_score": 105.2
+        "momentum_score": 107.0
       },
       {
         "channel": "Inside & Beyond",
         "subs": 2,
-        "total_views": 183,
+        "total_views": 199,
         "latest_views": 13,
         "ypp_sub_progress_pct": 0.2,
         "ypp_view_progress_pct": 0.002,
-        "momentum_score": 47.0
+        "momentum_score": 47.8
       },
       {
         "channel": "Roughly Smart",
         "subs": 0,
-        "total_views": 0,
+        "total_views": 1,
         "latest_views": 1,
         "ypp_sub_progress_pct": 0.0,
         "ypp_view_progress_pct": 0.0,
-        "momentum_score": 0.6
+        "momentum_score": 0.7
       },
       {
         "channel": "BloxTwist",
@@ -618,7 +618,7 @@
         "expected_uplift_pct": 35.0,
         "risk_score": 0.2,
         "cost_inr": 0,
-        "projected_views": 194.5,
+        "projected_views": 210.2,
         "utility_score": 31.0
       },
       {
@@ -626,7 +626,7 @@
         "expected_uplift_pct": 10.0,
         "risk_score": 0.25,
         "cost_inr": 0,
-        "projected_views": 158.5,
+        "projected_views": 171.3,
         "utility_score": 5.0
       },
       {
@@ -634,7 +634,7 @@
         "expected_uplift_pct": 5.0,
         "risk_score": 0.1,
         "cost_inr": 0,
-        "projected_views": 151.3,
+        "projected_views": 163.5,
         "utility_score": 3.0
       }
     ]
