@@ -2,7 +2,7 @@ name: Daily Empire CEO Report
 
 on:
   # schedule:
-  #   - cron: '45 12 * * *'
+  #   - cron: '30 16 * * *'
   workflow_dispatch:
     inputs:
       dry_run:
@@ -28,12 +28,12 @@ jobs:
       - name: Install dependencies
         run: pip install -r requirements.txt
 
-      - name: Run v6.0 Automated Safety & Reliability Tests (29 tests)
+      - name: Run v6.0 Automated Safety, Reliability & Analytics Tests (43 tests)
         run: python -m unittest discover -s tests -v
 
       - name: Run Master Empire CEO Bot v6.0
         env:
-          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_API_KEY: ${{ secrets.MINI_API_KEY || secrets.GEMINI_API_KEY }}
           GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
@@ -48,12 +48,17 @@ jobs:
           YT_TOKEN_FLICKMIND: ${{ secrets.YT_TOKEN_FLICKMIND }}
           YT_TOKEN_ROUGHLY: ${{ secrets.YT_TOKEN_ROUGHLY }}
           YT_TOKEN_BLOXTWIST: ${{ secrets.YT_TOKEN_BLOXTWIST }}
-          GH_PAT_PANCHAMSUPANEKAR: ${{ secrets.GH_PAT_PANCHAMSUPANEKAR }}
+          YTA_CLIENT_ID: ${{ secrets.YTA_CLIENT_ID || secrets.YOUTUBE_CLIENT_ID }}
+          YTA_CLIENT_SECRET: ${{ secrets.YTA_CLIENT_SECRET || secrets.YOUTUBE_CLIENT_SECRET }}
+          YTA_TOKEN_DOCS: ${{ secrets.YTA_TOKEN_DOCS || secrets.YT_TOKEN_DOCS }}
+          YTA_TOKEN_DOGGO: ${{ secrets.YTA_TOKEN_DOGGO || secrets.YT_TOKEN_DOGGO }}
+          YTA_TOKEN_POV: ${{ secrets.YTA_TOKEN_POV || secrets.YT_TOKEN_POV }}
+          YTA_TOKEN_HORROR: ${{ secrets.YTA_TOKEN_HORROR || secrets.YT_TOKEN_HORROR }}
+          YTA_TOKEN_SCIENCE: ${{ secrets.YTA_TOKEN_SCIENCE || secrets.YT_TOKEN_SCIENCE }}
+          YTA_TOKEN_FLICKMIND: ${{ secrets.YTA_TOKEN_FLICKMIND || secrets.YT_TOKEN_FLICKMIND }}
+          YTA_TOKEN_ROUGHLY: ${{ secrets.YTA_TOKEN_ROUGHLY || secrets.YT_TOKEN_ROUGHLY }}
+          YTA_TOKEN_BLOXTWIST: ${{ secrets.YTA_TOKEN_BLOXTWIST || secrets.YT_TOKEN_BLOXTWIST }}
           GH_PAT_PANCHAM2008: ${{ secrets.GH_PAT_PANCHAM2008 }}
-          GH_PAT_ACC2: ${{ secrets.GH_PAT_ACC2 }}
-          GH_PAT_ACC3: ${{ secrets.GH_PAT_ACC3 }}
-          GH_PAT_ROUGHLYSMART: ${{ secrets.GH_PAT_ROUGHLYSMART }}
-          GH_PAT_BLOXTWIST: ${{ secrets.GH_PAT_BLOXTWIST }}
           DRY_RUN: ${{ github.event.inputs.dry_run || 'false' }}
         run: python main.py
 
@@ -63,5 +68,6 @@ jobs:
           git config user.name "empire-ceo-bot"
           git config user.email "empire-ceo-bot@users.noreply.github.com"
           git add data/ docs/ config/
-          git diff --staged --quiet || git commit -m "chore: update daily empire v6.0 snapshot & reports"
+          git diff --staged --quiet || git commit -m "chore: update daily empire v6.0 + analytics v2 snapshot"
+          git pull --rebase --autostash origin main
           git push
