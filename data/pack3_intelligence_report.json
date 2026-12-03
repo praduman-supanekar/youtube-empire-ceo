@@ -1,7 +1,7 @@
 {
   "ai_board": {
-    "convened_at": "2026-12-03T16:49:35.118284+05:30",
-    "resolution": "SCALE_WINNING_NICHES_AT_ZERO_COST",
+    "convened_at": "2026-12-03T22:00:37.407042+05:30",
+    "resolution": "ROTATE_FATIGUED_CHANNELS_AND_SCALE_WINNERS",
     "seats_count": 5,
     "votes": [
       {
@@ -21,8 +21,8 @@
       },
       {
         "seat": "Audience_Psychologist",
-        "vote": "KEEP_WINNING_DNA",
-        "reason": "High-fatigue channels: 0"
+        "vote": "ROTATE_CREATIVE",
+        "reason": "High-fatigue channels: 2"
       },
       {
         "seat": "Operations_Chief",
@@ -32,24 +32,24 @@
     ]
   },
   "opportunity_radar": {
-    "updated_at": "2026-12-03T16:49:35.116627+05:30",
+    "updated_at": "2026-12-03T22:00:37.405619+05:30",
     "niches_mapped": 8,
     "live_api_used": true,
     "hottest_breakouts": [
       {
         "channel": "MidnightPOV",
-        "top_multiplier": 48.07,
+        "top_multiplier": 48.17,
         "title": "a rainy night 🌧️ lofi rain for deep focus"
       },
       {
-        "channel": "Roughly Smart",
-        "top_multiplier": 16.51,
-        "title": "Banned and Controversial Foods"
+        "channel": "Inside & Beyond",
+        "top_multiplier": 19.2,
+        "title": "Scientists Said This Wave Was Impossible"
       },
       {
-        "channel": "Inside & Beyond",
-        "top_multiplier": 13.96,
-        "title": "Scientists Said This Wave Was Impossible"
+        "channel": "Roughly Smart",
+        "top_multiplier": 16.47,
+        "title": "Banned and Controversial Foods"
       },
       {
         "channel": "FlickMind",
@@ -87,16 +87,16 @@
         "top_outliers": [
           {
             "title": "Todd on his way to heal everyone's broken heart ❤️‍🩹",
-            "views": 1417427,
-            "views_per_hour": 6011.1,
+            "views": 1418610,
+            "views_per_hour": 5886.3,
             "outlier_multiplier": 4.65,
             "source_handle": "@TuckerBudzyn"
           },
           {
             "title": "They understood the assignment 🤭",
-            "views": 828858,
+            "views": 828871,
             "views_per_hour": 37.3,
-            "outlier_multiplier": 2.72,
+            "outlier_multiplier": 2.71,
             "source_handle": "@MayaPolarBear"
           }
         ],
@@ -114,22 +114,22 @@
         "top_outliers": [
           {
             "title": "a rainy night 🌧️ lofi rain for deep focus",
-            "views": 641776,
-            "views_per_hour": 1821.7,
-            "outlier_multiplier": 48.07,
+            "views": 644080,
+            "views_per_hour": 1801.6,
+            "outlier_multiplier": 48.17,
             "source_handle": "@LofiGirl"
           },
           {
             "title": "christmas lofi 🎄 8 hours of cozy holiday music",
-            "views": 247176,
-            "views_per_hour": 5843.4,
-            "outlier_multiplier": 18.51,
+            "views": 257157,
+            "views_per_hour": 5413.8,
+            "outlier_multiplier": 19.23,
             "source_handle": "@LofiGirl"
           },
           {
             "title": "oh no... not the flu... i'm devastated... *cough cough* #gta6 #gtavi #lifehack",
-            "views": 67249,
-            "views_per_hour": 190.1,
+            "views": 67359,
+            "views_per_hour": 187.6,
             "outlier_multiplier": 5.04,
             "source_handle": "@LofiGirl"
           }
@@ -156,27 +156,27 @@
           "@Ridddle"
         ],
         "videos_scanned": 16,
-        "outliers_found": 4,
+        "outliers_found": 5,
         "top_outliers": [
           {
             "title": "Scientists Said This Wave Was Impossible",
-            "views": 12017738,
-            "views_per_hour": 63485.1,
-            "outlier_multiplier": 13.96,
+            "views": 12089191,
+            "views_per_hour": 62155.2,
+            "outlier_multiplier": 19.2,
             "source_handle": "@Veritasium"
           },
           {
             "title": "Dying Is Complicated",
-            "views": 6937946,
-            "views_per_hour": 12653.6,
-            "outlier_multiplier": 8.06,
+            "views": 6943311,
+            "views_per_hour": 12544.4,
+            "outlier_multiplier": 11.03,
             "source_handle": "@Kurzgesagt"
           },
           {
             "title": "Randomness is a lie. Let me explain",
-            "views": 5647806,
-            "views_per_hour": 16099.8,
-            "outlier_multiplier": 6.56,
+            "views": 5661754,
+            "views_per_hour": 15903.8,
+            "outlier_multiplier": 8.99,
             "source_handle": "@Veritasium"
           }
         ],
@@ -221,23 +221,23 @@
         "top_outliers": [
           {
             "title": "Banned and Controversial Foods",
-            "views": 10413699,
-            "views_per_hour": 440.8,
-            "outlier_multiplier": 16.51,
+            "views": 10414014,
+            "views_per_hour": 440.7,
+            "outlier_multiplier": 16.47,
             "source_handle": "@SamONellaAcademy"
           },
           {
             "title": "Pliny Explains it All: The Historia Naturalis Abridged (Books I-II)",
-            "views": 9530527,
-            "views_per_hour": 560.8,
-            "outlier_multiplier": 15.11,
+            "views": 9530783,
+            "views_per_hour": 560.6,
+            "outlier_multiplier": 15.07,
             "source_handle": "@SamONellaAcademy"
           },
           {
             "title": "Presidential Pets: a Brief History",
-            "views": 6034699,
+            "views": 6034884,
             "views_per_hour": 232.5,
-            "outlier_multiplier": 9.56,
+            "outlier_multiplier": 9.54,
             "source_handle": "@SamONellaAcademy"
           }
         ],
@@ -255,9 +255,9 @@
         "top_outliers": [
           {
             "title": "GTA VI",
-            "views": 1745534,
-            "views_per_hour": 13919.7,
-            "outlier_multiplier": 2.93,
+            "views": 1754187,
+            "views_per_hour": 13431.8,
+            "outlier_multiplier": 2.92,
             "source_handle": "@Flamingo"
           }
         ],
@@ -270,85 +270,74 @@
     "archetype_ranking": [
       {
         "archetype": "direct_statement",
-        "avg_views": 182.5,
-        "samples": 4
-      },
-      {
-        "archetype": "fear_suspense",
-        "avg_views": 122.5,
-        "samples": 2
+        "avg_views": 43.5,
+        "samples": 6
       },
       {
         "archetype": "curiosity_gap",
-        "avg_views": 45.7,
-        "samples": 3
+        "avg_views": 1.5,
+        "samples": 2
+      },
+      {
+        "archetype": "fear_suspense",
+        "avg_views": -1.0,
+        "samples": 1
       }
     ],
     "channels": {
-      "DoggoLogic": {
-        "title": "Money vs Friends? Choose Fast! 😂 #Shorts",
-        "views": 708,
+      "MidnightPOV": {
+        "title": "Who’s watching me? 🌧️ #Shorts",
+        "views": 130,
         "archetypes": [
           "direct_statement"
         ],
-        "word_count": 7,
+        "word_count": 5,
         "has_question": true,
         "has_number": false,
         "concise_hook": true
       },
-      "MidnightPOV": {
-        "title": "When the night whispers back 🌧️ #Shorts",
-        "views": 246,
+      "DoggoLogic": {
+        "title": "Choose Money or Friends? 🤔 #Shorts",
+        "views": 66,
         "archetypes": [
-          "fear_suspense"
+          "direct_statement"
         ],
-        "word_count": 7,
-        "has_question": false,
+        "word_count": 6,
+        "has_question": true,
         "has_number": false,
         "concise_hook": true
       },
       "ThePancham": {
-        "title": "Midnight Doorbell Glitch Reveals Hidden Listener",
-        "views": 125,
-        "archetypes": [
-          "curiosity_gap"
-        ],
-        "word_count": 6,
-        "has_question": false,
-        "has_number": false,
-        "concise_hook": true
-      },
-      "FlickMind": {
-        "title": "One Observation Saves Him 🔎 #Shorts",
-        "views": 19,
+        "title": "The 3:12 AM Doorbell Glitch That Won't Stop 😱 #S",
+        "views": 36,
         "archetypes": [
           "direct_statement"
         ],
-        "word_count": 6,
+        "word_count": 10,
         "has_question": false,
-        "has_number": false,
-        "concise_hook": true
-      },
-      "Inside & Beyond": {
-        "title": "How a Hidden Sound Highway Lets Whales Talk Acro",
-        "views": 13,
-        "archetypes": [
-          "curiosity_gap"
-        ],
-        "word_count": 9,
-        "has_question": false,
-        "has_number": false,
+        "has_number": true,
         "concise_hook": true
       },
       "PanchamDocs": {
-        "title": "FBI Countdown Tactic That Cracked a 1975 Heist #",
-        "views": 2,
+        "title": "The Tiny Bolt That Caused Two Fatal 737 Max Cras",
+        "views": 28,
         "archetypes": [
           "direct_statement"
         ],
-        "word_count": 9,
+        "word_count": 10,
         "has_question": false,
         "has_number": true,
+        "concise_hook": true
+      },
+      "Inside & Beyond": {
+        "title": "What Happens If You Touch Saturn's Rings? 🌌 #Sho",
+        "views": 4,
+        "archetypes": [
+          "curiosity_gap"
+        ],
+        "word_count": 9,
+        "has_question": true,
+        "has_number": false,
         "concise_hook": true
       },
       "Roughly Smart": {
@@ -360,6 +349,17 @@
         "word_count": 6,
         "has_question": false,
         "has_number": true,
+        "concise_hook": true
+      },
+      "FlickMind": {
+        "title": "One Observation Saves Him 😱 #Shorts",
+        "views": 0,
+        "archetypes": [
+          "direct_statement"
+        ],
+        "word_count": 6,
+        "has_question": false,
+        "has_number": false,
         "concise_hook": true
       },
       "BloxTwist": {
@@ -378,15 +378,15 @@
   },
   "audience_psychology": {
     "channel_psychology": {
-      "DoggoLogic": {
-        "primary_driver": "humor_empathy",
-        "retention_lever": "relatable pet inner monologue + punchline",
-        "engagement_index_pct": 0.0,
-        "resonance": "NEEDS_STRONGER_HOOK"
-      },
       "MidnightPOV": {
         "primary_driver": "nostalgia_mood",
         "retention_lever": "ambient loop + emotional caption sync",
+        "engagement_index_pct": 0.0,
+        "resonance": "NEEDS_STRONGER_HOOK"
+      },
+      "DoggoLogic": {
+        "primary_driver": "humor_empathy",
+        "retention_lever": "relatable pet inner monologue + punchline",
         "engagement_index_pct": 0.0,
         "resonance": "NEEDS_STRONGER_HOOK"
       },
@@ -396,9 +396,9 @@
         "engagement_index_pct": 0.0,
         "resonance": "NEEDS_STRONGER_HOOK"
       },
-      "FlickMind": {
-        "primary_driver": "narrative_tension",
-        "retention_lever": "instant conflict hook + twist reveal",
+      "PanchamDocs": {
+        "primary_driver": "curiosity_awe",
+        "retention_lever": "3s visual payoff + rapid escalation",
         "engagement_index_pct": 0.0,
         "resonance": "NEEDS_STRONGER_HOOK"
       },
@@ -408,15 +408,15 @@
         "engagement_index_pct": 0.0,
         "resonance": "NEEDS_STRONGER_HOOK"
       },
-      "PanchamDocs": {
-        "primary_driver": "curiosity_awe",
-        "retention_lever": "3s visual payoff + rapid escalation",
-        "engagement_index_pct": 0.0,
-        "resonance": "NEEDS_STRONGER_HOOK"
-      },
       "Roughly Smart": {
         "primary_driver": "intellectual_humor",
         "retention_lever": "witty storytelling + visual gags",
+        "engagement_index_pct": 0.0,
+        "resonance": "NEEDS_STRONGER_HOOK"
+      },
+      "FlickMind": {
+        "primary_driver": "narrative_tension",
+        "retention_lever": "instant conflict hook + twist reveal",
         "engagement_index_pct": 0.0,
         "resonance": "NEEDS_STRONGER_HOOK"
       },
@@ -429,40 +429,43 @@
     }
   },
   "fatigue_predictor": {
-    "high_risk_count": 0,
-    "alerts": [],
+    "high_risk_count": 2,
+    "alerts": [
+      "MidnightPOV: audience fatigue risk HIGH (2 consecutive drops)",
+      "Inside & Beyond: audience fatigue risk HIGH (2 consecutive drops)"
+    ],
     "channels": {
-      "DoggoLogic": {
-        "fatigue_risk": "MEDIUM",
-        "decay_streak": 1,
-        "recommended_action": "Test fresh sub-topic angle next upload"
-      },
       "MidnightPOV": {
-        "fatigue_risk": "MEDIUM",
-        "decay_streak": 1,
-        "recommended_action": "Test fresh sub-topic angle next upload"
+        "fatigue_risk": "HIGH",
+        "decay_streak": 2,
+        "recommended_action": "Rotate hook archetype & visual layout immediately"
       },
-      "ThePancham": {
+      "DoggoLogic": {
         "fatigue_risk": "LOW",
         "decay_streak": 0,
         "recommended_action": "Keep current winning format"
       },
-      "FlickMind": {
-        "fatigue_risk": "MEDIUM",
-        "decay_streak": 1,
-        "recommended_action": "Test fresh sub-topic angle next upload"
-      },
-      "Inside & Beyond": {
+      "ThePancham": {
         "fatigue_risk": "MEDIUM",
         "decay_streak": 1,
         "recommended_action": "Test fresh sub-topic angle next upload"
       },
       "PanchamDocs": {
-        "fatigue_risk": "LOW",
-        "decay_streak": 0,
-        "recommended_action": "Keep current winning format"
+        "fatigue_risk": "MEDIUM",
+        "decay_streak": 1,
+        "recommended_action": "Test fresh sub-topic angle next upload"
+      },
+      "Inside & Beyond": {
+        "fatigue_risk": "HIGH",
+        "decay_streak": 2,
+        "recommended_action": "Rotate hook archetype & visual layout immediately"
       },
       "Roughly Smart": {
+        "fatigue_risk": "MEDIUM",
+        "decay_streak": 1,
+        "recommended_action": "Test fresh sub-topic angle next upload"
+      },
+      "FlickMind": {
         "fatigue_risk": "LOW",
         "decay_streak": 0,
         "recommended_action": "Keep current winning format"
@@ -475,40 +478,32 @@
     }
   },
   "video_autopsy": {
-    "empire_avg_latest_views": 159.1,
+    "empire_avg_latest_views": 44.2,
     "winners_count": 1,
     "underperformers_count": 5,
     "autopsies": [
       {
-        "channel": "DoggoLogic",
+        "channel": "MidnightPOV",
         "verdict": "BREAKOUT_WINNER",
-        "views": 708,
-        "diagnosis": "Outperformed empire average (159.1) — replicate hook & pacing DNA",
-        "title": "Money vs Friends? Choose Fast! 😂 #Shorts"
-      },
-      {
-        "channel": "FlickMind",
-        "verdict": "UNDERPERFORMER",
-        "views": 19,
-        "diagnosis": "weak_3s_hook_or_low_topic_demand",
-        "fix": "Apply high-outlier topic from Opportunity Radar + punchier 3s opening",
-        "title": "One Observation Saves Him 🔎 #Shorts"
-      },
-      {
-        "channel": "Inside & Beyond",
-        "verdict": "UNDERPERFORMER",
-        "views": 13,
-        "diagnosis": "weak_3s_hook_or_low_topic_demand",
-        "fix": "Apply high-outlier topic from Opportunity Radar + punchier 3s opening",
-        "title": "How a Hidden Sound Highway Lets Whales Talk Acro"
+        "views": 130,
+        "diagnosis": "Outperformed empire average (44.2) — replicate hook & pacing DNA",
+        "title": "Who’s watching me? 🌧️ #Shorts"
       },
       {
         "channel": "PanchamDocs",
         "verdict": "UNDERPERFORMER",
-        "views": 2,
+        "views": 28,
         "diagnosis": "weak_3s_hook_or_low_topic_demand",
         "fix": "Apply high-outlier topic from Opportunity Radar + punchier 3s opening",
-        "title": "FBI Countdown Tactic That Cracked a 1975 Heist #"
+        "title": "The Tiny Bolt That Caused Two Fatal 737 Max Cras"
+      },
+      {
+        "channel": "Inside & Beyond",
+        "verdict": "UNDERPERFORMER",
+        "views": 4,
+        "diagnosis": "weak_3s_hook_or_low_topic_demand",
+        "fix": "Apply high-outlier topic from Opportunity Radar + punchier 3s opening",
+        "title": "What Happens If You Touch Saturn's Rings? 🌌 #Sho"
       },
       {
         "channel": "Roughly Smart",
@@ -517,6 +512,14 @@
         "diagnosis": "weak_3s_hook_or_low_topic_demand",
         "fix": "Apply high-outlier topic from Opportunity Radar + punchier 3s opening",
         "title": "5 Historical Ideas That Failed Instantly"
+      },
+      {
+        "channel": "FlickMind",
+        "verdict": "UNDERPERFORMER",
+        "views": 0,
+        "diagnosis": "weak_3s_hook_or_low_topic_demand",
+        "fix": "Apply high-outlier topic from Opportunity Radar + punchier 3s opening",
+        "title": "One Observation Saves Him 😱 #Shorts"
       },
       {
         "channel": "BloxTwist",
@@ -537,66 +540,66 @@
     "niche_ranking": [
       {
         "channel": "DoggoLogic",
-        "subs": 5,
-        "total_views": 3473,
-        "latest_views": 708,
-        "ypp_sub_progress_pct": 0.5,
-        "ypp_view_progress_pct": 0.035,
-        "momentum_score": 673.5
+        "subs": 6,
+        "total_views": 4037,
+        "latest_views": 66,
+        "ypp_sub_progress_pct": 0.6,
+        "ypp_view_progress_pct": 0.04,
+        "momentum_score": 331.5
+      },
+      {
+        "channel": "ThePancham",
+        "subs": 3,
+        "total_views": 2333,
+        "latest_views": 36,
+        "ypp_sub_progress_pct": 0.3,
+        "ypp_view_progress_pct": 0.023,
+        "momentum_score": 183.2
+      },
+      {
+        "channel": "PanchamDocs",
+        "subs": 8,
+        "total_views": 759,
+        "latest_views": 28,
+        "ypp_sub_progress_pct": 0.8,
+        "ypp_view_progress_pct": 0.008,
+        "momentum_score": 174.8
       },
       {
         "channel": "MidnightPOV",
         "subs": 1,
-        "total_views": 1414,
-        "latest_views": 246,
+        "total_views": 1575,
+        "latest_views": 130,
         "ypp_sub_progress_pct": 0.1,
-        "ypp_view_progress_pct": 0.014,
-        "momentum_score": 233.3
-      },
-      {
-        "channel": "ThePancham",
-        "subs": 2,
-        "total_views": 2333,
-        "latest_views": 125,
-        "ypp_sub_progress_pct": 0.2,
-        "ypp_view_progress_pct": 0.023,
-        "momentum_score": 221.7
-      },
-      {
-        "channel": "PanchamDocs",
-        "subs": 7,
-        "total_views": 759,
-        "latest_views": 2,
-        "ypp_sub_progress_pct": 0.7,
-        "ypp_view_progress_pct": 0.008,
-        "momentum_score": 144.2
+        "ypp_view_progress_pct": 0.016,
+        "momentum_score": 171.8
       },
       {
         "channel": "FlickMind",
         "subs": 6,
         "total_views": 113,
-        "latest_views": 19,
+        "latest_views": 0,
         "ypp_sub_progress_pct": 0.6,
         "ypp_view_progress_pct": 0.001,
-        "momentum_score": 107.0
+        "momentum_score": 95.7
       },
       {
         "channel": "Inside & Beyond",
         "subs": 2,
         "total_views": 199,
-        "latest_views": 13,
+        "latest_views": 4,
         "ypp_sub_progress_pct": 0.2,
         "ypp_view_progress_pct": 0.002,
-        "momentum_score": 47.8
+        "momentum_score": 42.4
       },
       {
         "channel": "Roughly Smart",
         "subs": 0,
-        "total_views": 0,
+        "total_views": 1,
         "latest_views": 1,
         "ypp_sub_progress_pct": 0.0,
         "ypp_view_progress_pct": 0.0,
-        "momentum_score": 0.6
+        "momentum_score": 0.7
       },
       {
         "channel": "BloxTwist",
@@ -618,23 +621,23 @@
         "expected_uplift_pct": 35.0,
         "risk_score": 0.2,
         "cost_inr": 0,
-        "projected_views": 214.8,
+        "projected_views": 67.5,
         "utility_score": 31.0
       },
       {
         "action": "rotate_hook_dna_and_layout",
-        "expected_uplift_pct": 25.0,
+        "expected_uplift_pct": 10.0,
         "risk_score": 0.25,
         "cost_inr": 0,
-        "projected_views": 198.9,
-        "utility_score": 20.0
+        "projected_views": 55.0,
+        "utility_score": 5.0
       },
       {
         "action": "keep_current_cadence",
         "expected_uplift_pct": 5.0,
         "risk_score": 0.1,
         "cost_inr": 0,
-        "projected_views": 167.1,
+        "projected_views": 52.5,
         "utility_score": 3.0
       }
     ]
@@ -654,20 +657,6 @@
     "ypp_unlocked_count": 0,
     "channels": [
       {
-        "channel": "DoggoLogic",
-        "format": "daily_shorts",
-        "ypp_unlocked": false,
-        "subs_remaining_for_ypp": 995,
-        "illustrative_rpm_usd_range": [
-          0.04,
-          0.12
-        ],
-        "estimated_current_usd_range": [
-          0.0,
-          0.0
-        ]
-      },
-      {
         "channel": "MidnightPOV",
         "format": "daily_shorts",
         "ypp_unlocked": false,
@@ -682,10 +671,10 @@
         ]
       },
       {
-        "channel": "ThePancham",
+        "channel": "DoggoLogic",
         "format": "daily_shorts",
         "ypp_unlocked": false,
-        "subs_remaining_for_ypp": 998,
+        "subs_remaining_for_ypp": 994,
         "illustrative_rpm_usd_range": [
           0.04,
           0.12
@@ -696,10 +685,24 @@
         ]
       },
       {
-        "channel": "FlickMind",
+        "channel": "ThePancham",
         "format": "daily_shorts",
         "ypp_unlocked": false,
-        "subs_remaining_for_ypp": 994,
+        "subs_remaining_for_ypp": 997,
+        "illustrative_rpm_usd_range": [
+          0.04,
+          0.12
+        ],
+        "estimated_current_usd_range": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "channel": "PanchamDocs",
+        "format": "daily_shorts",
+        "ypp_unlocked": false,
+        "subs_remaining_for_ypp": 992,
         "illustrative_rpm_usd_range": [
           0.04,
           0.12
@@ -724,20 +727,6 @@
         ]
       },
       {
-        "channel": "PanchamDocs",
-        "format": "daily_shorts",
-        "ypp_unlocked": false,
-        "subs_remaining_for_ypp": 993,
-        "illustrative_rpm_usd_range": [
-          0.04,
-          0.12
-        ],
-        "estimated_current_usd_range": [
-          0.0,
-          0.0
-        ]
-      },
-      {
         "channel": "Roughly Smart",
         "format": "biweekly_longform",
         "ypp_unlocked": false,
@@ -745,6 +734,20 @@
         "illustrative_rpm_usd_range": [
           3.0,
           8.0
+        ],
+        "estimated_current_usd_range": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "channel": "FlickMind",
+        "format": "daily_shorts",
+        "ypp_unlocked": false,
+        "subs_remaining_for_ypp": 994,
+        "illustrative_rpm_usd_range": [
+          0.04,
+          0.12
         ],
         "estimated_current_usd_range": [
           0.0,

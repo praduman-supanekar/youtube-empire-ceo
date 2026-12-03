@@ -1,22 +1,22 @@
 {
-  "updated_at": "2026-12-03T16:49:35.116627+05:30",
+  "updated_at": "2026-12-03T22:00:37.405619+05:30",
   "niches_mapped": 8,
   "live_api_used": true,
   "hottest_breakouts": [
     {
       "channel": "MidnightPOV",
-      "top_multiplier": 48.07,
+      "top_multiplier": 48.17,
       "title": "a rainy night 🌧️ lofi rain for deep focus"
     },
     {
-      "channel": "Roughly Smart",
-      "top_multiplier": 16.51,
-      "title": "Banned and Controversial Foods"
+      "channel": "Inside & Beyond",
+      "top_multiplier": 19.2,
+      "title": "Scientists Said This Wave Was Impossible"
     },
     {
-      "channel": "Inside & Beyond",
-      "top_multiplier": 13.96,
-      "title": "Scientists Said This Wave Was Impossible"
+      "channel": "Roughly Smart",
+      "top_multiplier": 16.47,
+      "title": "Banned and Controversial Foods"
     },
     {
       "channel": "FlickMind",
@@ -54,16 +54,16 @@
       "top_outliers": [
         {
           "title": "Todd on his way to heal everyone's broken heart ❤️‍🩹",
-          "views": 1417427,
-          "views_per_hour": 6011.1,
+          "views": 1418610,
+          "views_per_hour": 5886.3,
           "outlier_multiplier": 4.65,
           "source_handle": "@TuckerBudzyn"
         },
         {
           "title": "They understood the assignment 🤭",
-          "views": 828858,
+          "views": 828871,
           "views_per_hour": 37.3,
-          "outlier_multiplier": 2.72,
+          "outlier_multiplier": 2.71,
           "source_handle": "@MayaPolarBear"
         }
       ],
@@ -81,22 +81,22 @@
       "top_outliers": [
         {
           "title": "a rainy night 🌧️ lofi rain for deep focus",
-          "views": 641776,
-          "views_per_hour": 1821.7,
-          "outlier_multiplier": 48.07,
+          "views": 644080,
+          "views_per_hour": 1801.6,
+          "outlier_multiplier": 48.17,
           "source_handle": "@LofiGirl"
         },
         {
           "title": "christmas lofi 🎄 8 hours of cozy holiday music",
-          "views": 247176,
-          "views_per_hour": 5843.4,
-          "outlier_multiplier": 18.51,
+          "views": 257157,
+          "views_per_hour": 5413.8,
+          "outlier_multiplier": 19.23,
           "source_handle": "@LofiGirl"
         },
         {
           "title": "oh no... not the flu... i'm devastated... *cough cough* #gta6 #gtavi #lifehack",
-          "views": 67249,
-          "views_per_hour": 190.1,
+          "views": 67359,
+          "views_per_hour": 187.6,
           "outlier_multiplier": 5.04,
           "source_handle": "@LofiGirl"
         }
@@ -123,27 +123,27 @@
         "@Ridddle"
       ],
       "videos_scanned": 16,
-      "outliers_found": 4,
+      "outliers_found": 5,
       "top_outliers": [
         {
           "title": "Scientists Said This Wave Was Impossible",
-          "views": 12017738,
-          "views_per_hour": 63485.1,
-          "outlier_multiplier": 13.96,
+          "views": 12089191,
+          "views_per_hour": 62155.2,
+          "outlier_multiplier": 19.2,
           "source_handle": "@Veritasium"
         },
         {
           "title": "Dying Is Complicated",
-          "views": 6937946,
-          "views_per_hour": 12653.6,
-          "outlier_multiplier": 8.06,
+          "views": 6943311,
+          "views_per_hour": 12544.4,
+          "outlier_multiplier": 11.03,
           "source_handle": "@Kurzgesagt"
         },
         {
           "title": "Randomness is a lie. Let me explain",
-          "views": 5647806,
-          "views_per_hour": 16099.8,
-          "outlier_multiplier": 6.56,
+          "views": 5661754,
+          "views_per_hour": 15903.8,
+          "outlier_multiplier": 8.99,
           "source_handle": "@Veritasium"
         }
       ],
@@ -188,23 +188,23 @@
       "top_outliers": [
         {
           "title": "Banned and Controversial Foods",
-          "views": 10413699,
-          "views_per_hour": 440.8,
-          "outlier_multiplier": 16.51,
+          "views": 10414014,
+          "views_per_hour": 440.7,
+          "outlier_multiplier": 16.47,
           "source_handle": "@SamONellaAcademy"
         },
         {
           "title": "Pliny Explains it All: The Historia Naturalis Abridged (Books I-II)",
-          "views": 9530527,
-          "views_per_hour": 560.8,
-          "outlier_multiplier": 15.11,
+          "views": 9530783,
+          "views_per_hour": 560.6,
+          "outlier_multiplier": 15.07,
           "source_handle": "@SamONellaAcademy"
         },
         {
           "title": "Presidential Pets: a Brief History",
-          "views": 6034699,
+          "views": 6034884,
           "views_per_hour": 232.5,
-          "outlier_multiplier": 9.56,
+          "outlier_multiplier": 9.54,
           "source_handle": "@SamONellaAcademy"
         }
       ],
@@ -222,9 +222,9 @@
       "top_outliers": [
         {
           "title": "GTA VI",
-          "views": 1745534,
-          "views_per_hour": 13919.7,
-          "outlier_multiplier": 2.93,
+          "views": 1754187,
+          "views_per_hour": 13431.8,
+          "outlier_multiplier": 2.92,
           "source_handle": "@Flamingo"
         }
       ],

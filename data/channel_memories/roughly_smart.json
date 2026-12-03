@@ -1,6 +1,6 @@
 {
   "schema_version": "5.0.0-stage2",
-  "updated_utc": "2026-12-03T11:19:30Z",
+  "updated_utc": "2026-12-03T16:30:31Z",
   "channel": "Roughly Smart",
   "format": "longform_16x9_countdown",
   "voice_lock": "en-US-AndrewMultilingualNeural",
@@ -11,16 +11,16 @@
   ],
   "stats": {
     "subs": 0,
-    "total_views": 0,
+    "total_views": 1,
     "latest_views": 1,
-    "avg_views": 0.0,
-    "sync_lag": true
+    "avg_views": 1.0,
+    "sync_lag": false
   },
   "ypp_progress": {
     "subs_current": 0,
     "subs_target": 1000,
     "subs_pct": 0.0,
-    "views_current": 0,
+    "views_current": 1,
     "views_target": 500000,
     "views_pct": 0.0
   },
