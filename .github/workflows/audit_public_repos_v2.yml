@@ -1,0 +1,159 @@
+name: Audit All 8 Public Repos (Git History & Workflows)
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  security-audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Install gitleaks (checksum verified)
+        run: |
+          V=8.21.2
+          B="https://github.com/gitleaks/gitleaks/releases/download/v${V}"
+          curl -fsSL -o gl.tgz "${B}/gitleaks_${V}_linux_x64.tar.gz"
+          curl -fsSL -o gl.sha "${B}/gitleaks_${V}_checksums.txt"
+          grep "gitleaks_${V}_linux_x64.tar.gz" gl.sha | sed 's/gitleaks_.*/gl.tgz/' | sha256sum -c -
+          tar -xzf gl.tgz gitleaks
+          sudo mv gitleaks /usr/local/bin/gitleaks
+          gitleaks version
+
+      - name: Scan all 8 public repos
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: |
+          python3 - << 'EOF'
+          import json, os, re, subprocess, sys, urllib.request
+          from html import escape
+          from pathlib import Path
+
+          BASE = os.getenv("AUDIT_BASE_URL", "https://github.com/")
+          REPOS = [
+              "pancham2008/daily-shorts-bot",
+              "pancham2008/doggo-banter-bot",
+              "pancham2008/midnight-pov-shorts",
+              "pancham2008/horror-stories-bot",
+              "pancham2008/inside-and-beyond-bot",
+              "pancham2008/flickmind-recaps-bot",
+              "pancham2008/roughly-smart-bot",
+              "pancham2008/bloxcine-telegram-youtube-factory",
+          ]
+
+          CFG = '''title = "empire audit"
+          [extend]
+          useDefault = true
+          [[rules]]
+          id = "google-oauth-refresh-token"
+          description = "Google OAuth refresh token"
+          regex = \'\'\'1//0[0-9A-Za-z_\\-]{40,}\'\'\'
+          keywords = ["1//0"]
+          [[rules]]
+          id = "google-oauth-client-secret"
+          description = "Google OAuth client secret"
+          regex = \'\'\'GOCSPX-[0-9A-Za-z_\\-]{20,}\'\'\'
+          keywords = ["gocspx-"]
+          [[rules]]
+          id = "groq-api-key"
+          description = "Groq API key"
+          regex = \'\'\'gsk_[0-9A-Za-z]{40,}\'\'\'
+          keywords = ["gsk_"]
+          [[rules]]
+          id = "telegram-bot-token-extra"
+          description = "Telegram bot token"
+          regex = \'\'\'\\b[0-9]{8,10}:[A-Za-z0-9_\\-]{35}\\b\'\'\'
+          keywords = [":"]
+          '''
+          CFG = "\n".join(l.strip() if not l.strip().startswith("regex") else l.strip() for l in CFG.splitlines()) + "\n"
+          Path("/tmp/gl.toml").write_text(CFG)
+
+          SENS = re.compile(r"(^|/)(\.env[^/]*|token[^/]*\.json|client_secret[^/]*\.json|credentials\.json|[^/]*\.pem|[^/]*\.p12|[^/]*\.key|id_rsa[^/]*|service[-_]?account[^/]*\.json)$", re.I)
+          SAFE_SUFFIX = (".example", ".sample", ".template")
+          TRIG = re.compile(r"^\s*(pull_request_target|issue_comment|issues|workflow_run|pull_request|pull_request_review(_comment)?)\s*:", re.M)
+          INJ = re.compile(r"\$\{\{\s*github\.(event\.(issue|pull_request|comment|review|head_commit|commits)|head_ref)")
+          ECHO = re.compile(r"(echo|printf|cat|set -x).*secrets\.|ACTIONS_(STEP|RUNNER)_DEBUG")
+
+          lines = ["🛡️ <b>8 Public Repos: Git History &amp; Workflow Audit</b>\n"]
+          total = 0
+          details = []
+
+          for repo in REPOS:
+              short = repo.split("/")[1]
+              d = Path(f"/tmp/{short}")
+              subprocess.run(["rm", "-rf", str(d)], check=True)
+              cl = subprocess.run(["git", "clone", f"{BASE}{repo}.git", str(d)], capture_output=True, text=True)
+              if cl.returncode != 0:
+                  total += 1
+                  lines.append(f"• <b>{short}</b>: ⚠️ clone failed (audit NOT done)")
+                  continue
+              subprocess.run(["git", "-C", str(d), "fetch", "--all", "--tags", "--quiet"], capture_output=True)
+
+              issues = []
+
+              # 1) full-history secret scan, all refs, redacted
+              rp = f"/tmp/{short}.json"
+              subprocess.run(["gitleaks", "detect", "--source", str(d), "--config", "/tmp/gl.toml",
+                              "--log-opts=--all", "--redact", "--no-banner",
+                              "--report-format", "json", "--report-path", rp, "--exit-code", "0"],
+                             capture_output=True, text=True)
+              try:
+                  found = json.load(open(rp)) or []
+              except Exception:
+                  found = None
+              if found is None:
+                  issues.append("⚠️ gitleaks report unreadable")
+              elif found:
+                  issues.append(f"🚨 {len(found)} possible secret(s) in history")
+                  for f in found[:10]:
+                      details.append(f"{short}: {f['RuleID']} {f['File']}:{f['StartLine']} commit {f['Commit'][:8]}")
+
+              # 2) sensitive filenames ever committed
+              hist = subprocess.run(["git", "-C", str(d), "log", "--all", "--pretty=format:", "--name-only"],
+                                    capture_output=True, text=True).stdout.splitlines()
+              bad = sorted({f for f in hist if f and SENS.search(f) and not f.endswith(SAFE_SUFFIX)})
+              if bad:
+                  issues.append("🚨 sensitive files in history: " + ", ".join(bad[:3]))
+                  details.append(f"{short}: files {', '.join(bad)}")
+
+              # 3) workflow audit
+              wf_dir = d / ".github" / "workflows"
+              if wf_dir.exists():
+                  for wf in list(wf_dir.glob("*.yml")) + list(wf_dir.glob("*.yaml")):
+                      t = wf.read_text(encoding="utf-8", errors="ignore")
+                      probs = []
+                      if TRIG.search(t): probs.append("risky trigger")
+                      if INJ.search(t): probs.append("expression injection")
+                      if ECHO.search(t): probs.append("secret echo/debug")
+                      if probs:
+                          issues.append(f"⚠️ {wf.name}: {', '.join(probs)}")
+
+              if issues:
+                  total += len(issues)
+                  lines.append(f"• <b>{short}</b>: " + " | ".join(issues))
+              else:
+                  lines.append(f"• <b>{short}</b>: ✅ CLEAN")
+
+          lines.append(f"\n<b>Total findings: {total}</b>")
+          if details:
+              lines.append("\n<b>Details (values redacted):</b>\n" + "\n".join(escape(x) for x in details[:25]))
+          msg = "\n".join(lines)
+          print(msg)
+
+          tok = os.getenv("TELEGRAM_BOT_TOKEN", "").strip()
+          cid = os.getenv("TELEGRAM_CHAT_ID", "").strip()
+          if tok and cid:
+              try:
+                  req = urllib.request.Request(
+                      f"https://api.telegram.org/bot{tok}/sendMessage",
+                      data=json.dumps({"chat_id": cid, "text": msg[:4000], "parse_mode": "HTML"}).encode(),
+                      headers={"Content-Type": "application/json"})
+                  urllib.request.urlopen(req, timeout=20)
+              except Exception as e:
+                  print("Telegram send failed:", type(e).__name__)
+
+          sys.exit(1 if total else 0)
+          EOF
