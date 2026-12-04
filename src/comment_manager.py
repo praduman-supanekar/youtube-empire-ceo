@@ -32,7 +32,8 @@ YT_BASE = "https://www.googleapis.com/youtube/v3"
 STATE_PATH = Path("data/comment_state.json")
 DRAFTS_PATH = Path("data/pending_comment_replies.json")
 
-MAX_ACTIONS_PER_DAY = 15  # 15 * 50 units = 750 units/day (protects ~9,600 upload quota)
+MAX_ACTIONS_PER_DAY = 15
+DRAFT_TTL_HOURS = 48  # 15 * 50 units = 750 units/day (protects ~9,600 upload quota)
 
 CHANNEL_TOKEN_ENV = {
     "PanchamDocs": "YT_TOKEN_DOCS",
@@ -325,26 +326,35 @@ def run_comment_manager(dry_run: bool = False, state_path: Path = STATE_PATH, dr
                 cid = th["comment_id"]
                 if not cid or cid in seen_set:
                     continue
-                seen_set.add(cid)
                 # Rule 1: NEVER reply to own channel comments or already-replied threads
                 if th["author_channel_id"] == my_cid or th["reply_count"] > 0:
+                    seen_set.add(cid)
                     skipped_self += 1
                     continue
 
                 verdict = classify_rule_based(th["text"])
                 if verdict == "spam":
-                    if actions_today < MAX_ACTIONS_PER_DAY:
+                    auto_hold = bool(flags.get("spam_auto_hold_enabled", False))
+                    if auto_hold and actions_today < MAX_ACTIONS_PER_DAY:
                         if dry_run or _hold_spam_comment(tok, cid):
                             held_spam += 1
                             actions_today += 1
+                            seen_set.add(cid)
                             append_audit_event(actor="comment_manager", action="hold_spam", target=f"{ch_name}:{cid}", permission_level="LEVEL_2_CONTROLLED", result="heldForReview", dry_run=dry_run)
+                    elif not auto_hold:
+                        # Shadow mode: record audit observation without hiding comment
+                        seen_set.add(cid)
+                        append_audit_event(actor="comment_manager", action="spam_shadow_detect", target=f"{ch_name}:{cid}", permission_level="LEVEL_1_AUTONOMOUS", result="shadow_only", dry_run=dry_run)
                     continue
                 if verdict == "abusive" or verdict == "ignore":
+                    seen_set.add(cid)
                     continue
 
                 reply_txt = draft_human_reply(ch_name, th["video_id"], th["author_name"], th["text"], recent_replies=recent_replies)
                 if not reply_txt:
+                    # Do NOT add to seen_set if LLM was temporarily unavailable — retry cleanly next run
                     continue
+                seen_set.add(cid)
                 draft_id = hashlib.sha256(f"{ch_name}:{cid}".encode("utf-8")).hexdigest()[:12]
                 draft = {
                     "draft_id": draft_id,
@@ -391,6 +401,20 @@ def execute_approved_draft(draft_id: str, action: str = "approve", drafts_path: 
         return {"ok": False, "reason": "Draft not found"}
     if target.get("status") != "PENDING_APPROVAL":
         return {"ok": False, "reason": f"Already {target.get('status')}"}
+
+    if action not in ("approve", "skip"):
+        return {"ok": False, "reason": f"Invalid action: {action} (only approve/skip allowed)"}
+
+    created_raw = target.get("created_at")
+    if created_raw:
+        try:
+            created_dt = datetime.fromisoformat(created_raw)
+            if (datetime.now(IST) - created_dt) > timedelta(hours=DRAFT_TTL_HOURS):
+                target["status"] = "EXPIRED"
+                _save_json(drafts_path, drafts_data, dry_run=dry_run)
+                return {"ok": False, "reason": f"Draft expired (>{DRAFT_TTL_HOURS}h old)"}
+        except Exception:
+            pass
 
     if action == "skip":
         target["status"] = "SKIPPED"
