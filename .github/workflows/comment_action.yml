@@ -5,7 +5,7 @@ on:
     types: [comment_reply_approved]
 
 concurrency:
-  group: comment-reply-exec
+  group: comment-reply-${{ github.event.client_payload.draft_id }}
   cancel-in-progress: false
 
 permissions:
@@ -15,6 +15,14 @@ jobs:
   post-reply:
     runs-on: ubuntu-latest
     steps:
+      - name: Validate payload
+        env:
+          DRAFT_ID: ${{ github.event.client_payload.draft_id }}
+          ACTION: ${{ github.event.client_payload.action || 'approve' }}
+        run: |
+          [[ "$DRAFT_ID" =~ ^[0-9a-f]{12}$ ]] || { echo "Invalid draft_id"; exit 1; }
+          [[ "$ACTION" == "approve" || "$ACTION" == "skip" ]] || { echo "Invalid action"; exit 1; }
+
       - name: Checkout Private CEO Repo
         uses: actions/checkout@v4
 
@@ -44,7 +52,7 @@ jobs:
           ACTION: ${{ github.event.client_payload.action || 'approve' }}
         run: |
           python3 - << 'EOF'
-          import json, os, requests
+          import html, os, requests
           from src.comment_manager import execute_approved_draft
           did = os.environ["DRAFT_ID"]
           act = os.environ.get("ACTION", "approve")
@@ -53,15 +61,17 @@ jobs:
           tok = os.getenv("TELEGRAM_BOT_TOKEN", "").strip()
           cid = os.getenv("TELEGRAM_CHAT_ID", "").strip()
           if tok and cid:
-              txt = f"✅ <b>Reply {res.get('status')} ({res.get('channel')}):</b> {res.get('reply', '')}" if res.get("ok") else f"⚠️ <b>Reply failed:</b> {res.get('reason')}"
+              if res.get("ok"):
+                  txt = f"✅ <b>Reply {html.escape(str(res.get('status')))} ({html.escape(str(res.get('channel')))}):</b> {html.escape(str(res.get('reply', '')))}"
+              else:
+                  txt = f"⚠️ <b>Reply failed:</b> {html.escape(str(res.get('reason', 'unknown')))}"
               requests.post(f"https://api.telegram.org/bot{tok}/sendMessage", json={"chat_id": cid, "text": txt, "parse_mode": "HTML"}, timeout=15)
           EOF
 
-      - name: Save updated comment state
+      - name: Save updated comment state (retry-safe push)
         run: |
           git config user.name "empire-ceo-bot"
           git config user.email "empire-ceo-bot@users.noreply.github.com"
           git add data/
           git diff --staged --quiet || git commit -m "chore: record approved comment action"
-          git pull --rebase --autostash origin main
-          git push
+          for i in 1 2 3; do git pull --rebase --autostash origin main && git push && break; sleep 3; done
