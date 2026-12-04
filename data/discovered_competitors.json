@@ -1,47 +1,6 @@
 {
   "niches": {
-    "MidnightPOV": [
-      {
-        "channel_id": "UCktH4TDcbPbh0K0xhroQ2QA",
-        "handle": "@3amthoughtsdiary",
-        "subs": 5310,
-        "sample_video_views": 25890,
-        "breakout_ratio": 4.876,
-        "discovered_at": "2026-12-04T16:30:32.884071+05:30"
-      },
-      {
-        "channel_id": "UCShuogYiHw43JQ6MGollVCA",
-        "handle": "@nannoasmr",
-        "subs": 426000,
-        "sample_video_views": 1801175,
-        "breakout_ratio": 4.228,
-        "discovered_at": "2026-12-04T16:30:32.884098+05:30"
-      },
-      {
-        "channel_id": "UCFUWVLGE849OP_rqs8q14Fw",
-        "handle": "@daft_cz",
-        "subs": 7530,
-        "sample_video_views": 14544,
-        "breakout_ratio": 1.931,
-        "discovered_at": "2026-12-04T16:30:32.884119+05:30"
-      },
-      {
-        "channel_id": "UCRuu7aFVpkKBNXlJ1s-9kFA",
-        "handle": "@adventuresandmysteries-s4f",
-        "subs": 51300,
-        "sample_video_views": 54719,
-        "breakout_ratio": 1.067,
-        "discovered_at": "2026-12-04T16:30:32.884090+05:30"
-      },
-      {
-        "channel_id": "UCQMpBvDl5LPmHAeCY8Eqiqg",
-        "handle": "@tashasdivineguidance7302",
-        "subs": 91700,
-        "sample_video_views": 22573,
-        "breakout_ratio": 0.246,
-        "discovered_at": "2026-12-04T16:30:32.884107+05:30"
-      }
-    ]
+    "MidnightPOV": []
   },
-  "updated_at": "2026-12-04T16:30:32.884126+05:30"
+  "updated_at": "2026-12-04T22:00:31.140083+05:30"
 }
