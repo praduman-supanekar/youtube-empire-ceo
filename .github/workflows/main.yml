@@ -10,6 +10,10 @@ on:
         required: false
         default: 'false'
 
+concurrency:
+  group: ceo-nightly
+  cancel-in-progress: false
+
 permissions:
   contents: write
 
@@ -28,7 +32,7 @@ jobs:
       - name: Install dependencies
         run: pip install -r requirements.txt
 
-      - name: Run v6.0 Automated Safety, Reliability & Analytics Tests (43 tests)
+      - name: Run Automated Unit Tests
         run: python -m unittest discover -s tests -v
 
       - name: Run Master Empire CEO Bot v6.0
@@ -68,6 +72,5 @@ jobs:
           git config user.name "empire-ceo-bot"
           git config user.email "empire-ceo-bot@users.noreply.github.com"
           git add data/ docs/ config/
-          git diff --staged --quiet || git commit -m "chore: update daily empire v6.0 + analytics v2 snapshot"
-          git pull --rebase --autostash origin main
-          git push
+          git diff --staged --quiet || git commit -m "chore: update daily empire v6.0 snapshot & reports"
+          for i in 1 2 3; do git pull --rebase --autostash origin main && git push && break; sleep 3; done
