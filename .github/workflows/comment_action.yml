@@ -4,6 +4,10 @@ on:
   repository_dispatch:
     types: [comment_reply_approved]
 
+concurrency:
+  group: comment-reply-exec
+  cancel-in-progress: false
+
 permissions:
   contents: write
 
