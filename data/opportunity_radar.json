@@ -1,32 +1,33 @@
 {
-  "updated_at": "2026-12-03T22:00:37.405619+05:30",
+  "updated_at": "2026-12-04T16:30:32.361211+05:30",
   "niches_mapped": 8,
+  "discovered_today_niche": "MidnightPOV",
   "live_api_used": true,
   "hottest_breakouts": [
     {
       "channel": "MidnightPOV",
-      "top_multiplier": 48.17,
-      "title": "a rainy night 🌧️ lofi rain for deep focus"
+      "top_multiplier": 128.53,
+      "title": "3AM thoughts that keeps you AWAKE #asmr"
     },
     {
       "channel": "Inside & Beyond",
-      "top_multiplier": 19.2,
+      "top_multiplier": 24.73,
       "title": "Scientists Said This Wave Was Impossible"
     },
     {
+      "channel": "FlickMind",
+      "top_multiplier": 19.13,
+      "title": "He Got Revenge On His Ex Girlfriend By Dating Her Step Mom"
+    },
+    {
       "channel": "Roughly Smart",
-      "top_multiplier": 16.47,
+      "top_multiplier": 10.19,
       "title": "Banned and Controversial Foods"
     },
     {
-      "channel": "FlickMind",
-      "top_multiplier": 10.04,
-      "title": "The Human Centipede 2 is Gross #horrorecaps"
-    },
-    {
-      "channel": "DoggoLogic",
-      "top_multiplier": 4.65,
-      "title": "Todd on his way to heal everyone's broken heart ❤️‍🩹"
+      "channel": "BloxTwist",
+      "top_multiplier": 9.6,
+      "title": "LANKYBOX Playing POPPY PLAYTIME CHAPTER 5!? (FULL GAMEPLAY!)"
     }
   ],
   "channel_opportunities": {
@@ -37,10 +38,19 @@
         "@FactFixx",
         "@RealLifeLore"
       ],
-      "videos_scanned": 8,
-      "outliers_found": 0,
-      "top_outliers": [],
-      "recommended_directive_angle": "Test high-curiosity angle around: how does, what happens if"
+      "auto_discovered_count": 0,
+      "videos_scanned": 16,
+      "outliers_found": 1,
+      "top_outliers": [
+        {
+          "title": "How A Cat’s Tongue Cleans Its Fur 😮",
+          "views": 6071040,
+          "views_per_hour": 149902.2,
+          "outlier_multiplier": 3.14,
+          "source_handle": "@ZackDFilms"
+        }
+      ],
+      "recommended_directive_angle": "How A Cat’s Tongue Cleans Its Fur 😮"
     },
     "DoggoLogic": {
       "niche_label": "Funny Dog Banter & Pet POV",
@@ -49,25 +59,33 @@
         "@MayaPolarBear",
         "@RapidLiquid"
       ],
-      "videos_scanned": 16,
-      "outliers_found": 2,
+      "auto_discovered_count": 0,
+      "videos_scanned": 24,
+      "outliers_found": 4,
       "top_outliers": [
         {
+          "title": "Lord Dogity",
+          "views": 1428725,
+          "views_per_hour": 1673.8,
+          "outlier_multiplier": 7.46,
+          "source_handle": "@RapidLiquid"
+        },
+        {
           "title": "Todd on his way to heal everyone's broken heart ❤️‍🩹",
-          "views": 1418610,
-          "views_per_hour": 5886.3,
-          "outlier_multiplier": 4.65,
+          "views": 1426355,
+          "views_per_hour": 5496.6,
+          "outlier_multiplier": 7.44,
           "source_handle": "@TuckerBudzyn"
         },
         {
-          "title": "They understood the assignment 🤭",
-          "views": 828871,
-          "views_per_hour": 37.3,
-          "outlier_multiplier": 2.71,
-          "source_handle": "@MayaPolarBear"
+          "title": "It's me, It's Dogity",
+          "views": 836607,
+          "views_per_hour": 899.8,
+          "outlier_multiplier": 4.37,
+          "source_handle": "@RapidLiquid"
         }
       ],
-      "recommended_directive_angle": "Todd on his way to heal everyone's broken heart ❤️‍🩹"
+      "recommended_directive_angle": "Lord Dogity"
     },
     "MidnightPOV": {
       "niche_label": "Late Night Aesthetic & Relatable POV",
@@ -76,32 +94,33 @@
         "@LofiGirl",
         "@ChillhopMusic"
       ],
-      "videos_scanned": 16,
-      "outliers_found": 6,
+      "auto_discovered_count": 5,
+      "videos_scanned": 48,
+      "outliers_found": 18,
       "top_outliers": [
         {
+          "title": "3AM thoughts that keeps you AWAKE #asmr",
+          "views": 1801175,
+          "views_per_hour": 6906.3,
+          "outlier_multiplier": 128.53,
+          "source_handle": "UCShuogYiHw43JQ6MGollVCA"
+        },
+        {
+          "title": "pov: you finally meet your idol but she’s actually RUDE #asmr",
+          "views": 1088115,
+          "views_per_hour": 3267.6,
+          "outlier_multiplier": 77.64,
+          "source_handle": "UCShuogYiHw43JQ6MGollVCA"
+        },
+        {
           "title": "a rainy night 🌧️ lofi rain for deep focus",
-          "views": 644080,
-          "views_per_hour": 1801.6,
-          "outlier_multiplier": 48.17,
-          "source_handle": "@LofiGirl"
-        },
-        {
-          "title": "christmas lofi 🎄 8 hours of cozy holiday music",
-          "views": 257157,
-          "views_per_hour": 5413.8,
-          "outlier_multiplier": 19.23,
-          "source_handle": "@LofiGirl"
-        },
-        {
-          "title": "oh no... not the flu... i'm devastated... *cough cough* #gta6 #gtavi #lifehack",
-          "views": 67359,
-          "views_per_hour": 187.6,
-          "outlier_multiplier": 5.04,
+          "views": 656311,
+          "views_per_hour": 1745.5,
+          "outlier_multiplier": 46.83,
           "source_handle": "@LofiGirl"
         }
       ],
-      "recommended_directive_angle": "a rainy night 🌧️ lofi rain for deep focus"
+      "recommended_directive_angle": "3AM thoughts that keeps you AWAKE #asmr"
     },
     "ThePancham": {
       "niche_label": "Psychological Horror & Dark Stories",
@@ -110,10 +129,33 @@
         "@BeBusta",
         "@Chills"
       ],
-      "videos_scanned": 8,
-      "outliers_found": 0,
-      "top_outliers": [],
-      "recommended_directive_angle": "Test high-curiosity angle around: true scary story, 2 sentence horror"
+      "auto_discovered_count": 0,
+      "videos_scanned": 16,
+      "outliers_found": 7,
+      "top_outliers": [
+        {
+          "title": "5 Disturbing TRUE Road Trip Horror Stories",
+          "views": 969981,
+          "views_per_hour": 2442.7,
+          "outlier_multiplier": 7.85,
+          "source_handle": "@MrNightmare"
+        },
+        {
+          "title": "3 Scary TRUE Home Alone Horror Stories",
+          "views": 932044,
+          "views_per_hour": 1805.2,
+          "outlier_multiplier": 7.55,
+          "source_handle": "@MrNightmare"
+        },
+        {
+          "title": "3 Disturbing TRUE Sleepover Horror Stories",
+          "views": 881529,
+          "views_per_hour": 2704.1,
+          "outlier_multiplier": 7.14,
+          "source_handle": "@MrNightmare"
+        }
+      ],
+      "recommended_directive_angle": "5 Disturbing TRUE Road Trip Horror Stories"
     },
     "Inside & Beyond": {
       "niche_label": "Space, Physics & Science Mysteries",
@@ -122,28 +164,29 @@
         "@Veritasium",
         "@Ridddle"
       ],
-      "videos_scanned": 16,
-      "outliers_found": 5,
+      "auto_discovered_count": 0,
+      "videos_scanned": 24,
+      "outliers_found": 7,
       "top_outliers": [
         {
           "title": "Scientists Said This Wave Was Impossible",
-          "views": 12089191,
-          "views_per_hour": 62155.2,
-          "outlier_multiplier": 19.2,
+          "views": 12397622,
+          "views_per_hour": 58204.8,
+          "outlier_multiplier": 24.73,
           "source_handle": "@Veritasium"
         },
         {
           "title": "Dying Is Complicated",
-          "views": 6943311,
-          "views_per_hour": 12544.4,
-          "outlier_multiplier": 11.03,
+          "views": 6980516,
+          "views_per_hour": 12203.7,
+          "outlier_multiplier": 13.93,
           "source_handle": "@Kurzgesagt"
         },
         {
           "title": "Randomness is a lie. Let me explain",
-          "views": 5661754,
-          "views_per_hour": 15903.8,
-          "outlier_multiplier": 8.99,
+          "views": 5732040,
+          "views_per_hour": 15305.8,
+          "outlier_multiplier": 11.43,
           "source_handle": "@Veritasium"
         }
       ],
@@ -156,25 +199,33 @@
         "@MovieRecaps",
         "@StoryRecapped"
       ],
-      "videos_scanned": 8,
-      "outliers_found": 2,
+      "auto_discovered_count": 0,
+      "videos_scanned": 16,
+      "outliers_found": 6,
       "top_outliers": [
         {
-          "title": "The Human Centipede 2 is Gross #horrorecaps",
-          "views": 22910,
-          "views_per_hour": 0.5,
-          "outlier_multiplier": 10.04,
-          "source_handle": "@MovieRecaps"
+          "title": "He Got Revenge On His Ex Girlfriend By Dating Her Step Mom",
+          "views": 493000,
+          "views_per_hour": 46.6,
+          "outlier_multiplier": 19.13,
+          "source_handle": "@StoryRecapped"
         },
         {
-          "title": "TEETH | Horror Recaps | Ep. 18",
-          "views": 8186,
-          "views_per_hour": 0.2,
-          "outlier_multiplier": 3.59,
-          "source_handle": "@MovieRecaps"
+          "title": "Actress Falls In Love W/ Her On Screen Dad But Gets Pregnant",
+          "views": 375601,
+          "views_per_hour": 38.6,
+          "outlier_multiplier": 14.58,
+          "source_handle": "@StoryRecapped"
+        },
+        {
+          "title": "Trapped On Island Girl Falls In Love With Feral Man That Did Sus Things To Her",
+          "views": 363300,
+          "views_per_hour": 33.8,
+          "outlier_multiplier": 14.1,
+          "source_handle": "@StoryRecapped"
         }
       ],
-      "recommended_directive_angle": "The Human Centipede 2 is Gross #horrorecaps"
+      "recommended_directive_angle": "He Got Revenge On His Ex Girlfriend By Dating Her Step Mom"
     },
     "Roughly Smart": {
       "niche_label": "Long-Form Smart Animated Explainers",
@@ -183,28 +234,29 @@
         "@SamONellaAcademy",
         "@Brew"
       ],
-      "videos_scanned": 16,
-      "outliers_found": 7,
+      "auto_discovered_count": 0,
+      "videos_scanned": 24,
+      "outliers_found": 5,
       "top_outliers": [
         {
           "title": "Banned and Controversial Foods",
-          "views": 10414014,
-          "views_per_hour": 440.7,
-          "outlier_multiplier": 16.47,
+          "views": 10416407,
+          "views_per_hour": 440.4,
+          "outlier_multiplier": 10.19,
           "source_handle": "@SamONellaAcademy"
         },
         {
           "title": "Pliny Explains it All: The Historia Naturalis Abridged (Books I-II)",
-          "views": 9530783,
-          "views_per_hour": 560.6,
-          "outlier_multiplier": 15.07,
+          "views": 9532694,
+          "views_per_hour": 560.1,
+          "outlier_multiplier": 9.33,
           "source_handle": "@SamONellaAcademy"
         },
         {
           "title": "Presidential Pets: a Brief History",
-          "views": 6034884,
-          "views_per_hour": 232.5,
-          "outlier_multiplier": 9.54,
+          "views": 6036096,
+          "views_per_hour": 232.3,
+          "outlier_multiplier": 5.91,
           "source_handle": "@SamONellaAcademy"
         }
       ],
@@ -217,18 +269,26 @@
         "@KreekCraft",
         "@LankyBox"
       ],
-      "videos_scanned": 16,
-      "outliers_found": 1,
+      "auto_discovered_count": 0,
+      "videos_scanned": 24,
+      "outliers_found": 2,
       "top_outliers": [
         {
-          "title": "GTA VI",
-          "views": 1754187,
-          "views_per_hour": 13431.8,
-          "outlier_multiplier": 2.92,
-          "source_handle": "@Flamingo"
+          "title": "LANKYBOX Playing POPPY PLAYTIME CHAPTER 5!? (FULL GAMEPLAY!)",
+          "views": 9018042,
+          "views_per_hour": 1310.4,
+          "outlier_multiplier": 9.6,
+          "source_handle": "@LankyBox"
+        },
+        {
+          "title": "LankyBox FORGOT TO STOP RECORDING in ESCAPE TSUNAMI FOR BRAINROTS!? (SHOCKING TRUTH REVEALED!)",
+          "views": 3243363,
+          "views_per_hour": 449.2,
+          "outlier_multiplier": 3.45,
+          "source_handle": "@LankyBox"
         }
       ],
-      "recommended_directive_angle": "GTA VI"
+      "recommended_directive_angle": "LANKYBOX Playing POPPY PLAYTIME CHAPTER 5!? (FULL GAMEPLAY!)"
     }
   }
 }

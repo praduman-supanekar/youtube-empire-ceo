@@ -1,32 +1,32 @@
 {
-  "generated_utc": "2026-12-03T16:30:37Z",
+  "generated_utc": "2026-12-04T11:00:48Z",
   "window_days": 28,
   "channels": {
     "PanchamDocs": {
       "window_days": 28,
-      "start": "2026-11-05",
-      "end": "2026-12-02",
+      "start": "2026-11-06",
+      "end": "2026-12-03",
       "totals": {
-        "views": 2029,
-        "minutes_watched": 758,
+        "views": 2035,
+        "minutes_watched": 761,
         "avg_duration_sec": 38.0,
-        "avg_view_pct": 70.7,
-        "likes": 86,
-        "comments": 4,
+        "avg_view_pct": 70.6,
+        "likes": 87,
+        "comments": 5,
         "shares": 2,
         "subs_gained": 8,
         "subs_lost": 1
       },
       "traffic": {
-        "shorts_feed_pct": 92.4,
+        "shorts_feed_pct": 92.2,
         "top_sources": [
           {
             "source": "SHORTS",
-            "pct": 92.4
+            "pct": 92.2
           },
           {
             "source": "YT_SEARCH",
-            "pct": 4.2
+            "pct": 4.4
           },
           {
             "source": "EXT_URL",
@@ -79,56 +79,56 @@
     },
     "DoggoLogic": {
       "window_days": 28,
-      "start": "2026-11-05",
-      "end": "2026-12-02",
+      "start": "2026-11-06",
+      "end": "2026-12-03",
       "totals": {
-        "views": 3279,
-        "minutes_watched": 463,
+        "views": 3486,
+        "minutes_watched": 501,
         "avg_duration_sec": 17.0,
-        "avg_view_pct": 43.3,
-        "likes": 56,
-        "comments": 8,
+        "avg_view_pct": 43.8,
+        "likes": 58,
+        "comments": 9,
         "shares": 0,
-        "subs_gained": 1,
+        "subs_gained": 2,
         "subs_lost": 0
       },
       "traffic": {
-        "shorts_feed_pct": 95.4,
+        "shorts_feed_pct": 95.3,
         "top_sources": [
           {
             "source": "SHORTS",
-            "pct": 95.4
+            "pct": 95.3
           },
           {
             "source": "YT_SEARCH",
-            "pct": 3.0
+            "pct": 3.2
           },
           {
             "source": "YT_OTHER_PAGE",
-            "pct": 1.3
+            "pct": 1.2
           }
         ]
       },
       "verdict": {
         "status": "ok",
-        "eligible": 7,
+        "eligible": 8,
         "needed": 5,
-        "median_avp": 34.7,
+        "median_avp": 35.5,
         "winners": [
+          {
+            "video_id": "6Cs_C3q5W7c",
+            "title": "Choose: Money or Pizza? 🍕💸 #Shorts",
+            "views": 188,
+            "avp": 53.0,
+            "avg_duration_sec": 30.0,
+            "subs_gained": 1
+          },
           {
             "video_id": "mWq5NN0f01c",
             "title": "Infinite Pizza vs Cash? 🤔 #Shorts",
             "views": 1321,
             "avp": 51.5,
             "avg_duration_sec": 17.0,
-            "subs_gained": 0
-          },
-          {
-            "video_id": "kfS6JryZLbo",
-            "title": "When Your AI Therapist Calls a Fire “Growth Opportunity” 😂 #Shorts",
-            "views": 30,
-            "avp": 43.9,
-            "avg_duration_sec": 27.0,
             "subs_gained": 0
           }
         ],
@@ -137,32 +137,112 @@
     },
     "MidnightPOV": {
       "window_days": 28,
-      "start": "2026-11-05",
-      "end": "2026-12-02",
+      "start": "2026-11-06",
+      "end": "2026-12-03",
       "totals": {
-        "views": 1235,
-        "minutes_watched": 78,
+        "views": 1416,
+        "minutes_watched": 84,
         "avg_duration_sec": 10.0,
-        "avg_view_pct": 105.5,
-        "likes": 17,
-        "comments": 2,
+        "avg_view_pct": 102.8,
+        "likes": 21,
+        "comments": 3,
         "shares": 0,
         "subs_gained": 1,
         "subs_lost": 0
       },
       "traffic": {
-        "shorts_feed_pct": 96.6,
+        "shorts_feed_pct": 96.8,
         "top_sources": [
           {
             "source": "SHORTS",
-            "pct": 96.6
-          },
-          {
-            "source": "YT_CHANNEL",
-            "pct": 1.1
+            "pct": 96.8
           },
           {
             "source": "YT_SEARCH",
+            "pct": 1.2
+          },
+          {
+            "source": "YT_CHANNEL",
+            "pct": 0.9
+          }
+        ]
+      },
+      "verdict": {
+        "status": "insufficient_data",
+        "eligible": 4,
+        "needed": 5,
+        "winners": [],
+        "weak": []
+      }
+    },
+    "ThePancham": {
+      "window_days": 28,
+      "start": "2026-11-06",
+      "end": "2026-12-03",
+      "totals": {
+        "views": 1128,
+        "minutes_watched": 160,
+        "avg_duration_sec": 20.0,
+        "avg_view_pct": 40.3,
+        "likes": 9,
+        "comments": 3,
+        "shares": 2,
+        "subs_gained": 3,
+        "subs_lost": 1
+      },
+      "traffic": {
+        "shorts_feed_pct": 94.6,
+        "top_sources": [
+          {
+            "source": "SHORTS",
+            "pct": 94.6
+          },
+          {
+            "source": "YT_SEARCH",
+            "pct": 5.4
+          },
+          {
+            "source": "NO_LINK_OTHER",
+            "pct": 0.0
+          }
+        ]
+      },
+      "verdict": {
+        "status": "insufficient_data",
+        "eligible": 3,
+        "needed": 5,
+        "winners": [],
+        "weak": []
+      }
+    },
+    "Inside & Beyond": {
+      "window_days": 28,
+      "start": "2026-11-06",
+      "end": "2026-12-03",
+      "totals": {
+        "views": 186,
+        "minutes_watched": 27,
+        "avg_duration_sec": 28.0,
+        "avg_view_pct": 59.1,
+        "likes": 6,
+        "comments": 3,
+        "shares": 0,
+        "subs_gained": 3,
+        "subs_lost": 2
+      },
+      "traffic": {
+        "shorts_feed_pct": 94.6,
+        "top_sources": [
+          {
+            "source": "SHORTS",
+            "pct": 94.6
+          },
+          {
+            "source": "YT_SEARCH",
+            "pct": 3.8
+          },
+          {
+            "source": "EXT_URL",
             "pct": 1.1
           }
         ]
@@ -175,111 +255,31 @@
         "weak": []
       }
     },
-    "ThePancham": {
-      "window_days": 28,
-      "start": "2026-11-05",
-      "end": "2026-12-02",
-      "totals": {
-        "views": 986,
-        "minutes_watched": 148,
-        "avg_duration_sec": 20.0,
-        "avg_view_pct": 39.8,
-        "likes": 7,
-        "comments": 2,
-        "shares": 2,
-        "subs_gained": 2,
-        "subs_lost": 1
-      },
-      "traffic": {
-        "shorts_feed_pct": 94.3,
-        "top_sources": [
-          {
-            "source": "SHORTS",
-            "pct": 94.3
-          },
-          {
-            "source": "YT_SEARCH",
-            "pct": 5.7
-          },
-          {
-            "source": "NO_LINK_OTHER",
-            "pct": 0.0
-          }
-        ]
-      },
-      "verdict": {
-        "status": "insufficient_data",
-        "eligible": 2,
-        "needed": 5,
-        "winners": [],
-        "weak": []
-      }
-    },
-    "Inside & Beyond": {
-      "window_days": 28,
-      "start": "2026-11-05",
-      "end": "2026-12-02",
-      "totals": {
-        "views": 97,
-        "minutes_watched": 18,
-        "avg_duration_sec": 28.0,
-        "avg_view_pct": 62.7,
-        "likes": 4,
-        "comments": 2,
-        "shares": 0,
-        "subs_gained": 3,
-        "subs_lost": 2
-      },
-      "traffic": {
-        "shorts_feed_pct": 92.8,
-        "top_sources": [
-          {
-            "source": "SHORTS",
-            "pct": 92.8
-          },
-          {
-            "source": "YT_SEARCH",
-            "pct": 4.1
-          },
-          {
-            "source": "EXT_URL",
-            "pct": 2.1
-          }
-        ]
-      },
-      "verdict": {
-        "status": "insufficient_data",
-        "eligible": 2,
-        "needed": 5,
-        "winners": [],
-        "weak": []
-      }
-    },
     "FlickMind": {
       "window_days": 28,
-      "start": "2026-11-05",
-      "end": "2026-12-02",
+      "start": "2026-11-06",
+      "end": "2026-12-03",
       "totals": {
-        "views": 1401,
-        "minutes_watched": 314,
+        "views": 1447,
+        "minutes_watched": 317,
         "avg_duration_sec": 24.0,
-        "avg_view_pct": 66.6,
+        "avg_view_pct": 65.7,
         "likes": 21,
-        "comments": 2,
+        "comments": 3,
         "shares": 0,
         "subs_gained": 2,
         "subs_lost": 1
       },
       "traffic": {
-        "shorts_feed_pct": 88.0,
+        "shorts_feed_pct": 88.3,
         "top_sources": [
           {
             "source": "SHORTS",
-            "pct": 88.0
+            "pct": 88.3
           },
           {
             "source": "YT_SEARCH",
-            "pct": 11.0
+            "pct": 10.7
           },
           {
             "source": "YT_OTHER_PAGE",
@@ -289,7 +289,7 @@
       },
       "verdict": {
         "status": "insufficient_data",
-        "eligible": 2,
+        "eligible": 3,
         "needed": 5,
         "winners": [],
         "weak": []
@@ -297,8 +297,8 @@
     },
     "Roughly Smart": {
       "window_days": 28,
-      "start": "2026-11-05",
-      "end": "2026-12-02",
+      "start": "2026-11-06",
+      "end": "2026-12-03",
       "totals": {
         "views": 0,
         "minutes_watched": 0,
@@ -324,22 +324,31 @@
     },
     "BloxTwist": {
       "window_days": 28,
-      "start": "2026-11-05",
-      "end": "2026-12-02",
+      "start": "2026-11-06",
+      "end": "2026-12-03",
       "totals": {
-        "views": 0,
-        "minutes_watched": 0,
-        "avg_duration_sec": 0.0,
-        "avg_view_pct": 0.0,
+        "views": 5,
+        "minutes_watched": 1,
+        "avg_duration_sec": 23.0,
+        "avg_view_pct": 37.2,
         "likes": 0,
-        "comments": 0,
+        "comments": 2,
         "shares": 0,
         "subs_gained": 0,
         "subs_lost": 0
       },
       "traffic": {
         "shorts_feed_pct": 0.0,
-        "top_sources": []
+        "top_sources": [
+          {
+            "source": "EXT_URL",
+            "pct": 80.0
+          },
+          {
+            "source": "NO_LINK_OTHER",
+            "pct": 20.0
+          }
+        ]
       },
       "verdict": {
         "status": "insufficient_data",
