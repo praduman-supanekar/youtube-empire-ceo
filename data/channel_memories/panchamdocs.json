@@ -1,6 +1,6 @@
 {
   "schema_version": "5.0.0-stage2",
-  "updated_utc": "2026-12-05T11:00:29Z",
+  "updated_utc": "2026-12-05T16:30:29Z",
   "channel": "PanchamDocs",
   "format": "shorts_3d_documentary",
   "voice_lock": "en-US-BrianMultilingualNeural",
@@ -11,16 +11,16 @@
   ],
   "stats": {
     "subs": 8,
-    "total_views": 807,
-    "latest_views": 16,
-    "avg_views": 807.0,
+    "total_views": 817,
+    "latest_views": 4,
+    "avg_views": 817.0,
     "sync_lag": false
   },
   "ypp_progress": {
     "subs_current": 8,
     "subs_target": 1000,
     "subs_pct": 0.8,
-    "views_current": 807,
+    "views_current": 817,
     "views_target": 10000000,
     "views_pct": 0.008
   },
