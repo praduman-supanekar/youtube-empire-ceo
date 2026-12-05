@@ -55,6 +55,13 @@
       "category": "nightly_momentum",
       "lesson": "Top momentum niche=DoggoLogic; winning DNA=direct_statement; board=SCALE_WINNING_NICHES_AT_ZERO_COST",
       "confidence": 0.8
+    },
+    {
+      "ts": "2026-12-05T16:30:40.224686+05:30",
+      "channel": "MidnightPOV",
+      "category": "nightly_momentum",
+      "lesson": "Top momentum niche=MidnightPOV; winning DNA=direct_statement; board=ROTATE_FATIGUED_CHANNELS_AND_SCALE_WINNERS",
+      "confidence": 0.8
     }
   ]
 }

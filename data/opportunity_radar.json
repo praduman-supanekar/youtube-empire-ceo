@@ -1,33 +1,33 @@
 {
-  "updated_at": "2026-12-04T22:00:30.543872+05:30",
+  "updated_at": "2026-12-05T16:30:29.454433+05:30",
   "niches_mapped": 8,
-  "discovered_today_niche": "MidnightPOV",
+  "discovered_today_niche": "ThePancham",
   "live_api_used": true,
   "hottest_breakouts": [
     {
+      "channel": "ThePancham",
+      "top_multiplier": 103.1,
+      "title": "5 Disturbing TRUE Road Trip Horror Stories"
+    },
+    {
       "channel": "MidnightPOV",
-      "top_multiplier": 64.33,
+      "top_multiplier": 65.08,
       "title": "a rainy night 🌧️ lofi rain for deep focus"
     },
     {
       "channel": "Inside & Beyond",
-      "top_multiplier": 27.43,
+      "top_multiplier": 28.41,
       "title": "Scientists Said This Wave Was Impossible"
     },
     {
       "channel": "FlickMind",
-      "top_multiplier": 19.13,
+      "top_multiplier": 19.12,
       "title": "He Got Revenge On His Ex Girlfriend By Dating Her Step Mom"
     },
     {
       "channel": "Roughly Smart",
-      "top_multiplier": 10.17,
+      "top_multiplier": 10.05,
       "title": "Banned and Controversial Foods"
-    },
-    {
-      "channel": "BloxTwist",
-      "top_multiplier": 9.59,
-      "title": "LANKYBOX Playing POPPY PLAYTIME CHAPTER 5!? (FULL GAMEPLAY!)"
     }
   ],
   "channel_opportunities": {
@@ -44,9 +44,9 @@
       "top_outliers": [
         {
           "title": "The Dog That Learned To Walk Upright 😢",
-          "views": 4513898,
-          "views_per_hour": 225694.9,
-          "outlier_multiplier": 2.53,
+          "views": 10342434,
+          "views_per_hour": 268634.6,
+          "outlier_multiplier": 4.55,
           "source_handle": "@ZackDFilms"
         }
       ],
@@ -65,23 +65,23 @@
       "top_outliers": [
         {
           "title": "Lord Dogity",
-          "views": 1432931,
-          "views_per_hour": 1667.9,
-          "outlier_multiplier": 7.48,
+          "views": 1458682,
+          "views_per_hour": 1662.1,
+          "outlier_multiplier": 7.58,
           "source_handle": "@RapidLiquid"
         },
         {
           "title": "Todd on his way to heal everyone's broken heart ❤️‍🩹",
-          "views": 1427601,
-          "views_per_hour": 5387.2,
-          "outlier_multiplier": 7.45,
+          "views": 1435016,
+          "views_per_hour": 5061.8,
+          "outlier_multiplier": 7.46,
           "source_handle": "@TuckerBudzyn"
         },
         {
           "title": "It's me, It's Dogity",
-          "views": 840347,
-          "views_per_hour": 898.5,
-          "outlier_multiplier": 4.38,
+          "views": 866591,
+          "views_per_hour": 908.6,
+          "outlier_multiplier": 4.5,
           "source_handle": "@RapidLiquid"
         }
       ],
@@ -100,23 +100,23 @@
       "top_outliers": [
         {
           "title": "a rainy night 🌧️ lofi rain for deep focus",
-          "views": 658217,
-          "views_per_hour": 1725.3,
-          "outlier_multiplier": 64.33,
+          "views": 669387,
+          "views_per_hour": 1673.5,
+          "outlier_multiplier": 65.08,
           "source_handle": "@LofiGirl"
         },
         {
           "title": "christmas lofi 🎄 8 hours of cozy holiday music",
-          "views": 321662,
-          "views_per_hour": 4498.8,
-          "outlier_multiplier": 31.44,
+          "views": 369345,
+          "views_per_hour": 4103.8,
+          "outlier_multiplier": 35.91,
           "source_handle": "@LofiGirl"
         },
         {
           "title": "Chillhop Sanctuary ❄️ [cozy beats / winter lofi mix]",
-          "views": 214108,
-          "views_per_hour": 371.4,
-          "outlier_multiplier": 20.93,
+          "views": 217747,
+          "views_per_hour": 366.0,
+          "outlier_multiplier": 21.17,
           "source_handle": "@ChillhopMusic"
         }
       ],
@@ -129,29 +129,29 @@
         "@BeBusta",
         "@Chills"
       ],
-      "auto_discovered_count": 0,
-      "videos_scanned": 16,
-      "outliers_found": 7,
+      "auto_discovered_count": 3,
+      "videos_scanned": 40,
+      "outliers_found": 14,
       "top_outliers": [
         {
           "title": "5 Disturbing TRUE Road Trip Horror Stories",
-          "views": 971221,
-          "views_per_hour": 2412.4,
-          "outlier_multiplier": 6.67,
+          "views": 977983,
+          "views_per_hour": 2322.4,
+          "outlier_multiplier": 103.1,
           "source_handle": "@MrNightmare"
         },
         {
           "title": "3 Scary TRUE Home Alone Horror Stories",
-          "views": 932578,
-          "views_per_hour": 1787.2,
-          "outlier_multiplier": 6.4,
+          "views": 935468,
+          "views_per_hour": 1731.4,
+          "outlier_multiplier": 98.62,
           "source_handle": "@MrNightmare"
         },
         {
           "title": "3 Disturbing TRUE Sleepover Horror Stories",
-          "views": 883073,
-          "views_per_hour": 2663.9,
-          "outlier_multiplier": 6.06,
+          "views": 891331,
+          "views_per_hour": 2546.7,
+          "outlier_multiplier": 93.96,
           "source_handle": "@MrNightmare"
         }
       ],
@@ -170,24 +170,24 @@
       "top_outliers": [
         {
           "title": "Scientists Said This Wave Was Impossible",
-          "views": 12447480,
-          "views_per_hour": 56967.9,
-          "outlier_multiplier": 27.43,
+          "views": 12712681,
+          "views_per_hour": 53640.0,
+          "outlier_multiplier": 28.41,
           "source_handle": "@Veritasium"
         },
         {
           "title": "Dying Is Complicated",
-          "views": 6985127,
-          "views_per_hour": 12095.5,
-          "outlier_multiplier": 15.39,
+          "views": 7017229,
+          "views_per_hour": 11773.9,
+          "outlier_multiplier": 15.68,
           "source_handle": "@Kurzgesagt"
         },
         {
-          "title": "Randomness is a lie. Let me explain",
-          "views": 5741323,
-          "views_per_hour": 15108.7,
-          "outlier_multiplier": 12.65,
-          "source_handle": "@Veritasium"
+          "title": "Something Is Very Wrong Inside Neptune",
+          "views": 6097535,
+          "views_per_hour": 66421.9,
+          "outlier_multiplier": 13.63,
+          "source_handle": "@Kurzgesagt"
         }
       ],
       "recommended_directive_angle": "Scientists Said This Wave Was Impossible"
@@ -205,23 +205,23 @@
       "top_outliers": [
         {
           "title": "He Got Revenge On His Ex Girlfriend By Dating Her Step Mom",
-          "views": 493028,
-          "views_per_hour": 46.6,
-          "outlier_multiplier": 19.13,
+          "views": 493095,
+          "views_per_hour": 46.5,
+          "outlier_multiplier": 19.12,
           "source_handle": "@StoryRecapped"
         },
         {
           "title": "Actress Falls In Love W/ Her On Screen Dad But Gets Pregnant",
-          "views": 375671,
+          "views": 376217,
           "views_per_hour": 38.5,
-          "outlier_multiplier": 14.58,
+          "outlier_multiplier": 14.59,
           "source_handle": "@StoryRecapped"
         },
         {
           "title": "Trapped On Island Girl Falls In Love With Feral Man That Did Sus Things To Her",
-          "views": 363333,
-          "views_per_hour": 33.8,
-          "outlier_multiplier": 14.1,
+          "views": 363414,
+          "views_per_hour": 33.7,
+          "outlier_multiplier": 14.09,
           "source_handle": "@StoryRecapped"
         }
       ],
@@ -240,23 +240,23 @@
       "top_outliers": [
         {
           "title": "Banned and Controversial Foods",
-          "views": 10416727,
-          "views_per_hour": 440.4,
-          "outlier_multiplier": 10.17,
+          "views": 10419265,
+          "views_per_hour": 440.1,
+          "outlier_multiplier": 10.05,
           "source_handle": "@SamONellaAcademy"
         },
         {
           "title": "Pliny Explains it All: The Historia Naturalis Abridged (Books I-II)",
-          "views": 9532935,
-          "views_per_hour": 559.9,
-          "outlier_multiplier": 9.31,
+          "views": 9534713,
+          "views_per_hour": 559.4,
+          "outlier_multiplier": 9.2,
           "source_handle": "@SamONellaAcademy"
         },
         {
           "title": "Presidential Pets: a Brief History",
-          "views": 6036219,
-          "views_per_hour": 232.3,
-          "outlier_multiplier": 5.89,
+          "views": 6037361,
+          "views_per_hour": 232.2,
+          "outlier_multiplier": 5.82,
           "source_handle": "@SamONellaAcademy"
         }
       ],
@@ -275,16 +275,16 @@
       "top_outliers": [
         {
           "title": "LANKYBOX Playing POPPY PLAYTIME CHAPTER 5!? (FULL GAMEPLAY!)",
-          "views": 9020502,
-          "views_per_hour": 1309.7,
-          "outlier_multiplier": 9.59,
+          "views": 9036606,
+          "views_per_hour": 1308.5,
+          "outlier_multiplier": 9.16,
           "source_handle": "@LankyBox"
         },
         {
           "title": "LankyBox FORGOT TO STOP RECORDING in ESCAPE TSUNAMI FOR BRAINROTS!? (SHOCKING TRUTH REVEALED!)",
-          "views": 3243980,
-          "views_per_hour": 449.0,
-          "outlier_multiplier": 3.45,
+          "views": 3248337,
+          "views_per_hour": 448.4,
+          "outlier_multiplier": 3.29,
           "source_handle": "@LankyBox"
         }
       ],

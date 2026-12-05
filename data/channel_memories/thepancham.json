@@ -1,6 +1,6 @@
 {
   "schema_version": "5.0.0-stage2",
-  "updated_utc": "2026-12-04T16:30:30Z",
+  "updated_utc": "2026-12-05T11:00:29Z",
   "channel": "ThePancham",
   "format": "shorts_psychological_horror",
   "voice_lock": "en-US-ChristopherNeural",
@@ -10,19 +10,19 @@
     "3s punch-in"
   ],
   "stats": {
-    "subs": 3,
-    "total_views": 2633,
-    "latest_views": 45,
-    "avg_views": 2633.0,
+    "subs": 4,
+    "total_views": 2675,
+    "latest_views": 161,
+    "avg_views": 2675.0,
     "sync_lag": false
   },
   "ypp_progress": {
-    "subs_current": 3,
+    "subs_current": 4,
     "subs_target": 1000,
-    "subs_pct": 0.3,
-    "views_current": 2633,
+    "subs_pct": 0.4,
+    "views_current": 2675,
     "views_target": 10000000,
-    "views_pct": 0.026
+    "views_pct": 0.027
   },
   "winning_patterns": [],
   "failure_lessons": []
