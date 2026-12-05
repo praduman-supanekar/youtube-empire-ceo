@@ -95,13 +95,18 @@ def fetch_latest_video(uploads_playlist_id: str, access_token: str) -> dict | No
         {
             "part": "snippet,contentDetails,status",
             "playlistId": uploads_playlist_id,
-            "maxResults": 1,
+            "maxResults": 15,
         },
         access_token,
     )
     items = pl.get("items", [])
     if not items:
         return None
+    recent_titles = [
+        str(it.get("snippet", {}).get("title", "")).strip()
+        for it in items
+        if str(it.get("snippet", {}).get("title", "")).strip()
+    ]
     vid = items[0].get("contentDetails", {}).get("videoId")
     if not vid:
         return None
@@ -118,6 +123,7 @@ def fetch_latest_video(uploads_playlist_id: str, access_token: str) -> dict | No
         "published_at": sn.get("publishedAt", ""),
         "privacy": status.get("privacyStatus", "unknown"),
         "views": int(st.get("viewCount", 0)),
+        "recent_titles": recent_titles,
     }
 
 
@@ -234,6 +240,7 @@ def collect_empire_metrics(client_id: str, client_secret: str, prev_channels: di
                 "delta_subs": delta_subs,
                 "latest_views": latest_views,
                 "latest_title": (latest_video or {}).get("title", "")[:48],
+                "recent_titles": (latest_video or {}).get("recent_titles", []),
                 "sync_lag": sync_lag,
             }
         )
@@ -759,6 +766,14 @@ def main() -> int:
         print(f"[OK] Comment Manager: {cm_res}")
     except Exception as _cm_e:
         print(f"[WARN] Comment Manager skipped: {_cm_e}")
+    try:
+        from src.repetition_auditor import run_repetition_audit
+        rep_res = run_repetition_audit(metrics, dry_run=dry_run)
+        if rep_res.get("report_lines"):
+            report_html += f"\n{DIVIDER}\n🔁 <b>12. 8-CHANNEL REPETITION AUDITOR &amp; AUTO-BAN</b>\n" + "\n".join(rep_res["report_lines"])
+        print(f"[OK] Repetition Auditor: critical={rep_res['critical_count']} warn={rep_res['warn_count']} clean={rep_res['clean_count']}")
+    except Exception as _re_e:
+        print(f"[WARN] Repetition Auditor skipped: {_re_e}")
     try:
         from src.cross_repo_manager import run_cross_repo_autopilot
         auto_lines = run_cross_repo_autopilot(metrics, dry_run=dry_run)
