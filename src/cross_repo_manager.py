@@ -171,8 +171,26 @@ def _push_ceo_directives(name: str, repo: str, token: str, metric: dict[str, Any
             avoid_lessons.append(lesson)
 
     radar_op = _load_radar_for_channel(name)
+    rep_audit = metric.get("repetition_audit") or {}
+    banned_titles = [sanitize_untrusted_text(t, max_len=80) for t in (rep_audit.get("banned_titles") or [])[:8] if t]
+    avoid_patterns = [sanitize_untrusted_text(p, max_len=50) for p in (rep_audit.get("avoid_patterns") or [])[:6] if p]
+
+    if banned_titles or avoid_patterns:
+        ban_summary = "; ".join(banned_titles[:3])
+        if avoid_patterns:
+            ban_summary = (ban_summary + " | patterns: " + ", ".join(avoid_patterns[:3])).strip(" |")
+        ban_lesson = f"AUTO-BAN REPEATED TITLES: Do NOT reuse {ban_summary}"
+        if ban_lesson not in avoid_lessons:
+            avoid_lessons.append(ban_lesson)
+        # Inject into radar_opportunity.recommended_angle so all 7 channels enforce it immediately via get_ceo_radar_hint()
+        if not radar_op:
+            radar_op = {"niche_label": name, "recommended_angle": "", "top_outliers": []}
+        base_angle = str(radar_op.get("recommended_angle") or "").strip()
+        prefix = f"STRICT DO-NOT-REPEAT BAN ({ban_summary[:120]}). "
+        radar_op["recommended_angle"] = (prefix + base_angle)[:260].strip()
+
     directives = {
-        "schema_version": "6.0.0-radar-bridge",
+        "schema_version": "6.0.1-repetition-guard",
         "updated_utc": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
         "channel": name,
         "confidence": conf,
@@ -183,6 +201,11 @@ def _push_ceo_directives(name: str, repo: str, token: str, metric: dict[str, Any
         "winner_hooks": winner_hooks[-10:],
         "avoid_lessons": avoid_lessons[-10:],
         "radar_opportunity": radar_op,
+        "repetition_guard": {
+            "status": rep_audit.get("status", "CLEAN"),
+            "banned_titles": banned_titles,
+            "avoid_patterns": avoid_patterns,
+        },
         "phase2_rules": [
             "Open with 0-2.5s Four-S curiosity hook",
             "Trigger visual punch-in at 3.0s and rehook at 20s",
