@@ -1,6 +1,6 @@
 {
   "schema_version": "5.0.0-stage2",
-  "updated_utc": "2026-12-06T11:00:28Z",
+  "updated_utc": "2026-12-06T16:30:33Z",
   "channel": "MidnightPOV",
   "format": "shorts_music_only_pov",
   "voice_lock": "music_only",
@@ -12,7 +12,7 @@
   "stats": {
     "subs": 2,
     "total_views": 3295,
-    "latest_views": 124,
+    "latest_views": 0,
     "avg_views": 3295.0,
     "sync_lag": false
   },

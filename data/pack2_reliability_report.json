@@ -1,12 +1,12 @@
 {
   "health": {
-    "checked_at": "2026-12-06T16:30:28.388036+05:30",
+    "checked_at": "2026-12-06T22:00:33.766440+05:30",
     "health_score": 100,
     "status": "HEALTHY",
     "deductions": []
   },
   "publishing": {
-    "checked_at": "2026-12-06T16:30:28.378982+05:30",
+    "checked_at": "2026-12-06T22:00:33.757217+05:30",
     "total_channels": 8,
     "verified_count": 8,
     "failed_count": 0,
@@ -27,7 +27,7 @@
         "issues": []
       },
       {
-        "channel": "MidnightPOV",
+        "channel": "PanchamDocs",
         "status": "VERIFIED",
         "privacy": "unknown",
         "hours_since_upload": null,
@@ -48,7 +48,7 @@
         "issues": []
       },
       {
-        "channel": "PanchamDocs",
+        "channel": "MidnightPOV",
         "status": "VERIFIED",
         "privacy": "unknown",
         "hours_since_upload": null,
@@ -71,7 +71,7 @@
     ]
   },
   "resource_cfo": {
-    "updated_at": "2026-12-06T16:30:28.379012+05:30",
+    "updated_at": "2026-12-06T22:00:33.757241+05:30",
     "budget_inr": 0,
     "strict_zero_cost": true,
     "overall_risk": "LOW",
@@ -126,7 +126,7 @@
     "throttle_recommendations": []
   },
   "repo_drift": {
-    "audited_at": "2026-12-06T16:30:28.379277+05:30",
+    "audited_at": "2026-12-06T22:00:33.757475+05:30",
     "channels_audited": 8,
     "drift_score": 100,
     "findings_count": 0,
@@ -135,17 +135,17 @@
   },
   "backup": {
     "latest": {
-      "timestamp_ist": "2026-12-06T16:30:28.379477+05:30",
-      "archive": "data/backups/empire_backup_20261206_163028.zip",
-      "file_count": 31,
+      "timestamp_ist": "2026-12-06T22:00:33.757663+05:30",
+      "archive": "data/backups/empire_backup_20261206_220033.zip",
+      "file_count": 32,
       "dry_run": false,
-      "manifest_hash": "b2b6ca5e8f5d292a27eba925dee5bbc6f5c610c70441825c4e4ebfc8de65632f"
+      "manifest_hash": "078544a6d6fc5ea534442fb0636733ea17afed3d9ebe15f802797e52e0b02b95"
     },
     "restore_verified": true,
     "verify_detail": {
-      "archive": "data/backups/empire_backup_20261206_163028.zip",
-      "verified_files": 31,
-      "total_files": 31,
+      "archive": "data/backups/empire_backup_20261206_220033.zip",
+      "verified_files": 32,
+      "total_files": 32,
       "mismatches": []
     }
   },

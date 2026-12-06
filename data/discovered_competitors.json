@@ -2,56 +2,7 @@
   "niches": {
     "MidnightPOV": [],
     "ThePancham": [],
-    "Inside & Beyond": [
-      {
-        "channel_id": "UCXkxnwmkC_yMTs1cigKNpdQ",
-        "handle": "@10klater",
-        "subs": 13800,
-        "sample_video_views": 6304372,
-        "breakout_ratio": 456.839,
-        "discovered_at": "2026-12-06T16:30:28.974904+05:30"
-      },
-      {
-        "channel_id": "UCd9VqpZLaFAtW-7TT5QwKMg",
-        "handle": "@neonbouncehq",
-        "subs": 15700,
-        "sample_video_views": 6994081,
-        "breakout_ratio": 445.483,
-        "discovered_at": "2026-12-06T16:30:28.974920+05:30"
-      },
-      {
-        "channel_id": "UCnk-HKCFaZ01egxRe1Tk-Aw",
-        "handle": "@rjbarkha_talks",
-        "subs": 2650,
-        "sample_video_views": 624782,
-        "breakout_ratio": 235.767,
-        "discovered_at": "2026-12-06T16:30:28.974930+05:30"
-      },
-      {
-        "channel_id": "UCDFIVwIqn8T5eQRwbILHtIQ",
-        "handle": "@supremeanandaaa",
-        "subs": 95400,
-        "sample_video_views": 11417642,
-        "breakout_ratio": 119.682,
-        "discovered_at": "2026-12-06T16:30:28.974889+05:30"
-      },
-      {
-        "channel_id": "UC4ycvZtDfjoi42zpnS-FyXg",
-        "handle": "@calculusphile",
-        "subs": 55000,
-        "sample_video_views": 1471988,
-        "breakout_ratio": 26.763,
-        "discovered_at": "2026-12-06T16:30:28.974916+05:30"
-      },
-      {
-        "channel_id": "UC3F2N86qBUDcchSuE2_ydyQ",
-        "handle": "@davidzedan",
-        "subs": 31900,
-        "sample_video_views": 749739,
-        "breakout_ratio": 23.503,
-        "discovered_at": "2026-12-06T16:30:28.974910+05:30"
-      }
-    ]
+    "Inside & Beyond": []
   },
-  "updated_at": "2026-12-06T16:30:28.974937+05:30"
+  "updated_at": "2026-12-06T22:00:34.153903+05:30"
 }
