@@ -520,6 +520,110 @@
       "reason": "very small sample (<3 videos)",
       "result": "Directives + Radar synced (NORMAL, conf=0.5)",
       "dry_run": false
+    },
+    {
+      "decision_id": "dec_f6e1fa82d7",
+      "timestamp_utc": "2026-12-06T11:00:53Z",
+      "channel": "DoggoLogic",
+      "trigger": "preflight_or_nightly_directives",
+      "problem": "Latest video verdict=NORMAL",
+      "chosen_action": "update_ceo_directives",
+      "permission_level": "LEVEL_2_CONTROLLED",
+      "confidence": 0.5,
+      "reason": "very small sample (<3 videos)",
+      "result": "Directives + Radar synced (NORMAL, conf=0.5)",
+      "dry_run": false
+    },
+    {
+      "decision_id": "dec_d75af931c1",
+      "timestamp_utc": "2026-12-06T11:00:55Z",
+      "channel": "ThePancham",
+      "trigger": "preflight_or_nightly_directives",
+      "problem": "Latest video verdict=NORMAL",
+      "chosen_action": "update_ceo_directives",
+      "permission_level": "LEVEL_2_CONTROLLED",
+      "confidence": 0.5,
+      "reason": "very small sample (<3 videos)",
+      "result": "Directives + Radar synced (NORMAL, conf=0.5)",
+      "dry_run": false
+    },
+    {
+      "decision_id": "dec_a903d2fd51",
+      "timestamp_utc": "2026-12-06T11:00:57Z",
+      "channel": "MidnightPOV",
+      "trigger": "preflight_or_nightly_directives",
+      "problem": "Latest video verdict=NORMAL",
+      "chosen_action": "update_ceo_directives",
+      "permission_level": "LEVEL_2_CONTROLLED",
+      "confidence": 0.5,
+      "reason": "very small sample (<3 videos)",
+      "result": "Directives + Radar synced (NORMAL, conf=0.5)",
+      "dry_run": false
+    },
+    {
+      "decision_id": "dec_2112c2169b",
+      "timestamp_utc": "2026-12-06T11:00:58Z",
+      "channel": "FlickMind",
+      "trigger": "preflight_or_nightly_directives",
+      "problem": "Latest video verdict=NORMAL",
+      "chosen_action": "update_ceo_directives",
+      "permission_level": "LEVEL_2_CONTROLLED",
+      "confidence": 0.5,
+      "reason": "very small sample (<3 videos)",
+      "result": "Directives + Radar synced (NORMAL, conf=0.5)",
+      "dry_run": false
+    },
+    {
+      "decision_id": "dec_0ea17160a4",
+      "timestamp_utc": "2026-12-06T11:00:59Z",
+      "channel": "Inside & Beyond",
+      "trigger": "preflight_or_nightly_directives",
+      "problem": "Latest video verdict=NORMAL",
+      "chosen_action": "update_ceo_directives",
+      "permission_level": "LEVEL_2_CONTROLLED",
+      "confidence": 0.5,
+      "reason": "very small sample (<3 videos)",
+      "result": "Directives + Radar synced (NORMAL, conf=0.5)",
+      "dry_run": false
+    },
+    {
+      "decision_id": "dec_a77337920a",
+      "timestamp_utc": "2026-12-06T11:01:01Z",
+      "channel": "PanchamDocs",
+      "trigger": "preflight_or_nightly_directives",
+      "problem": "Latest video verdict=NORMAL",
+      "chosen_action": "update_ceo_directives",
+      "permission_level": "LEVEL_2_CONTROLLED",
+      "confidence": 0.5,
+      "reason": "very small sample (<3 videos)",
+      "result": "Directives + Radar synced (NORMAL, conf=0.5)",
+      "dry_run": false
+    },
+    {
+      "decision_id": "dec_c06f554aaa",
+      "timestamp_utc": "2026-12-06T11:01:03Z",
+      "channel": "Roughly Smart",
+      "trigger": "preflight_or_nightly_directives",
+      "problem": "Latest video verdict=NORMAL",
+      "chosen_action": "update_ceo_directives",
+      "permission_level": "LEVEL_2_CONTROLLED",
+      "confidence": 0.5,
+      "reason": "very small sample (<3 videos)",
+      "result": "Directives + Radar synced (NORMAL, conf=0.5)",
+      "dry_run": false
+    },
+    {
+      "decision_id": "dec_399af19067",
+      "timestamp_utc": "2026-12-06T11:01:03Z",
+      "channel": "BloxTwist",
+      "trigger": "preflight_or_nightly_directives",
+      "problem": "Latest video verdict=NORMAL",
+      "chosen_action": "update_ceo_directives",
+      "permission_level": "LEVEL_2_CONTROLLED",
+      "confidence": 0.5,
+      "reason": "very small sample (<3 videos)",
+      "result": "Sync HTTP 404",
+      "dry_run": false
     }
   ],
   "idempotency_keys": [
@@ -556,6 +660,14 @@
     "directives:pancham2008/flickmind-recaps-bot:2026-12-05",
     "directives:pancham2008/daily-shorts-bot:2026-12-05",
     "directives:pancham2008/roughly-smart-bot:2026-12-05",
-    "directives:pancham2008/bloxcine-telegram-youtube-factory:2026-12-05"
+    "directives:pancham2008/bloxcine-telegram-youtube-factory:2026-12-05",
+    "directives:pancham2008/doggo-banter-bot:2026-12-06",
+    "directives:pancham2008/horror-stories-bot:2026-12-06",
+    "directives:pancham2008/midnight-pov-shorts:2026-12-06",
+    "directives:pancham2008/flickmind-recaps-bot:2026-12-06",
+    "directives:pancham2008/inside-and-beyond-bot:2026-12-06",
+    "directives:pancham2008/daily-shorts-bot:2026-12-06",
+    "directives:pancham2008/roughly-smart-bot:2026-12-06",
+    "directives:pancham2008/bloxcine-telegram-youtube-factory:2026-12-06"
   ]
 }

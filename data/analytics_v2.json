@@ -1,20 +1,20 @@
 {
-  "generated_utc": "2026-12-05T16:30:38Z",
+  "generated_utc": "2026-12-06T11:00:40Z",
   "window_days": 28,
   "channels": {
     "PanchamDocs": {
       "window_days": 28,
-      "start": "2026-11-07",
-      "end": "2026-12-04",
+      "start": "2026-11-08",
+      "end": "2026-12-05",
       "totals": {
-        "views": 2038,
-        "minutes_watched": 761,
+        "views": 2075,
+        "minutes_watched": 784,
         "avg_duration_sec": 38.0,
-        "avg_view_pct": 70.5,
-        "likes": 87,
-        "comments": 6,
+        "avg_view_pct": 71.5,
+        "likes": 89,
+        "comments": 7,
         "shares": 2,
-        "subs_gained": 8,
+        "subs_gained": 9,
         "subs_lost": 1
       },
       "traffic": {
@@ -30,16 +30,24 @@
           },
           {
             "source": "EXT_URL",
-            "pct": 1.7
+            "pct": 1.6
           }
         ]
       },
       "verdict": {
         "status": "ok",
-        "eligible": 9,
+        "eligible": 10,
         "needed": 5,
-        "median_avp": 73.4,
+        "median_avp": 76.7,
         "winners": [
+          {
+            "video_id": "2hs0vQGwpwg",
+            "title": "The Tiny Bolt That Caused Two Fatal 737 Max Crashes #Shorts",
+            "views": 36,
+            "avp": 126.2,
+            "avg_duration_sec": 79.0,
+            "subs_gained": 1
+          },
           {
             "video_id": "E4fdIeblvuk",
             "title": "72 Days Adrift: Andes Miracle Survival Story #Shorts",
@@ -47,14 +55,6 @@
             "avp": 111.6,
             "avg_duration_sec": 68.0,
             "subs_gained": 4
-          },
-          {
-            "video_id": "wLsT5OSy2VI",
-            "title": "STOP Falling For This historical_mysteries_treasures Trap! #Shorts",
-            "views": 34,
-            "avp": 92.6,
-            "avg_duration_sec": 62.0,
-            "subs_gained": 0
           }
         ],
         "weak": [
@@ -73,35 +73,43 @@
             "avp": 45.5,
             "avg_duration_sec": 20.0,
             "subs_gained": 0
+          },
+          {
+            "video_id": "T_I-ewbpc6I",
+            "title": "STOP Falling For This genius_heists_escapes Trap! #Shorts",
+            "views": 50,
+            "avp": 52.8,
+            "avg_duration_sec": 32.0,
+            "subs_gained": 1
           }
         ]
       }
     },
     "DoggoLogic": {
       "window_days": 28,
-      "start": "2026-11-07",
-      "end": "2026-12-04",
+      "start": "2026-11-08",
+      "end": "2026-12-05",
       "totals": {
-        "views": 4270,
-        "minutes_watched": 629,
-        "avg_duration_sec": 18.0,
-        "avg_view_pct": 44.2,
-        "likes": 69,
-        "comments": 11,
+        "views": 4874,
+        "minutes_watched": 771,
+        "avg_duration_sec": 19.0,
+        "avg_view_pct": 45.4,
+        "likes": 80,
+        "comments": 13,
         "shares": 0,
-        "subs_gained": 6,
+        "subs_gained": 7,
         "subs_lost": 1
       },
       "traffic": {
-        "shorts_feed_pct": 95.7,
+        "shorts_feed_pct": 95.4,
         "top_sources": [
           {
             "source": "SHORTS",
-            "pct": 95.7
+            "pct": 95.4
           },
           {
             "source": "YT_SEARCH",
-            "pct": 3.0
+            "pct": 3.3
           },
           {
             "source": "YT_OTHER_PAGE",
@@ -111,16 +119,16 @@
       },
       "verdict": {
         "status": "ok",
-        "eligible": 9,
+        "eligible": 10,
         "needed": 5,
-        "median_avp": 34.7,
+        "median_avp": 38.6,
         "winners": [
           {
             "video_id": "6Cs_C3q5W7c",
             "title": "Choose: Money or Pizza? 🍕💸 #Shorts",
-            "views": 265,
-            "avp": 52.2,
-            "avg_duration_sec": 29.0,
+            "views": 280,
+            "avp": 60.4,
+            "avg_duration_sec": 34.0,
             "subs_gained": 2
           },
           {
@@ -132,12 +140,12 @@
             "subs_gained": 0
           },
           {
-            "video_id": "m9JLel_owoo",
-            "title": "Money vs Friends? Choose Fast! 😂 #Shorts",
-            "views": 700,
-            "avp": 46.0,
-            "avg_duration_sec": 18.0,
-            "subs_gained": 3
+            "video_id": "aChzsW0pGLQ",
+            "title": "Choose Money or Friends? 🤔 #Shorts",
+            "views": 502,
+            "avp": 48.6,
+            "avg_duration_sec": 24.0,
+            "subs_gained": 1
           }
         ],
         "weak": []
@@ -145,29 +153,29 @@
     },
     "MidnightPOV": {
       "window_days": 28,
-      "start": "2026-11-07",
-      "end": "2026-12-04",
+      "start": "2026-11-08",
+      "end": "2026-12-05",
       "totals": {
-        "views": 1681,
-        "minutes_watched": 99,
+        "views": 2126,
+        "minutes_watched": 129,
         "avg_duration_sec": 9.0,
-        "avg_view_pct": 97.4,
-        "likes": 27,
-        "comments": 4,
+        "avg_view_pct": 97.7,
+        "likes": 31,
+        "comments": 5,
         "shares": 0,
         "subs_gained": 1,
         "subs_lost": 0
       },
       "traffic": {
-        "shorts_feed_pct": 96.0,
+        "shorts_feed_pct": 95.7,
         "top_sources": [
           {
             "source": "SHORTS",
-            "pct": 96.0
+            "pct": 95.7
           },
           {
             "source": "YT_OTHER_PAGE",
-            "pct": 1.9
+            "pct": 2.2
           },
           {
             "source": "YT_SEARCH",
@@ -177,44 +185,35 @@
       },
       "verdict": {
         "status": "ok",
-        "eligible": 5,
+        "eligible": 6,
         "needed": 5,
-        "median_avp": 102.6,
+        "median_avp": 100.3,
         "winners": [
           {
             "video_id": "TyO5ZdbLk2w",
             "title": "When 2 AM Secrets Light Up the Dark 🌙 #Shorts",
-            "views": 151,
-            "avp": 161.8,
+            "views": 154,
+            "avp": 163.7,
             "avg_duration_sec": 16.0,
             "subs_gained": 0
           }
         ],
-        "weak": [
-          {
-            "video_id": "pSSXAZVAK-o",
-            "title": "When Night Becomes Your Confidante 🌌 #Shorts",
-            "views": 179,
-            "avp": 71.4,
-            "avg_duration_sec": 7.0,
-            "subs_gained": 0
-          }
-        ]
+        "weak": []
       }
     },
     "ThePancham": {
       "window_days": 28,
-      "start": "2026-11-07",
-      "end": "2026-12-04",
+      "start": "2026-11-08",
+      "end": "2026-12-05",
       "totals": {
-        "views": 2434,
-        "minutes_watched": 295,
-        "avg_duration_sec": 19.0,
-        "avg_view_pct": 42.1,
-        "likes": 14,
-        "comments": 4,
+        "views": 2665,
+        "minutes_watched": 317,
+        "avg_duration_sec": 18.0,
+        "avg_view_pct": 41.8,
+        "likes": 19,
+        "comments": 5,
         "shares": 2,
-        "subs_gained": 3,
+        "subs_gained": 4,
         "subs_lost": 1
       },
       "traffic": {
@@ -226,51 +225,61 @@
           },
           {
             "source": "YT_SEARCH",
-            "pct": 4.7
+            "pct": 4.9
           },
           {
             "source": "YT_CHANNEL",
-            "pct": 0.3
+            "pct": 0.1
           }
         ]
       },
       "verdict": {
-        "status": "insufficient_data",
-        "eligible": 4,
+        "status": "ok",
+        "eligible": 5,
         "needed": 5,
-        "winners": [],
+        "median_avp": 43.5,
+        "winners": [
+          {
+            "video_id": "fw2YRoLby7A",
+            "title": "Midnight Doorbell Alert Shows Something Inside 👻 #Shorts",
+            "views": 211,
+            "avp": 89.5,
+            "avg_duration_sec": 42.0,
+            "subs_gained": 0
+          }
+        ],
         "weak": []
       }
     },
     "Inside & Beyond": {
       "window_days": 28,
-      "start": "2026-11-07",
-      "end": "2026-12-04",
+      "start": "2026-11-08",
+      "end": "2026-12-05",
       "totals": {
-        "views": 210,
-        "minutes_watched": 30,
-        "avg_duration_sec": 28.0,
-        "avg_view_pct": 58.2,
-        "likes": 7,
-        "comments": 4,
+        "views": 224,
+        "minutes_watched": 36,
+        "avg_duration_sec": 29.0,
+        "avg_view_pct": 60.2,
+        "likes": 9,
+        "comments": 5,
         "shares": 0,
         "subs_gained": 3,
         "subs_lost": 2
       },
       "traffic": {
-        "shorts_feed_pct": 95.1,
+        "shorts_feed_pct": 95.5,
         "top_sources": [
           {
             "source": "SHORTS",
-            "pct": 95.1
+            "pct": 95.5
           },
           {
             "source": "YT_SEARCH",
-            "pct": 3.4
+            "pct": 3.1
           },
           {
             "source": "EXT_URL",
-            "pct": 1.0
+            "pct": 0.9
           }
         ]
       },
@@ -284,29 +293,29 @@
     },
     "FlickMind": {
       "window_days": 28,
-      "start": "2026-11-07",
-      "end": "2026-12-04",
+      "start": "2026-11-08",
+      "end": "2026-12-05",
       "totals": {
-        "views": 1489,
-        "minutes_watched": 319,
+        "views": 1537,
+        "minutes_watched": 322,
         "avg_duration_sec": 24.0,
-        "avg_view_pct": 65.2,
-        "likes": 21,
-        "comments": 4,
+        "avg_view_pct": 64.9,
+        "likes": 22,
+        "comments": 5,
         "shares": 0,
         "subs_gained": 2,
         "subs_lost": 1
       },
       "traffic": {
-        "shorts_feed_pct": 88.6,
+        "shorts_feed_pct": 88.9,
         "top_sources": [
           {
             "source": "SHORTS",
-            "pct": 88.6
+            "pct": 88.9
           },
           {
             "source": "YT_SEARCH",
-            "pct": 10.4
+            "pct": 10.1
           },
           {
             "source": "YT_OTHER_PAGE",
@@ -316,7 +325,7 @@
       },
       "verdict": {
         "status": "insufficient_data",
-        "eligible": 3,
+        "eligible": 4,
         "needed": 5,
         "winners": [],
         "weak": []
@@ -324,8 +333,8 @@
     },
     "Roughly Smart": {
       "window_days": 28,
-      "start": "2026-11-07",
-      "end": "2026-12-04",
+      "start": "2026-11-08",
+      "end": "2026-12-05",
       "totals": {
         "views": 1,
         "minutes_watched": 0,
@@ -360,8 +369,8 @@
     },
     "BloxTwist": {
       "window_days": 28,
-      "start": "2026-11-07",
-      "end": "2026-12-04",
+      "start": "2026-11-08",
+      "end": "2026-12-05",
       "totals": {
         "views": 5,
         "minutes_watched": 1,

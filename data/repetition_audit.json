@@ -1,0 +1,191 @@
+{
+  "checked_channels": 8,
+  "critical_count": 5,
+  "warn_count": 1,
+  "clean_count": 2,
+  "channels": {
+    "DoggoLogic": {
+      "channel": "DoggoLogic",
+      "checked_videos": 15,
+      "status": "CRITICAL",
+      "exact_duplicates": [
+        {
+          "title": "Choose Money or Friends? 🤔",
+          "normalized": "choose money or friends",
+          "count": 2
+        }
+      ],
+      "near_duplicates": [
+        {
+          "a": "When “I forgive you” Gets Even Savage 😈",
+          "b": "When ‘I forgive you’ Gets Savage 😈"
+        }
+      ],
+      "avoid_patterns": [
+        "choose money or"
+      ],
+      "banned_titles": [
+        "Choose Money or Friends? 🤔",
+        "When “I forgive you” Gets Even Savage 😈",
+        "When ‘I forgive you’ Gets Savage 😈"
+      ],
+      "summary": "\"Choose Money or Friends? 🤔\" (2x), 1 similar title pair(s)"
+    },
+    "ThePancham": {
+      "channel": "ThePancham",
+      "checked_videos": 8,
+      "status": "CRITICAL",
+      "exact_duplicates": [
+        {
+          "title": "Midnight Doorbell Alert Shows Something Inside 👻",
+          "normalized": "midnight doorbell alert shows something inside",
+          "count": 2
+        }
+      ],
+      "near_duplicates": [
+        {
+          "a": "3:12 AM Doorbell Glitch That Wasn't a Glitch 👻",
+          "b": "The 3:12 AM Doorbell Glitch That Won't Stop 😱"
+        }
+      ],
+      "avoid_patterns": [
+        "3 12 am"
+      ],
+      "banned_titles": [
+        "Midnight Doorbell Alert Shows Something Inside 👻",
+        "3:12 AM Doorbell Glitch That Wasn't a Glitch 👻",
+        "The 3:12 AM Doorbell Glitch That Won't Stop 😱"
+      ],
+      "summary": "\"Midnight Doorbell Alert Shows Something Insid\" (2x), 1 similar title pair(s)"
+    },
+    "MidnightPOV": {
+      "channel": "MidnightPOV",
+      "checked_videos": 11,
+      "status": "CLEAN",
+      "exact_duplicates": [],
+      "near_duplicates": [],
+      "avoid_patterns": [],
+      "banned_titles": [],
+      "summary": "All recent titles unique"
+    },
+    "FlickMind": {
+      "channel": "FlickMind",
+      "checked_videos": 15,
+      "status": "CRITICAL",
+      "exact_duplicates": [
+        {
+          "title": "One Observation Saves Him 😱",
+          "normalized": "one observation saves him",
+          "count": 4
+        },
+        {
+          "title": "What If Poore Sun Ki Power Ek Hi Jagah Focus Ho Jaaye? ☀️💥",
+          "normalized": "what if poore sun ki power ek hi jagah focus ho jaaye",
+          "count": 2
+        }
+      ],
+      "near_duplicates": [],
+      "avoid_patterns": [
+        "one observation saves",
+        "observation saves him"
+      ],
+      "banned_titles": [
+        "One Observation Saves Him 😱",
+        "What If Poore Sun Ki Power Ek Hi Jagah Focus Ho Jaaye? ☀️💥"
+      ],
+      "summary": "\"One Observation Saves Him 😱\" (4x)"
+    },
+    "Inside & Beyond": {
+      "channel": "Inside & Beyond",
+      "checked_videos": 13,
+      "status": "CRITICAL",
+      "exact_duplicates": [
+        {
+          "title": "Are You Ready For The Reality Check? | Conscious Hindi Rap.",
+          "normalized": "are you ready for the reality check conscious hindi rap",
+          "count": 2
+        },
+        {
+          "title": "TOFFEE - Prahaar Studio | Official Music Video | Child Safety Awareness Rap.",
+          "normalized": "toffee prahaar studio official music video child safety awareness rap",
+          "count": 2
+        }
+      ],
+      "near_duplicates": [],
+      "avoid_patterns": [],
+      "banned_titles": [
+        "Are You Ready For The Reality Check? | Conscious Hindi Rap.",
+        "TOFFEE - Prahaar Studio | Official Music Video | Child Safety Awareness Rap."
+      ],
+      "summary": "\"Are You Ready For The Reality Check? | Consci\" (2x)"
+    },
+    "PanchamDocs": {
+      "channel": "PanchamDocs",
+      "checked_videos": 15,
+      "status": "CRITICAL",
+      "exact_duplicates": [
+        {
+          "title": "STOP Falling For This real_survival_miracles Trap!",
+          "normalized": "stop falling for this real survival miracles trap",
+          "count": 3
+        },
+        {
+          "title": "STOP Falling For This historical_mysteries_treasures Trap!",
+          "normalized": "stop falling for this historical mysteries treasures trap",
+          "count": 2
+        }
+      ],
+      "near_duplicates": [],
+      "avoid_patterns": [
+        "stop falling for",
+        "falling for this",
+        "for this real",
+        "this real survival",
+        "real survival miracles",
+        "survival miracles trap"
+      ],
+      "banned_titles": [
+        "STOP Falling For This real_survival_miracles Trap!",
+        "STOP Falling For This historical_mysteries_treasures Trap!"
+      ],
+      "summary": "\"STOP Falling For This real_survival_miracles \" (3x)"
+    },
+    "Roughly Smart": {
+      "channel": "Roughly Smart",
+      "checked_videos": 2,
+      "status": "CLEAN",
+      "exact_duplicates": [],
+      "near_duplicates": [],
+      "avoid_patterns": [],
+      "banned_titles": [],
+      "summary": "All recent titles unique"
+    },
+    "BloxTwist": {
+      "channel": "BloxTwist",
+      "checked_videos": 2,
+      "status": "WARN",
+      "exact_duplicates": [
+        {
+          "title": "What Happens To Your Brain If You Never Sleep For 11 Days",
+          "normalized": "what happens to your brain if you never sleep for 11 days",
+          "count": 2
+        }
+      ],
+      "near_duplicates": [],
+      "avoid_patterns": [],
+      "banned_titles": [
+        "What Happens To Your Brain If You Never Sleep For 11 Days"
+      ],
+      "summary": "\"What Happens To Your Brain If You Never Sleep\" (2x)"
+    }
+  },
+  "report_lines": [
+    "• 🔴 <b>DoggoLogic:</b> &quot;Choose Money or Friends? 🤔&quot; (2x), 1 similar title pair(s) — <i>Auto-Ban queued</i>",
+    "• 🔴 <b>ThePancham:</b> &quot;Midnight Doorbell Alert Shows Something Insid&quot; (2x), 1 similar title pair(s) — <i>Auto-Ban queued</i>",
+    "• 🔴 <b>FlickMind:</b> &quot;One Observation Saves Him 😱&quot; (4x) — <i>Auto-Ban queued</i>",
+    "• 🔴 <b>Inside &amp; Beyond:</b> &quot;Are You Ready For The Reality Check? | Consci&quot; (2x) — <i>Auto-Ban queued</i>",
+    "• 🔴 <b>PanchamDocs:</b> &quot;STOP Falling For This real_survival_miracles &quot; (3x) — <i>Auto-Ban queued</i>",
+    "• 🟡 <b>BloxTwist:</b> &quot;What Happens To Your Brain If You Never Sleep&quot; (2x) — <i>Auto-Ban queued</i>",
+    "• ✅ उरलेले <b>2</b> चॅनेल्स CLEAN (कोणतेही टायटल रिपीट नाही)"
+  ]
+}
