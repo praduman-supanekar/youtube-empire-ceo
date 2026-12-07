@@ -14,5 +14,6 @@
   "strict_zero_cost_cfo": true,
   "ai_board_enabled": true,
   "opportunity_radar_enabled": true,
-  "controlled_experiments_enabled": true
+  "controlled_experiments_enabled": true,
+  "title_swap_live_enabled": false
 }
