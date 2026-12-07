@@ -1,32 +1,32 @@
 {
-  "generated_utc": "2026-12-06T16:30:42Z",
+  "generated_utc": "2026-12-07T11:00:49Z",
   "window_days": 28,
   "channels": {
     "PanchamDocs": {
       "window_days": 28,
-      "start": "2026-11-08",
-      "end": "2026-12-05",
+      "start": "2026-11-09",
+      "end": "2026-12-06",
       "totals": {
-        "views": 2075,
-        "minutes_watched": 784,
+        "views": 2094,
+        "minutes_watched": 791,
         "avg_duration_sec": 38.0,
-        "avg_view_pct": 71.5,
+        "avg_view_pct": 71.4,
         "likes": 89,
-        "comments": 7,
+        "comments": 8,
         "shares": 2,
         "subs_gained": 9,
         "subs_lost": 1
       },
       "traffic": {
-        "shorts_feed_pct": 92.2,
+        "shorts_feed_pct": 91.9,
         "top_sources": [
           {
             "source": "SHORTS",
-            "pct": 92.2
+            "pct": 91.9
           },
           {
             "source": "YT_SEARCH",
-            "pct": 4.4
+            "pct": 4.8
           },
           {
             "source": "EXT_URL",
@@ -43,9 +43,9 @@
           {
             "video_id": "2hs0vQGwpwg",
             "title": "The Tiny Bolt That Caused Two Fatal 737 Max Crashes #Shorts",
-            "views": 36,
-            "avp": 126.2,
-            "avg_duration_sec": 79.0,
+            "views": 37,
+            "avp": 124.4,
+            "avg_duration_sec": 78.0,
             "subs_gained": 1
           },
           {
@@ -87,29 +87,29 @@
     },
     "DoggoLogic": {
       "window_days": 28,
-      "start": "2026-11-08",
-      "end": "2026-12-05",
+      "start": "2026-11-09",
+      "end": "2026-12-06",
       "totals": {
-        "views": 4874,
-        "minutes_watched": 771,
+        "views": 5365,
+        "minutes_watched": 865,
         "avg_duration_sec": 19.0,
-        "avg_view_pct": 45.4,
-        "likes": 80,
-        "comments": 13,
+        "avg_view_pct": 45.6,
+        "likes": 87,
+        "comments": 14,
         "shares": 0,
-        "subs_gained": 7,
-        "subs_lost": 1
+        "subs_gained": 9,
+        "subs_lost": 2
       },
       "traffic": {
-        "shorts_feed_pct": 95.4,
+        "shorts_feed_pct": 95.3,
         "top_sources": [
           {
             "source": "SHORTS",
-            "pct": 95.4
+            "pct": 95.3
           },
           {
             "source": "YT_SEARCH",
-            "pct": 3.3
+            "pct": 3.5
           },
           {
             "source": "YT_OTHER_PAGE",
@@ -119,9 +119,9 @@
       },
       "verdict": {
         "status": "ok",
-        "eligible": 10,
+        "eligible": 11,
         "needed": 5,
-        "median_avp": 38.6,
+        "median_avp": 34.7,
         "winners": [
           {
             "video_id": "6Cs_C3q5W7c",
@@ -142,8 +142,8 @@
           {
             "video_id": "aChzsW0pGLQ",
             "title": "Choose Money or Friends? 🤔 #Shorts",
-            "views": 502,
-            "avp": 48.6,
+            "views": 707,
+            "avp": 48.8,
             "avg_duration_sec": 24.0,
             "subs_gained": 1
           }
@@ -153,41 +153,41 @@
     },
     "MidnightPOV": {
       "window_days": 28,
-      "start": "2026-11-08",
-      "end": "2026-12-05",
+      "start": "2026-11-09",
+      "end": "2026-12-06",
       "totals": {
-        "views": 2126,
-        "minutes_watched": 129,
+        "views": 2903,
+        "minutes_watched": 181,
         "avg_duration_sec": 9.0,
-        "avg_view_pct": 97.7,
-        "likes": 31,
-        "comments": 5,
-        "shares": 0,
-        "subs_gained": 1,
+        "avg_view_pct": 94.1,
+        "likes": 55,
+        "comments": 6,
+        "shares": 1,
+        "subs_gained": 2,
         "subs_lost": 0
       },
       "traffic": {
-        "shorts_feed_pct": 95.7,
+        "shorts_feed_pct": 95.6,
         "top_sources": [
           {
             "source": "SHORTS",
-            "pct": 95.7
+            "pct": 95.6
           },
           {
             "source": "YT_OTHER_PAGE",
-            "pct": 2.2
+            "pct": 2.4
           },
           {
             "source": "YT_SEARCH",
-            "pct": 1.1
+            "pct": 1.2
           }
         ]
       },
       "verdict": {
         "status": "ok",
-        "eligible": 6,
+        "eligible": 7,
         "needed": 5,
-        "median_avp": 100.3,
+        "median_avp": 102.6,
         "winners": [
           {
             "video_id": "TyO5ZdbLk2w",
@@ -198,34 +198,43 @@
             "subs_gained": 0
           }
         ],
-        "weak": []
+        "weak": [
+          {
+            "video_id": "pSSXAZVAK-o",
+            "title": "When Night Becomes Your Confidante 🌌 #Shorts",
+            "views": 169,
+            "avp": 71.4,
+            "avg_duration_sec": 7.0,
+            "subs_gained": 0
+          }
+        ]
       }
     },
     "ThePancham": {
       "window_days": 28,
-      "start": "2026-11-08",
-      "end": "2026-12-05",
+      "start": "2026-11-09",
+      "end": "2026-12-06",
       "totals": {
-        "views": 2665,
-        "minutes_watched": 317,
-        "avg_duration_sec": 18.0,
+        "views": 2831,
+        "minutes_watched": 335,
+        "avg_duration_sec": 19.0,
         "avg_view_pct": 41.8,
-        "likes": 19,
-        "comments": 5,
+        "likes": 22,
+        "comments": 6,
         "shares": 2,
-        "subs_gained": 4,
+        "subs_gained": 5,
         "subs_lost": 1
       },
       "traffic": {
-        "shorts_feed_pct": 95.0,
+        "shorts_feed_pct": 95.1,
         "top_sources": [
           {
             "source": "SHORTS",
-            "pct": 95.0
+            "pct": 95.1
           },
           {
             "source": "YT_SEARCH",
-            "pct": 4.9
+            "pct": 4.7
           },
           {
             "source": "YT_CHANNEL",
@@ -235,14 +244,14 @@
       },
       "verdict": {
         "status": "ok",
-        "eligible": 5,
+        "eligible": 6,
         "needed": 5,
-        "median_avp": 43.5,
+        "median_avp": 42.4,
         "winners": [
           {
             "video_id": "fw2YRoLby7A",
             "title": "Midnight Doorbell Alert Shows Something Inside 👻 #Shorts",
-            "views": 211,
+            "views": 210,
             "avp": 89.5,
             "avg_duration_sec": 42.0,
             "subs_gained": 0
@@ -253,73 +262,33 @@
     },
     "Inside & Beyond": {
       "window_days": 28,
-      "start": "2026-11-08",
-      "end": "2026-12-05",
+      "start": "2026-11-09",
+      "end": "2026-12-06",
       "totals": {
-        "views": 224,
-        "minutes_watched": 36,
-        "avg_duration_sec": 29.0,
-        "avg_view_pct": 60.2,
-        "likes": 9,
-        "comments": 5,
+        "views": 282,
+        "minutes_watched": 53,
+        "avg_duration_sec": 30.0,
+        "avg_view_pct": 62.1,
+        "likes": 11,
+        "comments": 6,
         "shares": 0,
         "subs_gained": 3,
         "subs_lost": 2
       },
       "traffic": {
-        "shorts_feed_pct": 95.5,
+        "shorts_feed_pct": 96.1,
         "top_sources": [
           {
             "source": "SHORTS",
-            "pct": 95.5
+            "pct": 96.1
           },
           {
             "source": "YT_SEARCH",
-            "pct": 3.1
+            "pct": 2.8
           },
           {
             "source": "EXT_URL",
-            "pct": 0.9
-          }
-        ]
-      },
-      "verdict": {
-        "status": "insufficient_data",
-        "eligible": 3,
-        "needed": 5,
-        "winners": [],
-        "weak": []
-      }
-    },
-    "FlickMind": {
-      "window_days": 28,
-      "start": "2026-11-08",
-      "end": "2026-12-05",
-      "totals": {
-        "views": 1537,
-        "minutes_watched": 322,
-        "avg_duration_sec": 24.0,
-        "avg_view_pct": 64.9,
-        "likes": 22,
-        "comments": 5,
-        "shares": 0,
-        "subs_gained": 2,
-        "subs_lost": 1
-      },
-      "traffic": {
-        "shorts_feed_pct": 88.9,
-        "top_sources": [
-          {
-            "source": "SHORTS",
-            "pct": 88.9
-          },
-          {
-            "source": "YT_SEARCH",
-            "pct": 10.1
-          },
-          {
-            "source": "YT_OTHER_PAGE",
-            "pct": 0.5
+            "pct": 0.7
           }
         ]
       },
@@ -331,10 +300,85 @@
         "weak": []
       }
     },
+    "FlickMind": {
+      "window_days": 28,
+      "start": "2026-11-09",
+      "end": "2026-12-06",
+      "totals": {
+        "views": 1566,
+        "minutes_watched": 323,
+        "avg_duration_sec": 24.0,
+        "avg_view_pct": 64.7,
+        "likes": 22,
+        "comments": 6,
+        "shares": 0,
+        "subs_gained": 2,
+        "subs_lost": 1
+      },
+      "traffic": {
+        "shorts_feed_pct": 89.1,
+        "top_sources": [
+          {
+            "source": "SHORTS",
+            "pct": 89.1
+          },
+          {
+            "source": "YT_SEARCH",
+            "pct": 9.9
+          },
+          {
+            "source": "YT_OTHER_PAGE",
+            "pct": 0.5
+          }
+        ]
+      },
+      "verdict": {
+        "status": "ok",
+        "eligible": 5,
+        "needed": 5,
+        "median_avp": 37.4,
+        "winners": [
+          {
+            "video_id": "XkMp0wOefOU",
+            "title": "What Happens If You Eat ONLY Carrots? 🥕",
+            "views": 1304,
+            "avp": 67.7,
+            "avg_duration_sec": 25.0,
+            "subs_gained": 1
+          },
+          {
+            "video_id": "QUByM0mh1Is",
+            "title": "Why Did Karna Really Lose? 3 Curses",
+            "views": 64,
+            "avp": 52.6,
+            "avg_duration_sec": 24.0,
+            "subs_gained": 0
+          }
+        ],
+        "weak": [
+          {
+            "video_id": "C9p0cvQ7Ong",
+            "title": "One Question, One Clue Saves Him 🧩 #Shorts",
+            "views": 66,
+            "avp": 21.1,
+            "avg_duration_sec": 10.0,
+            "subs_gained": 0
+          },
+          {
+            "video_id": "Q-NxymDGZ2k",
+            "title": "One Observation Saves Him 😱 #Shorts",
+            "views": 34,
+            "avp": 25.2,
+            "avg_duration_sec": 10.0,
+            "subs_gained": 0
+          }
+        ]
+      }
+    },
     "Roughly Smart": {
       "window_days": 28,
-      "start": "2026-11-08",
-      "end": "2026-12-05",
+      "start": "2026-11-09",
+      "end": "2026-12-06",
       "totals": {
         "views": 1,
         "minutes_watched": 0,
@@ -369,8 +413,8 @@
     },
     "BloxTwist": {
       "window_days": 28,
-      "start": "2026-11-08",
-      "end": "2026-12-05",
+      "start": "2026-11-09",
+      "end": "2026-12-06",
       "totals": {
         "views": 5,
         "minutes_watched": 1,

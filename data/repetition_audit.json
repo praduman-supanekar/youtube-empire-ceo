@@ -65,6 +65,27 @@
       ],
       "summary": "\"Midnight Doorbell Alert Shows Something Insid\" (2x), 2 similar title pair(s)"
     },
+    "FlickMind": {
+      "channel": "FlickMind",
+      "checked_videos": 15,
+      "status": "CRITICAL",
+      "exact_duplicates": [
+        {
+          "title": "One Observation Saves Him 😱",
+          "normalized": "one observation saves him",
+          "count": 4
+        }
+      ],
+      "near_duplicates": [],
+      "avoid_patterns": [
+        "one observation saves",
+        "observation saves him"
+      ],
+      "banned_titles": [
+        "One Observation Saves Him 😱"
+      ],
+      "summary": "\"One Observation Saves Him 😱\" (4x)"
+    },
     "PanchamDocs": {
       "channel": "PanchamDocs",
       "checked_videos": 15,
@@ -95,27 +116,6 @@
         "STOP Falling For This historical_mysteries_treasures Trap!"
       ],
       "summary": "\"STOP Falling For This real_survival_miracles \" (3x)"
-    },
-    "FlickMind": {
-      "channel": "FlickMind",
-      "checked_videos": 15,
-      "status": "CRITICAL",
-      "exact_duplicates": [
-        {
-          "title": "One Observation Saves Him 😱",
-          "normalized": "one observation saves him",
-          "count": 4
-        }
-      ],
-      "near_duplicates": [],
-      "avoid_patterns": [
-        "one observation saves",
-        "observation saves him"
-      ],
-      "banned_titles": [
-        "One Observation Saves Him 😱"
-      ],
-      "summary": "\"One Observation Saves Him 😱\" (4x)"
     },
     "Inside & Beyond": {
       "channel": "Inside & Beyond",
@@ -183,8 +183,8 @@
   "report_lines": [
     "• 🔴 <b>DoggoLogic:</b> &quot;Choose Money or Friends? 🤔&quot; (2x), 1 similar title pair(s) — <i>Auto-Ban queued</i>",
     "• 🔴 <b>ThePancham:</b> &quot;Midnight Doorbell Alert Shows Something Insid&quot; (2x), 2 similar title pair(s) — <i>Auto-Ban queued</i>",
-    "• 🔴 <b>PanchamDocs:</b> &quot;STOP Falling For This real_survival_miracles &quot; (3x) — <i>Auto-Ban queued</i>",
     "• 🔴 <b>FlickMind:</b> &quot;One Observation Saves Him 😱&quot; (4x) — <i>Auto-Ban queued</i>",
+    "• 🔴 <b>PanchamDocs:</b> &quot;STOP Falling For This real_survival_miracles &quot; (3x) — <i>Auto-Ban queued</i>",
     "• 🔴 <b>Inside &amp; Beyond:</b> &quot;Are You Ready For The Reality Check? | Consci&quot; (2x) — <i>Auto-Ban queued</i>",
     "• 🟡 <b>BloxTwist:</b> &quot;What Happens To Your Brain If You Never Sleep&quot; (2x) — <i>Auto-Ban queued</i>",
     "• ✅ उरलेले <b>2</b> चॅनेल्स CLEAN (कोणतेही टायटल रिपीट नाही)"
