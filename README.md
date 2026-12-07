@@ -4,7 +4,7 @@
 
 ![Python](https://img.shields.io/badge/python-3.11-blue)
 ![Cost](https://img.shields.io/badge/running%20cost-%E2%82%B90-brightgreen)
-![Tests](https://img.shields.io/badge/unit%20tests-43%20passing-brightgreen)
+![Tests](https://img.shields.io/badge/unit%20tests-58%20passing-brightgreen)
 ![Visibility](https://img.shields.io/badge/repo-private-lightgrey)
 
 ---
