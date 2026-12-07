@@ -107,10 +107,14 @@ def fetch_latest_video(uploads_playlist_id: str, access_token: str) -> dict | No
         for it in items
         if str(it.get("snippet", {}).get("title", "")).strip()
     ]
-    vid = items[0].get("contentDetails", {}).get("videoId")
-    if not vid:
+    vid_ids = [
+        str(it.get("contentDetails", {}).get("videoId") or "").strip()
+        for it in items[:10]
+        if str(it.get("contentDetails", {}).get("videoId") or "").strip()
+    ]
+    if not vid_ids:
         return None
-    vids = yt_get("videos", {"part": "snippet,statistics,status", "id": vid}, access_token)
+    vids = yt_get("videos", {"part": "snippet,statistics,status", "id": ",".join(vid_ids)}, access_token)
     vitems = vids.get("items", [])
     if not vitems:
         return None
@@ -118,12 +122,24 @@ def fetch_latest_video(uploads_playlist_id: str, access_token: str) -> dict | No
     st = v.get("statistics", {})
     sn = v.get("snippet", {})
     status = v.get("status", {})
+    recent_videos = [
+        {
+            "video_id": str(vi.get("id") or ""),
+            "title": str((vi.get("snippet") or {}).get("title") or ""),
+            "description": str((vi.get("snippet") or {}).get("description") or "")[:240],
+            "published_at": str((vi.get("snippet") or {}).get("publishedAt") or ""),
+            "privacy": str((vi.get("status") or {}).get("privacyStatus") or "unknown"),
+            "views": int((vi.get("statistics") or {}).get("viewCount") or 0),
+        }
+        for vi in vitems
+    ]
     return {
         "title": sn.get("title", "Untitled"),
         "published_at": sn.get("publishedAt", ""),
         "privacy": status.get("privacyStatus", "unknown"),
         "views": int(st.get("viewCount", 0)),
         "recent_titles": recent_titles,
+        "recent_videos": recent_videos,
     }
 
 
@@ -782,6 +798,14 @@ def main() -> int:
         print(f"[OK] Packaging Auditor: checked={pk_res['checked_channels']} needs_fix={pk_res['needs_packaging_fix']}")
     except Exception as _pk_e:
         print(f"[WARN] Packaging Auditor skipped: {_pk_e}")
+    try:
+        from src.title_swapper import run_title_swapper
+        ts_res = run_title_swapper(metrics, dry_run=dry_run)
+        if ts_res.get("report_lines"):
+            report_html += f"\n{DIVIDER}\n🔄 <b>14. 48-HOUR AUTO TITLE-SWAPPER ({esc(ts_res.get('mode', 'shadow').upper())})</b>\n" + "\n".join(ts_res["report_lines"])
+        print(f"[OK] Title Swapper: mode={ts_res.get('mode')} swapped={ts_res.get('swapped')} suggested={ts_res.get('suggested')}")
+    except Exception as _ts_e:
+        print(f"[WARN] Title Swapper skipped: {_ts_e}")
     try:
         from src.cross_repo_manager import run_cross_repo_autopilot
         auto_lines = run_cross_repo_autopilot(metrics, dry_run=dry_run)
