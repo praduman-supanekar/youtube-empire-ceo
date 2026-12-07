@@ -23,14 +23,14 @@ from src.security_guard import (
 )
 
 REPO_MAP: dict[str, tuple[str, str]] = {
-    "PanchamDocs":     ("praduman-supanekar/daily-shorts-bot", "GH_PAT_PANCHAM2008"),
-    "DoggoLogic":      ("praduman-supanekar/doggo-banter-bot", "GH_PAT_PANCHAM2008"),
-    "MidnightPOV":     ("praduman-supanekar/midnight-pov-shorts", "GH_PAT_PANCHAM2008"),
-    "ThePancham":      ("praduman-supanekar/horror-stories-bot", "GH_PAT_PANCHAM2008"),
-    "Inside & Beyond": ("praduman-supanekar/inside-and-beyond-bot", "GH_PAT_PANCHAM2008"),
-    "FlickMind":       ("praduman-supanekar/flickmind-recaps-bot", "GH_PAT_PANCHAM2008"),
-    "Roughly Smart":   ("praduman-supanekar/roughly-smart-bot", "GH_PAT_PANCHAM2008"),
-    "BloxTwist":       ("praduman-supanekar/bloxcine-telegram-youtube-factory", "GH_PAT_PANCHAM2008"),
+    "PanchamDocs":     ("pancham2008/daily-shorts-bot", "GH_PAT_PANCHAM2008"),
+    "DoggoLogic":      ("pancham2008/doggo-banter-bot", "GH_PAT_PANCHAM2008"),
+    "MidnightPOV":     ("pancham2008/midnight-pov-shorts", "GH_PAT_PANCHAM2008"),
+    "ThePancham":      ("pancham2008/horror-stories-bot", "GH_PAT_PANCHAM2008"),
+    "Inside & Beyond": ("pancham2008/inside-and-beyond-bot", "GH_PAT_PANCHAM2008"),
+    "FlickMind":       ("pancham2008/flickmind-recaps-bot", "GH_PAT_PANCHAM2008"),
+    "Roughly Smart":   ("pancham2008/roughly-smart-bot", "GH_PAT_PANCHAM2008"),
+    "BloxTwist":       ("pancham2008/bloxcine-telegram-youtube-factory", "GH_PAT_PANCHAM2008"),
 }
 
 
@@ -201,6 +201,11 @@ def _push_ceo_directives(name: str, repo: str, token: str, metric: dict[str, Any
         "winner_hooks": winner_hooks[-10:],
         "avoid_lessons": avoid_lessons[-10:],
         "radar_opportunity": radar_op,
+        "packaging_rules": {
+            "mobile_title_max_chars": 42,
+            "banned_vague_words": ["amazing", "incredible", "insane", "crazy", "ultimate", "secret", "mindblowing"],
+            "single_biggest_fix": ((metric.get("packaging_audit") or {}).get("single_biggest_fix") or ""),
+        },
         "repetition_guard": {
             "status": rep_audit.get("status", "CLEAN"),
             "banned_titles": banned_titles,
