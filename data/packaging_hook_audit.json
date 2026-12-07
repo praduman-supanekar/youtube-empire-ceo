@@ -1,0 +1,244 @@
+{
+  "checked_channels": 8,
+  "needs_packaging_fix": 7,
+  "channels": {
+    "ThePancham": {
+      "avg_title_score": 92.2,
+      "latest_title_lint": {
+        "title": "The 3:12 AM Doorbell Glitch You Won't Believe 👀",
+        "chars": 47,
+        "score": 96,
+        "issues": [
+          "mobile_cut(>42)"
+        ],
+        "good": [
+          "fits_desktop",
+          "concrete_number"
+        ]
+      },
+      "hook_score": {
+        "verdict": 49,
+        "band": "WEAK",
+        "weakest": "CURIOSITY",
+        "formula": "Unclassified",
+        "props": {
+          "SPECIFICITY": 96,
+          "ADDRESS": 76,
+          "STAKES": 36,
+          "CURIOSITY": 24,
+          "BREVITY": 100
+        }
+      },
+      "single_biggest_fix": "FORMAT: Repeated title/template — Auto-Ban active"
+    },
+    "DoggoLogic": {
+      "avg_title_score": 92.8,
+      "latest_title_lint": {
+        "title": "15 “Are you mad?” traps 😂",
+        "chars": 25,
+        "score": 100,
+        "issues": [],
+        "good": [
+          "fits_desktop",
+          "concrete_number"
+        ]
+      },
+      "hook_score": {
+        "verdict": 41,
+        "band": "WEAK",
+        "weakest": "CURIOSITY",
+        "formula": "Unclassified",
+        "props": {
+          "SPECIFICITY": 56,
+          "ADDRESS": 76,
+          "STAKES": 36,
+          "CURIOSITY": 24,
+          "BREVITY": 67
+        }
+      },
+      "single_biggest_fix": "HOOK: Weakest=CURIOSITY (41/100)"
+    },
+    "FlickMind": {
+      "avg_title_score": 85.4,
+      "latest_title_lint": {
+        "title": "Hidden Badge: Waiter’s Secret Unveiled 🍽️",
+        "chars": 41,
+        "score": 77,
+        "issues": [
+          "vague(secret)",
+          "no_number_or_name"
+        ],
+        "good": [
+          "fits_desktop"
+        ]
+      },
+      "hook_score": {
+        "verdict": 33,
+        "band": "WEAK",
+        "weakest": "STAKES",
+        "formula": "The Insider",
+        "props": {
+          "SPECIFICITY": 36,
+          "ADDRESS": 26,
+          "STAKES": 22,
+          "CURIOSITY": 41,
+          "BREVITY": 78
+        }
+      },
+      "single_biggest_fix": "FORMAT: Repeated title/template — Auto-Ban active"
+    },
+    "PanchamDocs": {
+      "avg_title_score": 96.0,
+      "latest_title_lint": {
+        "title": "Sherpa Survives 6 Days in Everest Blizzard Miracle",
+        "chars": 50,
+        "score": 96,
+        "issues": [
+          "mobile_cut(>42)"
+        ],
+        "good": [
+          "fits_desktop",
+          "concrete_number"
+        ]
+      },
+      "hook_score": {
+        "verdict": 39,
+        "band": "WEAK",
+        "weakest": "CURIOSITY",
+        "formula": "Unclassified",
+        "props": {
+          "SPECIFICITY": 74,
+          "ADDRESS": 26,
+          "STAKES": 36,
+          "CURIOSITY": 24,
+          "BREVITY": 89
+        }
+      },
+      "single_biggest_fix": "FORMAT: Repeated title/template — Auto-Ban active"
+    },
+    "Inside & Beyond": {
+      "avg_title_score": 88.2,
+      "latest_title_lint": {
+        "title": "How 11,000 m Pressure Turns Water Into Glass 🧊",
+        "chars": 46,
+        "score": 96,
+        "issues": [
+          "mobile_cut(>42)"
+        ],
+        "good": [
+          "fits_desktop",
+          "concrete_number"
+        ]
+      },
+      "hook_score": {
+        "verdict": 44,
+        "band": "WEAK",
+        "weakest": "ADDRESS",
+        "formula": "The Question",
+        "props": {
+          "SPECIFICITY": 74,
+          "ADDRESS": 26,
+          "STAKES": 36,
+          "CURIOSITY": 41,
+          "BREVITY": 100
+        }
+      },
+      "single_biggest_fix": "FORMAT: Repeated title/template — Auto-Ban active"
+    },
+    "MidnightPOV": {
+      "avg_title_score": 92.8,
+      "latest_title_lint": {
+        "title": "Forgotten birthday flame at 2 AM 🎂",
+        "chars": 34,
+        "score": 100,
+        "issues": [],
+        "good": [
+          "fits_desktop",
+          "concrete_number"
+        ]
+      },
+      "hook_score": {
+        "verdict": 37,
+        "band": "WEAK",
+        "weakest": "CURIOSITY",
+        "formula": "Unclassified",
+        "props": {
+          "SPECIFICITY": 62,
+          "ADDRESS": 26,
+          "STAKES": 36,
+          "CURIOSITY": 24,
+          "BREVITY": 78
+        }
+      },
+      "single_biggest_fix": "HOOK: Weakest=CURIOSITY (37/100)"
+    },
+    "Roughly Smart": {
+      "avg_title_score": 98.0,
+      "latest_title_lint": {
+        "title": "5 Banned Foods That Broke The Economy (History's Yikes)",
+        "chars": 55,
+        "score": 96,
+        "issues": [
+          "mobile_cut(>42)"
+        ],
+        "good": [
+          "fits_desktop",
+          "concrete_number"
+        ]
+      },
+      "hook_score": {
+        "verdict": 43,
+        "band": "WEAK",
+        "weakest": "CURIOSITY",
+        "formula": "Unclassified",
+        "props": {
+          "SPECIFICITY": 74,
+          "ADDRESS": 26,
+          "STAKES": 62,
+          "CURIOSITY": 24,
+          "BREVITY": 89
+        }
+      },
+      "single_biggest_fix": "HOOK: Weakest=CURIOSITY (43/100)"
+    },
+    "BloxTwist": {
+      "avg_title_score": 96.0,
+      "latest_title_lint": {
+        "title": "What Happens To Your Brain If You Never Sleep For 11 Days",
+        "chars": 57,
+        "score": 96,
+        "issues": [
+          "mobile_cut(>42)"
+        ],
+        "good": [
+          "fits_desktop",
+          "concrete_number"
+        ]
+      },
+      "hook_score": {
+        "verdict": 57,
+        "band": "WORKABLE",
+        "weakest": "CURIOSITY",
+        "formula": "The Question",
+        "props": {
+          "SPECIFICITY": 52,
+          "ADDRESS": 96,
+          "STAKES": 48,
+          "CURIOSITY": 41,
+          "BREVITY": 100
+        }
+      },
+      "single_biggest_fix": "SCALE: Packaging & hook healthy — keep format"
+    }
+  },
+  "report_lines": [
+    "• 🟡 <b>ThePancham:</b> Title <b>96/100</b> | Fix: <i>FORMAT: Repeated title/template — Auto-Ban active</i>",
+    "• 🟡 <b>DoggoLogic:</b> Title <b>100/100</b> | Fix: <i>HOOK: Weakest=CURIOSITY (41/100)</i>",
+    "• 🟡 <b>FlickMind:</b> Title <b>77/100</b> | Fix: <i>FORMAT: Repeated title/template — Auto-Ban active</i>",
+    "• 🟡 <b>PanchamDocs:</b> Title <b>96/100</b> | Fix: <i>FORMAT: Repeated title/template — Auto-Ban active</i>",
+    "• 🟡 <b>Inside &amp; Beyond:</b> Title <b>96/100</b> | Fix: <i>FORMAT: Repeated title/template — Auto-Ban active</i>",
+    "• 🟡 <b>MidnightPOV:</b> Title <b>100/100</b> | Fix: <i>HOOK: Weakest=CURIOSITY (37/100)</i>",
+    "• 🟡 <b>Roughly Smart:</b> Title <b>96/100</b> | Fix: <i>HOOK: Weakest=CURIOSITY (43/100)</i>",
+    "• 🟢 <b>BloxTwist:</b> Title <b>96/100</b> | Fix: <i>SCALE: Packaging &amp; hook healthy — keep format</i>"
+  ]
+}
