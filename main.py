@@ -775,6 +775,14 @@ def main() -> int:
     except Exception as _re_e:
         print(f"[WARN] Repetition Auditor skipped: {_re_e}")
     try:
+        from src.packaging_and_hook_auditor import run_packaging_and_hook_audit
+        pk_res = run_packaging_and_hook_audit(metrics, dry_run=dry_run)
+        if pk_res.get("report_lines"):
+            report_html += f"\n{DIVIDER}\n🎯 <b>13. PACKAGING &amp; SINGLE-FIX AUDITOR (v6.0.2)</b>\n" + "\n".join(pk_res["report_lines"])
+        print(f"[OK] Packaging Auditor: checked={pk_res['checked_channels']} needs_fix={pk_res['needs_packaging_fix']}")
+    except Exception as _pk_e:
+        print(f"[WARN] Packaging Auditor skipped: {_pk_e}")
+    try:
         from src.cross_repo_manager import run_cross_repo_autopilot
         auto_lines = run_cross_repo_autopilot(metrics, dry_run=dry_run)
         if auto_lines:
