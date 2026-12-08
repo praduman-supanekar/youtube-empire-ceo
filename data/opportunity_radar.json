@@ -1,32 +1,32 @@
 {
-  "updated_at": "2026-12-07T22:00:33.708802+05:30",
+  "updated_at": "2026-12-08T16:30:32.414594+05:30",
   "niches_mapped": 8,
-  "discovered_today_niche": "FlickMind",
+  "discovered_today_niche": "Roughly Smart",
   "live_api_used": true,
   "hottest_breakouts": [
     {
       "channel": "MidnightPOV",
-      "top_multiplier": 114.54,
-      "title": "a rainy night 🌧️ lofi rain for deep focus"
+      "top_multiplier": 92.02,
+      "title": "christmas lofi 🎄 8 hours of cozy holiday music"
     },
     {
       "channel": "Inside & Beyond",
-      "top_multiplier": 36.52,
+      "top_multiplier": 31.69,
       "title": "Are Rogue Waves Real?"
     },
     {
       "channel": "FlickMind",
-      "top_multiplier": 35.35,
+      "top_multiplier": 29.93,
       "title": "¡El Duende Verde descubre que Spider-Man es Peter! #movie #recap #shorts"
     },
     {
       "channel": "Roughly Smart",
-      "top_multiplier": 9.92,
-      "title": "Banned and Controversial Foods"
+      "top_multiplier": 25.37,
+      "title": "Why did they paint a plane’s tires in midair?"
     },
     {
       "channel": "BloxTwist",
-      "top_multiplier": 9.23,
+      "top_multiplier": 9.71,
       "title": "LANKYBOX Playing POPPY PLAYTIME CHAPTER 5!? (FULL GAMEPLAY!)"
     }
   ],
@@ -40,9 +40,17 @@
       ],
       "auto_discovered_count": 0,
       "videos_scanned": 16,
-      "outliers_found": 0,
-      "top_outliers": [],
-      "recommended_directive_angle": "Test high-curiosity angle around: how does, what happens if"
+      "outliers_found": 1,
+      "top_outliers": [
+        {
+          "title": "How Blocks Balance Past A Table’s Edge 🤔",
+          "views": 5101285,
+          "views_per_hour": 134244.3,
+          "outlier_multiplier": 3.03,
+          "source_handle": "@ZackDFilms"
+        }
+      ],
+      "recommended_directive_angle": "How Blocks Balance Past A Table’s Edge 🤔"
     },
     "DoggoLogic": {
       "niche_label": "Funny Dog Banter & Pet POV",
@@ -57,23 +65,23 @@
       "top_outliers": [
         {
           "title": "Lord Dogity",
-          "views": 1522136,
-          "views_per_hour": 1634.8,
+          "views": 1534477,
+          "views_per_hour": 1615.9,
           "outlier_multiplier": 7.73,
           "source_handle": "@RapidLiquid"
         },
         {
           "title": "Todd on his way to heal everyone's broken heart ❤️‍🩹",
-          "views": 1454829,
-          "views_per_hour": 4317.0,
-          "outlier_multiplier": 7.39,
+          "views": 1461192,
+          "views_per_hour": 4110.2,
+          "outlier_multiplier": 7.36,
           "source_handle": "@TuckerBudzyn"
         },
         {
           "title": "It's me, It's Dogity",
-          "views": 901107,
-          "views_per_hour": 894.6,
-          "outlier_multiplier": 4.58,
+          "views": 906625,
+          "views_per_hour": 883.8,
+          "outlier_multiplier": 4.57,
           "source_handle": "@RapidLiquid"
         }
       ],
@@ -91,28 +99,28 @@
       "outliers_found": 10,
       "top_outliers": [
         {
-          "title": "a rainy night 🌧️ lofi rain for deep focus",
-          "views": 693604,
-          "views_per_hour": 1529.4,
-          "outlier_multiplier": 114.54,
-          "source_handle": "@LofiGirl"
-        },
-        {
           "title": "christmas lofi 🎄 8 hours of cozy holiday music",
-          "views": 501818,
-          "views_per_hour": 3497.0,
-          "outlier_multiplier": 82.87,
+          "views": 561555,
+          "views_per_hour": 3466.4,
+          "outlier_multiplier": 92.02,
           "source_handle": "@LofiGirl"
         },
         {
           "title": "Chillhop Sanctuary ❄️ [cozy beats / winter lofi mix]",
-          "views": 225676,
-          "views_per_hour": 348.0,
-          "outlier_multiplier": 37.27,
+          "views": 229145,
+          "views_per_hour": 343.5,
+          "outlier_multiplier": 37.55,
+          "source_handle": "@ChillhopMusic"
+        },
+        {
+          "title": "❄️ Chillhop Essentials · Winter 2026 [relaxing lofi beats / winter mix]",
+          "views": 125010,
+          "views_per_hour": 766.9,
+          "outlier_multiplier": 20.49,
           "source_handle": "@ChillhopMusic"
         }
       ],
-      "recommended_directive_angle": "a rainy night 🌧️ lofi rain for deep focus"
+      "recommended_directive_angle": "christmas lofi 🎄 8 hours of cozy holiday music"
     },
     "ThePancham": {
       "niche_label": "Psychological Horror & Dark Stories",
@@ -123,27 +131,27 @@
       ],
       "auto_discovered_count": 0,
       "videos_scanned": 16,
-      "outliers_found": 6,
+      "outliers_found": 5,
       "top_outliers": [
         {
           "title": "5 Disturbing TRUE Road Trip Horror Stories",
-          "views": 993904,
-          "views_per_hour": 2094.2,
-          "outlier_multiplier": 4.02,
+          "views": 999372,
+          "views_per_hour": 2026.7,
+          "outlier_multiplier": 3.59,
           "source_handle": "@MrNightmare"
         },
         {
           "title": "3 Scary TRUE Home Alone Horror Stories",
-          "views": 943047,
-          "views_per_hour": 1588.2,
-          "outlier_multiplier": 3.81,
+          "views": 945535,
+          "views_per_hour": 1544.2,
+          "outlier_multiplier": 3.4,
           "source_handle": "@MrNightmare"
         },
         {
           "title": "3 Disturbing TRUE Sleepover Horror Stories",
-          "views": 909828,
-          "views_per_hour": 2254.8,
-          "outlier_multiplier": 3.68,
+          "views": 916666,
+          "views_per_hour": 2172.2,
+          "outlier_multiplier": 3.3,
           "source_handle": "@MrNightmare"
         }
       ],
@@ -158,27 +166,27 @@
       ],
       "auto_discovered_count": 0,
       "videos_scanned": 24,
-      "outliers_found": 7,
+      "outliers_found": 6,
       "top_outliers": [
         {
           "title": "Are Rogue Waves Real?",
-          "views": 13194385,
-          "views_per_hour": 45419.6,
-          "outlier_multiplier": 36.52,
+          "views": 13281076,
+          "views_per_hour": 42980.8,
+          "outlier_multiplier": 31.69,
           "source_handle": "@Veritasium"
         },
         {
           "title": "This AI Company Has No Shame",
-          "views": 6871724,
-          "views_per_hour": 70479.2,
-          "outlier_multiplier": 19.02,
+          "views": 7232764,
+          "views_per_hour": 62351.4,
+          "outlier_multiplier": 17.26,
           "source_handle": "@Kurzgesagt"
         },
         {
           "title": "Something Is Very Wrong Inside Neptune",
-          "views": 6826873,
-          "views_per_hour": 46984.7,
-          "outlier_multiplier": 18.9,
+          "views": 6992604,
+          "views_per_hour": 42689.9,
+          "outlier_multiplier": 16.69,
           "source_handle": "@Kurzgesagt"
         }
       ],
@@ -193,27 +201,27 @@
       ],
       "auto_discovered_count": 2,
       "videos_scanned": 32,
-      "outliers_found": 12,
+      "outliers_found": 11,
       "top_outliers": [
         {
           "title": "¡El Duende Verde descubre que Spider-Man es Peter! #movie #recap #shorts",
-          "views": 1039083,
-          "views_per_hour": 9171.1,
-          "outlier_multiplier": 35.35,
-          "source_handle": "UChvNwa7erT2erDYA1DQF0WA"
-        },
-        {
-          "title": "¡Arthur puede controlar a todas las criaturas del océano! #movie #recap #shorts",
-          "views": 598932,
-          "views_per_hour": 6806.0,
-          "outlier_multiplier": 20.37,
+          "views": 1043366,
+          "views_per_hour": 7916.3,
+          "outlier_multiplier": 29.93,
           "source_handle": "UChvNwa7erT2erDYA1DQF0WA"
         },
         {
           "title": "¡Venom escapa fácilmente con Eddie de la persecución! #movie #recap #shorts",
-          "views": 548627,
-          "views_per_hour": 8612.7,
-          "outlier_multiplier": 18.66,
+          "views": 631648,
+          "views_per_hour": 7684.3,
+          "outlier_multiplier": 18.12,
+          "source_handle": "UChvNwa7erT2erDYA1DQF0WA"
+        },
+        {
+          "title": "¡Arthur puede controlar a todas las criaturas del océano! #movie #recap #shorts",
+          "views": 613574,
+          "views_per_hour": 5761.3,
+          "outlier_multiplier": 17.6,
           "source_handle": "UChvNwa7erT2erDYA1DQF0WA"
         }
       ],
@@ -226,33 +234,33 @@
         "@SamONellaAcademy",
         "@Brew"
       ],
-      "auto_discovered_count": 0,
-      "videos_scanned": 24,
-      "outliers_found": 5,
+      "auto_discovered_count": 6,
+      "videos_scanned": 48,
+      "outliers_found": 17,
       "top_outliers": [
         {
+          "title": "Why did they paint a plane’s tires in midair?",
+          "views": 12148580,
+          "views_per_hour": 118754.4,
+          "outlier_multiplier": 25.37,
+          "source_handle": "UC4LqAwCbO6bKlCTDPwSk4Hw"
+        },
+        {
           "title": "Banned and Controversial Foods",
-          "views": 10424930,
-          "views_per_hour": 439.4,
-          "outlier_multiplier": 9.92,
+          "views": 10426845,
+          "views_per_hour": 439.1,
+          "outlier_multiplier": 21.77,
           "source_handle": "@SamONellaAcademy"
         },
         {
           "title": "Pliny Explains it All: The Historia Naturalis Abridged (Books I-II)",
-          "views": 9539037,
-          "views_per_hour": 557.9,
-          "outlier_multiplier": 9.08,
-          "source_handle": "@SamONellaAcademy"
-        },
-        {
-          "title": "Presidential Pets: a Brief History",
-          "views": 6040024,
-          "views_per_hour": 231.8,
-          "outlier_multiplier": 5.75,
+          "views": 9540678,
+          "views_per_hour": 557.4,
+          "outlier_multiplier": 19.92,
           "source_handle": "@SamONellaAcademy"
         }
       ],
-      "recommended_directive_angle": "Banned and Controversial Foods"
+      "recommended_directive_angle": "Why did they paint a plane’s tires in midair?"
     },
     "BloxTwist": {
       "niche_label": "Roblox Cinematic Drama & Twist Stories",
@@ -267,16 +275,16 @@
       "top_outliers": [
         {
           "title": "LANKYBOX Playing POPPY PLAYTIME CHAPTER 5!? (FULL GAMEPLAY!)",
-          "views": 9083108,
-          "views_per_hour": 1305.1,
-          "outlier_multiplier": 9.23,
+          "views": 9095403,
+          "views_per_hour": 1303.4,
+          "outlier_multiplier": 9.71,
           "source_handle": "@LankyBox"
         },
         {
           "title": "LankyBox FORGOT TO STOP RECORDING in ESCAPE TSUNAMI FOR BRAINROTS!? (SHOCKING TRUTH REVEALED!)",
-          "views": 3262097,
-          "views_per_hour": 447.0,
-          "outlier_multiplier": 3.31,
+          "views": 3266231,
+          "views_per_hour": 446.5,
+          "outlier_multiplier": 3.49,
           "source_handle": "@LankyBox"
         }
       ],

@@ -4,40 +4,6 @@
   "warn_count": 2,
   "clean_count": 2,
   "channels": {
-    "ThePancham": {
-      "channel": "ThePancham",
-      "checked_videos": 9,
-      "status": "CRITICAL",
-      "exact_duplicates": [
-        {
-          "title": "Midnight Doorbell Alert Shows Something Inside 👻",
-          "normalized": "midnight doorbell alert shows something inside",
-          "count": 2
-        }
-      ],
-      "near_duplicates": [
-        {
-          "a": "The 3:12 AM Doorbell Glitch You Won't Believe 👀",
-          "b": "The 3:12 AM Doorbell Glitch That Won't Stop 😱"
-        },
-        {
-          "a": "3:12 AM Doorbell Glitch That Wasn't a Glitch 👻",
-          "b": "The 3:12 AM Doorbell Glitch That Won't Stop 😱"
-        }
-      ],
-      "avoid_patterns": [
-        "3 12 am",
-        "12 am doorbell",
-        "am doorbell glitch"
-      ],
-      "banned_titles": [
-        "Midnight Doorbell Alert Shows Something Inside 👻",
-        "The 3:12 AM Doorbell Glitch You Won't Believe 👀",
-        "The 3:12 AM Doorbell Glitch That Won't Stop 😱",
-        "3:12 AM Doorbell Glitch That Wasn't a Glitch 👻"
-      ],
-      "summary": "\"Midnight Doorbell Alert Shows Something Insid\" (2x), 2 similar title pair(s)"
-    },
     "DoggoLogic": {
       "channel": "DoggoLogic",
       "checked_videos": 15,
@@ -79,6 +45,30 @@
       ],
       "summary": "\"One Observation Saves Him 😱\" (4x)"
     },
+    "Inside & Beyond": {
+      "channel": "Inside & Beyond",
+      "checked_videos": 15,
+      "status": "CRITICAL",
+      "exact_duplicates": [
+        {
+          "title": "Are You Ready For The Reality Check? | Conscious Hindi Rap.",
+          "normalized": "are you ready for the reality check conscious hindi rap",
+          "count": 2
+        },
+        {
+          "title": "TOFFEE - Prahaar Studio | Official Music Video | Child Safety Awareness Rap.",
+          "normalized": "toffee prahaar studio official music video child safety awareness rap",
+          "count": 2
+        }
+      ],
+      "near_duplicates": [],
+      "avoid_patterns": [],
+      "banned_titles": [
+        "Are You Ready For The Reality Check? | Conscious Hindi Rap.",
+        "TOFFEE - Prahaar Studio | Official Music Video | Child Safety Awareness Rap."
+      ],
+      "summary": "\"Are You Ready For The Reality Check? | Consci\" (2x)"
+    },
     "PanchamDocs": {
       "channel": "PanchamDocs",
       "checked_videos": 15,
@@ -117,30 +107,6 @@
       ],
       "summary": "\"STOP Falling For This real_survival_miracles \" (4x), 1 similar title pair(s)"
     },
-    "Inside & Beyond": {
-      "channel": "Inside & Beyond",
-      "checked_videos": 15,
-      "status": "CRITICAL",
-      "exact_duplicates": [
-        {
-          "title": "Are You Ready For The Reality Check? | Conscious Hindi Rap.",
-          "normalized": "are you ready for the reality check conscious hindi rap",
-          "count": 2
-        },
-        {
-          "title": "TOFFEE - Prahaar Studio | Official Music Video | Child Safety Awareness Rap.",
-          "normalized": "toffee prahaar studio official music video child safety awareness rap",
-          "count": 2
-        }
-      ],
-      "near_duplicates": [],
-      "avoid_patterns": [],
-      "banned_titles": [
-        "Are You Ready For The Reality Check? | Conscious Hindi Rap.",
-        "TOFFEE - Prahaar Studio | Official Music Video | Child Safety Awareness Rap."
-      ],
-      "summary": "\"Are You Ready For The Reality Check? | Consci\" (2x)"
-    },
     "MidnightPOV": {
       "channel": "MidnightPOV",
       "checked_videos": 13,
@@ -160,6 +126,40 @@
       "avoid_patterns": [],
       "banned_titles": [],
       "summary": "All recent titles unique"
+    },
+    "ThePancham": {
+      "channel": "ThePancham",
+      "checked_videos": 9,
+      "status": "CRITICAL",
+      "exact_duplicates": [
+        {
+          "title": "Midnight Doorbell Alert Shows Something Inside 👻",
+          "normalized": "midnight doorbell alert shows something inside",
+          "count": 2
+        }
+      ],
+      "near_duplicates": [
+        {
+          "a": "The 3:12 AM Doorbell Glitch You Won't Believe 👀",
+          "b": "The 3:12 AM Doorbell Glitch That Won't Stop 😱"
+        },
+        {
+          "a": "3:12 AM Doorbell Glitch That Wasn't a Glitch 👻",
+          "b": "The 3:12 AM Doorbell Glitch That Won't Stop 😱"
+        }
+      ],
+      "avoid_patterns": [
+        "3 12 am",
+        "12 am doorbell",
+        "am doorbell glitch"
+      ],
+      "banned_titles": [
+        "Midnight Doorbell Alert Shows Something Inside 👻",
+        "The 3:12 AM Doorbell Glitch You Won't Believe 👀",
+        "The 3:12 AM Doorbell Glitch That Won't Stop 😱",
+        "3:12 AM Doorbell Glitch That Wasn't a Glitch 👻"
+      ],
+      "summary": "\"Midnight Doorbell Alert Shows Something Insid\" (2x), 2 similar title pair(s)"
     },
     "BloxTwist": {
       "channel": "BloxTwist",
@@ -181,11 +181,11 @@
     }
   },
   "report_lines": [
-    "• 🔴 <b>ThePancham:</b> &quot;Midnight Doorbell Alert Shows Something Insid&quot; (2x), 2 similar title pair(s) — <i>Auto-Ban queued</i>",
     "• 🟡 <b>DoggoLogic:</b> &quot;Choose Money or Friends? 🤔&quot; (2x) — <i>Auto-Ban queued</i>",
     "• 🔴 <b>FlickMind:</b> &quot;One Observation Saves Him 😱&quot; (4x) — <i>Auto-Ban queued</i>",
-    "• 🔴 <b>PanchamDocs:</b> &quot;STOP Falling For This real_survival_miracles &quot; (4x), 1 similar title pair(s) — <i>Auto-Ban queued</i>",
     "• 🔴 <b>Inside &amp; Beyond:</b> &quot;Are You Ready For The Reality Check? | Consci&quot; (2x) — <i>Auto-Ban queued</i>",
+    "• 🔴 <b>PanchamDocs:</b> &quot;STOP Falling For This real_survival_miracles &quot; (4x), 1 similar title pair(s) — <i>Auto-Ban queued</i>",
+    "• 🔴 <b>ThePancham:</b> &quot;Midnight Doorbell Alert Shows Something Insid&quot; (2x), 2 similar title pair(s) — <i>Auto-Ban queued</i>",
     "• 🟡 <b>BloxTwist:</b> &quot;What Happens To Your Brain If You Never Sleep&quot; (2x) — <i>Auto-Ban queued</i>",
     "• ✅ उरलेले <b>2</b> चॅनेल्स CLEAN (कोणतेही टायटल रिपीट नाही)"
   ]

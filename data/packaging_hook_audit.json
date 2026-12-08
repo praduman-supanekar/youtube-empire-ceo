@@ -2,35 +2,6 @@
   "checked_channels": 8,
   "needs_packaging_fix": 7,
   "channels": {
-    "ThePancham": {
-      "avg_title_score": 92.2,
-      "latest_title_lint": {
-        "title": "The 3:12 AM Doorbell Glitch You Won't Believe 👀",
-        "chars": 47,
-        "score": 96,
-        "issues": [
-          "mobile_cut(>42)"
-        ],
-        "good": [
-          "fits_desktop",
-          "concrete_number"
-        ]
-      },
-      "hook_score": {
-        "verdict": 49,
-        "band": "WEAK",
-        "weakest": "CURIOSITY",
-        "formula": "Unclassified",
-        "props": {
-          "SPECIFICITY": 96,
-          "ADDRESS": 76,
-          "STAKES": 36,
-          "CURIOSITY": 24,
-          "BREVITY": 100
-        }
-      },
-      "single_biggest_fix": "FORMAT: Repeated title/template — Auto-Ban active"
-    },
     "DoggoLogic": {
       "avg_title_score": 92.8,
       "latest_title_lint": {
@@ -87,35 +58,6 @@
       },
       "single_biggest_fix": "FORMAT: Repeated title/template — Auto-Ban active"
     },
-    "PanchamDocs": {
-      "avg_title_score": 96.0,
-      "latest_title_lint": {
-        "title": "Sherpa Survives 6 Days in Everest Blizzard Miracle",
-        "chars": 50,
-        "score": 96,
-        "issues": [
-          "mobile_cut(>42)"
-        ],
-        "good": [
-          "fits_desktop",
-          "concrete_number"
-        ]
-      },
-      "hook_score": {
-        "verdict": 39,
-        "band": "WEAK",
-        "weakest": "CURIOSITY",
-        "formula": "Unclassified",
-        "props": {
-          "SPECIFICITY": 74,
-          "ADDRESS": 26,
-          "STAKES": 36,
-          "CURIOSITY": 24,
-          "BREVITY": 89
-        }
-      },
-      "single_biggest_fix": "FORMAT: Repeated title/template — Auto-Ban active"
-    },
     "Inside & Beyond": {
       "avg_title_score": 88.2,
       "latest_title_lint": {
@@ -141,6 +83,35 @@
           "STAKES": 36,
           "CURIOSITY": 41,
           "BREVITY": 100
+        }
+      },
+      "single_biggest_fix": "FORMAT: Repeated title/template — Auto-Ban active"
+    },
+    "PanchamDocs": {
+      "avg_title_score": 96.0,
+      "latest_title_lint": {
+        "title": "Sherpa Survives 6 Days in Everest Blizzard Miracle",
+        "chars": 50,
+        "score": 96,
+        "issues": [
+          "mobile_cut(>42)"
+        ],
+        "good": [
+          "fits_desktop",
+          "concrete_number"
+        ]
+      },
+      "hook_score": {
+        "verdict": 39,
+        "band": "WEAK",
+        "weakest": "CURIOSITY",
+        "formula": "Unclassified",
+        "props": {
+          "SPECIFICITY": 74,
+          "ADDRESS": 26,
+          "STAKES": 36,
+          "CURIOSITY": 24,
+          "BREVITY": 89
         }
       },
       "single_biggest_fix": "FORMAT: Repeated title/template — Auto-Ban active"
@@ -201,6 +172,35 @@
       },
       "single_biggest_fix": "HOOK: Weakest=CURIOSITY (43/100)"
     },
+    "ThePancham": {
+      "avg_title_score": 92.2,
+      "latest_title_lint": {
+        "title": "The 3:12 AM Doorbell Glitch You Won't Believe 👀",
+        "chars": 47,
+        "score": 96,
+        "issues": [
+          "mobile_cut(>42)"
+        ],
+        "good": [
+          "fits_desktop",
+          "concrete_number"
+        ]
+      },
+      "hook_score": {
+        "verdict": 49,
+        "band": "WEAK",
+        "weakest": "CURIOSITY",
+        "formula": "Unclassified",
+        "props": {
+          "SPECIFICITY": 96,
+          "ADDRESS": 76,
+          "STAKES": 36,
+          "CURIOSITY": 24,
+          "BREVITY": 100
+        }
+      },
+      "single_biggest_fix": "FORMAT: Repeated title/template — Auto-Ban active"
+    },
     "BloxTwist": {
       "avg_title_score": 96.0,
       "latest_title_lint": {
@@ -232,13 +232,13 @@
     }
   },
   "report_lines": [
-    "• 🟡 <b>ThePancham:</b> Title <b>96/100</b> | Fix: <i>FORMAT: Repeated title/template — Auto-Ban active</i>",
     "• 🟡 <b>DoggoLogic:</b> Title <b>100/100</b> | Fix: <i>HOOK: Weakest=CURIOSITY (41/100)</i>",
     "• 🟡 <b>FlickMind:</b> Title <b>77/100</b> | Fix: <i>FORMAT: Repeated title/template — Auto-Ban active</i>",
-    "• 🟡 <b>PanchamDocs:</b> Title <b>96/100</b> | Fix: <i>FORMAT: Repeated title/template — Auto-Ban active</i>",
     "• 🟡 <b>Inside &amp; Beyond:</b> Title <b>96/100</b> | Fix: <i>FORMAT: Repeated title/template — Auto-Ban active</i>",
+    "• 🟡 <b>PanchamDocs:</b> Title <b>96/100</b> | Fix: <i>FORMAT: Repeated title/template — Auto-Ban active</i>",
     "• 🟡 <b>MidnightPOV:</b> Title <b>100/100</b> | Fix: <i>HOOK: Weakest=CURIOSITY (37/100)</i>",
     "• 🟡 <b>Roughly Smart:</b> Title <b>96/100</b> | Fix: <i>HOOK: Weakest=CURIOSITY (43/100)</i>",
+    "• 🟡 <b>ThePancham:</b> Title <b>96/100</b> | Fix: <i>FORMAT: Repeated title/template — Auto-Ban active</i>",
     "• 🟢 <b>BloxTwist:</b> Title <b>96/100</b> | Fix: <i>SCALE: Packaging &amp; hook healthy — keep format</i>"
   ]
 }
