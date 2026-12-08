@@ -1,7 +1,7 @@
 {
   "checked_channels": 8,
-  "critical_count": 4,
-  "warn_count": 2,
+  "critical_count": 3,
+  "warn_count": 3,
   "clean_count": 2,
   "channels": {
     "DoggoLogic": {
@@ -23,6 +23,93 @@
         "Choose Money or Friends? 🤔"
       ],
       "summary": "\"Choose Money or Friends? 🤔\" (2x)"
+    },
+    "ThePancham": {
+      "channel": "ThePancham",
+      "checked_videos": 10,
+      "status": "CRITICAL",
+      "exact_duplicates": [
+        {
+          "title": "Midnight Doorbell Alert Shows Something Inside 👻",
+          "normalized": "midnight doorbell alert shows something inside",
+          "count": 2
+        }
+      ],
+      "near_duplicates": [
+        {
+          "a": "The 3:12 AM Doorbell Alert That Wasn't a Visitor 😱",
+          "b": "3:12 AM Doorbell Glitch That Wasn't a Glitch 👻"
+        },
+        {
+          "a": "The 3:12 AM Doorbell Alert That Wasn't a Visitor 😱",
+          "b": "The 3:12 AM Doorbell Glitch That Won't Stop 😱"
+        },
+        {
+          "a": "The 3:12 AM Doorbell Glitch You Won't Believe 👀",
+          "b": "The 3:12 AM Doorbell Glitch That Won't Stop 😱"
+        },
+        {
+          "a": "3:12 AM Doorbell Glitch That Wasn't a Glitch 👻",
+          "b": "The 3:12 AM Doorbell Glitch That Won't Stop 😱"
+        }
+      ],
+      "avoid_patterns": [
+        "3 12 am",
+        "12 am doorbell",
+        "the 3 12",
+        "am doorbell glitch"
+      ],
+      "banned_titles": [
+        "Midnight Doorbell Alert Shows Something Inside 👻",
+        "The 3:12 AM Doorbell Alert That Wasn't a Visitor 😱",
+        "3:12 AM Doorbell Glitch That Wasn't a Glitch 👻",
+        "The 3:12 AM Doorbell Glitch That Won't Stop 😱",
+        "The 3:12 AM Doorbell Glitch You Won't Believe 👀"
+      ],
+      "summary": "\"Midnight Doorbell Alert Shows Something Insid\" (2x), 4 similar title pair(s)"
+    },
+    "PanchamDocs": {
+      "channel": "PanchamDocs",
+      "checked_videos": 15,
+      "status": "CRITICAL",
+      "exact_duplicates": [
+        {
+          "title": "STOP Falling For This real_survival_miracles Trap!",
+          "normalized": "stop falling for this real survival miracles trap",
+          "count": 3
+        },
+        {
+          "title": "STOP Falling For This historical_mysteries_treasures Trap!",
+          "normalized": "stop falling for this historical mysteries treasures trap",
+          "count": 2
+        }
+      ],
+      "near_duplicates": [
+        {
+          "a": "Sherpa Survives 6 Days in Everest Whiteout Miracle",
+          "b": "Sherpa Survives 6 Days in Everest Blizzard Miracle"
+        },
+        {
+          "a": "Sherpa Survives 6 Days in Everest Blizzard Miracle",
+          "b": "Sherpa Lost 6 Days on Everest Blizzard Survives"
+        }
+      ],
+      "avoid_patterns": [
+        "stop falling for",
+        "falling for this",
+        "for this real",
+        "this real survival",
+        "real survival miracles",
+        "survival miracles trap"
+      ],
+      "banned_titles": [
+        "STOP Falling For This real_survival_miracles Trap!",
+        "STOP Falling For This historical_mysteries_treasures Trap!",
+        "Sherpa Survives 6 Days in Everest Whiteout Miracle",
+        "Sherpa Survives 6 Days in Everest Blizzard Miracle",
+        "Sherpa Lost 6 Days on Everest Blizzard Survives"
+      ],
+      "summary": "\"STOP Falling For This real_survival_miracles \" (3x), 2 similar title pair(s)"
     },
     "FlickMind": {
       "channel": "FlickMind",
@@ -48,13 +135,8 @@
     "Inside & Beyond": {
       "channel": "Inside & Beyond",
       "checked_videos": 15,
-      "status": "CRITICAL",
+      "status": "WARN",
       "exact_duplicates": [
-        {
-          "title": "Are You Ready For The Reality Check? | Conscious Hindi Rap.",
-          "normalized": "are you ready for the reality check conscious hindi rap",
-          "count": 2
-        },
         {
           "title": "TOFFEE - Prahaar Studio | Official Music Video | Child Safety Awareness Rap.",
           "normalized": "toffee prahaar studio official music video child safety awareness rap",
@@ -64,52 +146,13 @@
       "near_duplicates": [],
       "avoid_patterns": [],
       "banned_titles": [
-        "Are You Ready For The Reality Check? | Conscious Hindi Rap.",
         "TOFFEE - Prahaar Studio | Official Music Video | Child Safety Awareness Rap."
       ],
-      "summary": "\"Are You Ready For The Reality Check? | Consci\" (2x)"
-    },
-    "PanchamDocs": {
-      "channel": "PanchamDocs",
-      "checked_videos": 15,
-      "status": "CRITICAL",
-      "exact_duplicates": [
-        {
-          "title": "STOP Falling For This real_survival_miracles Trap!",
-          "normalized": "stop falling for this real survival miracles trap",
-          "count": 4
-        },
-        {
-          "title": "STOP Falling For This historical_mysteries_treasures Trap!",
-          "normalized": "stop falling for this historical mysteries treasures trap",
-          "count": 2
-        }
-      ],
-      "near_duplicates": [
-        {
-          "a": "Sherpa Survives 6 Days in Everest Blizzard Miracle",
-          "b": "Sherpa Lost 6 Days on Everest Blizzard Survives"
-        }
-      ],
-      "avoid_patterns": [
-        "stop falling for",
-        "falling for this",
-        "for this real",
-        "this real survival",
-        "real survival miracles",
-        "survival miracles trap"
-      ],
-      "banned_titles": [
-        "STOP Falling For This real_survival_miracles Trap!",
-        "STOP Falling For This historical_mysteries_treasures Trap!",
-        "Sherpa Survives 6 Days in Everest Blizzard Miracle",
-        "Sherpa Lost 6 Days on Everest Blizzard Survives"
-      ],
-      "summary": "\"STOP Falling For This real_survival_miracles \" (4x), 1 similar title pair(s)"
+      "summary": "\"TOFFEE - Prahaar Studio | Official Music Vide\" (2x)"
     },
     "MidnightPOV": {
       "channel": "MidnightPOV",
-      "checked_videos": 13,
+      "checked_videos": 14,
       "status": "CLEAN",
       "exact_duplicates": [],
       "near_duplicates": [],
@@ -126,40 +169,6 @@
       "avoid_patterns": [],
       "banned_titles": [],
       "summary": "All recent titles unique"
-    },
-    "ThePancham": {
-      "channel": "ThePancham",
-      "checked_videos": 9,
-      "status": "CRITICAL",
-      "exact_duplicates": [
-        {
-          "title": "Midnight Doorbell Alert Shows Something Inside 👻",
-          "normalized": "midnight doorbell alert shows something inside",
-          "count": 2
-        }
-      ],
-      "near_duplicates": [
-        {
-          "a": "The 3:12 AM Doorbell Glitch You Won't Believe 👀",
-          "b": "The 3:12 AM Doorbell Glitch That Won't Stop 😱"
-        },
-        {
-          "a": "3:12 AM Doorbell Glitch That Wasn't a Glitch 👻",
-          "b": "The 3:12 AM Doorbell Glitch That Won't Stop 😱"
-        }
-      ],
-      "avoid_patterns": [
-        "3 12 am",
-        "12 am doorbell",
-        "am doorbell glitch"
-      ],
-      "banned_titles": [
-        "Midnight Doorbell Alert Shows Something Inside 👻",
-        "The 3:12 AM Doorbell Glitch You Won't Believe 👀",
-        "The 3:12 AM Doorbell Glitch That Won't Stop 😱",
-        "3:12 AM Doorbell Glitch That Wasn't a Glitch 👻"
-      ],
-      "summary": "\"Midnight Doorbell Alert Shows Something Insid\" (2x), 2 similar title pair(s)"
     },
     "BloxTwist": {
       "channel": "BloxTwist",
@@ -182,10 +191,10 @@
   },
   "report_lines": [
     "• 🟡 <b>DoggoLogic:</b> &quot;Choose Money or Friends? 🤔&quot; (2x) — <i>Auto-Ban queued</i>",
+    "• 🔴 <b>ThePancham:</b> &quot;Midnight Doorbell Alert Shows Something Insid&quot; (2x), 4 similar title pair(s) — <i>Auto-Ban queued</i>",
+    "• 🔴 <b>PanchamDocs:</b> &quot;STOP Falling For This real_survival_miracles &quot; (3x), 2 similar title pair(s) — <i>Auto-Ban queued</i>",
     "• 🔴 <b>FlickMind:</b> &quot;One Observation Saves Him 😱&quot; (4x) — <i>Auto-Ban queued</i>",
-    "• 🔴 <b>Inside &amp; Beyond:</b> &quot;Are You Ready For The Reality Check? | Consci&quot; (2x) — <i>Auto-Ban queued</i>",
-    "• 🔴 <b>PanchamDocs:</b> &quot;STOP Falling For This real_survival_miracles &quot; (4x), 1 similar title pair(s) — <i>Auto-Ban queued</i>",
-    "• 🔴 <b>ThePancham:</b> &quot;Midnight Doorbell Alert Shows Something Insid&quot; (2x), 2 similar title pair(s) — <i>Auto-Ban queued</i>",
+    "• 🟡 <b>Inside &amp; Beyond:</b> &quot;TOFFEE - Prahaar Studio | Official Music Vide&quot; (2x) — <i>Auto-Ban queued</i>",
     "• 🟡 <b>BloxTwist:</b> &quot;What Happens To Your Brain If You Never Sleep&quot; (2x) — <i>Auto-Ban queued</i>",
     "• ✅ उरलेले <b>2</b> चॅनेल्स CLEAN (कोणतेही टायटल रिपीट नाही)"
   ]

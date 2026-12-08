@@ -5,38 +5,10 @@
     "DoggoLogic": {
       "avg_title_score": 92.8,
       "latest_title_lint": {
-        "title": "15 “Are you mad?” traps 😂",
-        "chars": 25,
-        "score": 100,
-        "issues": [],
-        "good": [
-          "fits_desktop",
-          "concrete_number"
-        ]
-      },
-      "hook_score": {
-        "verdict": 41,
-        "band": "WEAK",
-        "weakest": "CURIOSITY",
-        "formula": "Unclassified",
-        "props": {
-          "SPECIFICITY": 56,
-          "ADDRESS": 76,
-          "STAKES": 36,
-          "CURIOSITY": 24,
-          "BREVITY": 67
-        }
-      },
-      "single_biggest_fix": "HOOK: Weakest=CURIOSITY (41/100)"
-    },
-    "FlickMind": {
-      "avg_title_score": 85.4,
-      "latest_title_lint": {
-        "title": "Hidden Badge: Waiter’s Secret Unveiled 🍽️",
-        "chars": 41,
-        "score": 77,
+        "title": "When a 👍 is the ONLY Reply 😂",
+        "chars": 28,
+        "score": 91,
         "issues": [
-          "vague(secret)",
           "no_number_or_name"
         ],
         "good": [
@@ -44,25 +16,25 @@
         ]
       },
       "hook_score": {
-        "verdict": 33,
+        "verdict": 32,
         "band": "WEAK",
         "weakest": "STAKES",
-        "formula": "The Insider",
+        "formula": "The Question",
         "props": {
-          "SPECIFICITY": 36,
+          "SPECIFICITY": 46,
           "ADDRESS": 26,
           "STAKES": 22,
-          "CURIOSITY": 41,
+          "CURIOSITY": 24,
           "BREVITY": 78
         }
       },
-      "single_biggest_fix": "FORMAT: Repeated title/template — Auto-Ban active"
+      "single_biggest_fix": "HOOK: Weakest=STAKES (32/100)"
     },
-    "Inside & Beyond": {
-      "avg_title_score": 88.2,
+    "ThePancham": {
+      "avg_title_score": 96.0,
       "latest_title_lint": {
-        "title": "How 11,000 m Pressure Turns Water Into Glass 🧊",
-        "chars": 46,
+        "title": "The 3:12 AM Doorbell Alert That Wasn't a Visitor 😱",
+        "chars": 50,
         "score": 96,
         "issues": [
           "mobile_cut(>42)"
@@ -73,15 +45,15 @@
         ]
       },
       "hook_score": {
-        "verdict": 44,
+        "verdict": 43,
         "band": "WEAK",
-        "weakest": "ADDRESS",
-        "formula": "The Question",
+        "weakest": "CURIOSITY",
+        "formula": "Unclassified",
         "props": {
-          "SPECIFICITY": 74,
+          "SPECIFICITY": 96,
           "ADDRESS": 26,
           "STAKES": 36,
-          "CURIOSITY": 41,
+          "CURIOSITY": 24,
           "BREVITY": 100
         }
       },
@@ -90,7 +62,7 @@
     "PanchamDocs": {
       "avg_title_score": 96.0,
       "latest_title_lint": {
-        "title": "Sherpa Survives 6 Days in Everest Blizzard Miracle",
+        "title": "Sherpa Survives 6 Days in Everest Whiteout Miracle",
         "chars": 50,
         "score": 96,
         "issues": [
@@ -116,32 +88,90 @@
       },
       "single_biggest_fix": "FORMAT: Repeated title/template — Auto-Ban active"
     },
-    "MidnightPOV": {
-      "avg_title_score": 92.8,
+    "FlickMind": {
+      "avg_title_score": 78.8,
       "latest_title_lint": {
-        "title": "Forgotten birthday flame at 2 AM 🎂",
-        "chars": 34,
-        "score": 100,
-        "issues": [],
+        "title": "Gotham erupts as a masked vigilante faces a clown terrified of his hidden foe 😱",
+        "chars": 79,
+        "score": 58,
+        "issues": [
+          "desktop_cut(79>60)",
+          "mobile_cut(>42)",
+          "no_number_or_name"
+        ],
+        "good": []
+      },
+      "hook_score": {
+        "verdict": 34,
+        "band": "WEAK",
+        "weakest": "STAKES",
+        "formula": "Unclassified",
+        "props": {
+          "SPECIFICITY": 34,
+          "ADDRESS": 26,
+          "STAKES": 22,
+          "CURIOSITY": 24,
+          "BREVITY": 100
+        }
+      },
+      "single_biggest_fix": "FORMAT: Repeated title/template — Auto-Ban active"
+    },
+    "Inside & Beyond": {
+      "avg_title_score": 88.2,
+      "latest_title_lint": {
+        "title": "Submarine Crush: Heat Geysers at 11km Depth 🌊",
+        "chars": 45,
+        "score": 77,
+        "issues": [
+          "mobile_cut(>42)",
+          "no_number_or_name"
+        ],
         "good": [
-          "fits_desktop",
-          "concrete_number"
+          "fits_desktop"
         ]
       },
       "hook_score": {
-        "verdict": 37,
+        "verdict": 34,
         "band": "WEAK",
-        "weakest": "CURIOSITY",
+        "weakest": "STAKES",
         "formula": "Unclassified",
         "props": {
-          "SPECIFICITY": 62,
+          "SPECIFICITY": 52,
           "ADDRESS": 26,
-          "STAKES": 36,
+          "STAKES": 22,
           "CURIOSITY": 24,
-          "BREVITY": 78
+          "BREVITY": 89
         }
       },
-      "single_biggest_fix": "HOOK: Weakest=CURIOSITY (37/100)"
+      "single_biggest_fix": "HOOK: Weakest=STAKES (34/100)"
+    },
+    "MidnightPOV": {
+      "avg_title_score": 92.8,
+      "latest_title_lint": {
+        "title": "Glowing Noodles & Midnight Truths 🌙",
+        "chars": 35,
+        "score": 91,
+        "issues": [
+          "no_number_or_name"
+        ],
+        "good": [
+          "fits_desktop"
+        ]
+      },
+      "hook_score": {
+        "verdict": 30,
+        "band": "WEAK",
+        "weakest": "STAKES",
+        "formula": "Unclassified",
+        "props": {
+          "SPECIFICITY": 52,
+          "ADDRESS": 26,
+          "STAKES": 22,
+          "CURIOSITY": 24,
+          "BREVITY": 56
+        }
+      },
+      "single_biggest_fix": "HOOK: Weakest=STAKES (30/100)"
     },
     "Roughly Smart": {
       "avg_title_score": 98.0,
@@ -171,35 +201,6 @@
         }
       },
       "single_biggest_fix": "HOOK: Weakest=CURIOSITY (43/100)"
-    },
-    "ThePancham": {
-      "avg_title_score": 92.2,
-      "latest_title_lint": {
-        "title": "The 3:12 AM Doorbell Glitch You Won't Believe 👀",
-        "chars": 47,
-        "score": 96,
-        "issues": [
-          "mobile_cut(>42)"
-        ],
-        "good": [
-          "fits_desktop",
-          "concrete_number"
-        ]
-      },
-      "hook_score": {
-        "verdict": 49,
-        "band": "WEAK",
-        "weakest": "CURIOSITY",
-        "formula": "Unclassified",
-        "props": {
-          "SPECIFICITY": 96,
-          "ADDRESS": 76,
-          "STAKES": 36,
-          "CURIOSITY": 24,
-          "BREVITY": 100
-        }
-      },
-      "single_biggest_fix": "FORMAT: Repeated title/template — Auto-Ban active"
     },
     "BloxTwist": {
       "avg_title_score": 96.0,
@@ -232,13 +233,13 @@
     }
   },
   "report_lines": [
-    "• 🟡 <b>DoggoLogic:</b> Title <b>100/100</b> | Fix: <i>HOOK: Weakest=CURIOSITY (41/100)</i>",
-    "• 🟡 <b>FlickMind:</b> Title <b>77/100</b> | Fix: <i>FORMAT: Repeated title/template — Auto-Ban active</i>",
-    "• 🟡 <b>Inside &amp; Beyond:</b> Title <b>96/100</b> | Fix: <i>FORMAT: Repeated title/template — Auto-Ban active</i>",
-    "• 🟡 <b>PanchamDocs:</b> Title <b>96/100</b> | Fix: <i>FORMAT: Repeated title/template — Auto-Ban active</i>",
-    "• 🟡 <b>MidnightPOV:</b> Title <b>100/100</b> | Fix: <i>HOOK: Weakest=CURIOSITY (37/100)</i>",
-    "• 🟡 <b>Roughly Smart:</b> Title <b>96/100</b> | Fix: <i>HOOK: Weakest=CURIOSITY (43/100)</i>",
+    "• 🟡 <b>DoggoLogic:</b> Title <b>91/100</b> | Fix: <i>HOOK: Weakest=STAKES (32/100)</i>",
     "• 🟡 <b>ThePancham:</b> Title <b>96/100</b> | Fix: <i>FORMAT: Repeated title/template — Auto-Ban active</i>",
+    "• 🟡 <b>PanchamDocs:</b> Title <b>96/100</b> | Fix: <i>FORMAT: Repeated title/template — Auto-Ban active</i>",
+    "• 🟡 <b>FlickMind:</b> Title <b>58/100</b> | Fix: <i>FORMAT: Repeated title/template — Auto-Ban active</i>",
+    "• 🟡 <b>Inside &amp; Beyond:</b> Title <b>77/100</b> | Fix: <i>HOOK: Weakest=STAKES (34/100)</i>",
+    "• 🟡 <b>MidnightPOV:</b> Title <b>91/100</b> | Fix: <i>HOOK: Weakest=STAKES (30/100)</i>",
+    "• 🟡 <b>Roughly Smart:</b> Title <b>96/100</b> | Fix: <i>HOOK: Weakest=CURIOSITY (43/100)</i>",
     "• 🟢 <b>BloxTwist:</b> Title <b>96/100</b> | Fix: <i>SCALE: Packaging &amp; hook healthy — keep format</i>"
   ]
 }
