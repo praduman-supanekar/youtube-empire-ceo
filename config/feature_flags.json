@@ -7,7 +7,7 @@
   "secret_redaction_enabled": true,
   "voice_commands_enabled": true,
   "self_coding_pr_enabled": false,
-  "competitor_tracker_enabled": false,
+  "competitor_tracker_enabled": true,
   "canary_rollout_enabled": true,
   "auto_rollback_enabled": true,
   "backup_verify_enabled": true,
@@ -15,5 +15,5 @@
   "ai_board_enabled": true,
   "opportunity_radar_enabled": true,
   "controlled_experiments_enabled": true,
-  "title_swap_live_enabled": false
+  "title_swap_live_enabled": true
 }
