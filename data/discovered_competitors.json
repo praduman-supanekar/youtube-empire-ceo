@@ -38,7 +38,57 @@
         "breakout_ratio": 21.582,
         "discovered_at": "2026-12-08T22:00:34.654297+05:30"
       }
+    ],
+    "BloxTwist": [
+      {
+        "channel_id": "UChZiuuNDNVPoYGa2MC93KxQ",
+        "handle": "@finnnroblox",
+        "subs": 8410,
+        "sample_video_views": 2646761,
+        "breakout_ratio": 314.716,
+        "discovered_at": "2026-12-09T16:30:45.249526+05:30"
+      },
+      {
+        "channel_id": "UCHzb8ZQzVwiVtckOSJSBjwg",
+        "handle": "@plotlightanimated",
+        "subs": 5550,
+        "sample_video_views": 1695940,
+        "breakout_ratio": 305.575,
+        "discovered_at": "2026-12-09T16:30:45.249522+05:30"
+      },
+      {
+        "channel_id": "UCrxVKe3y65o-u5jZ-EXby8w",
+        "handle": "@rallem-y3y",
+        "subs": 6880,
+        "sample_video_views": 1900093,
+        "breakout_ratio": 276.176,
+        "discovered_at": "2026-12-09T16:30:45.249495+05:30"
+      },
+      {
+        "channel_id": "UCjQFh37l2ektMFVHqElrHNA",
+        "handle": "@grunklyxd",
+        "subs": 8340,
+        "sample_video_views": 2020523,
+        "breakout_ratio": 242.269,
+        "discovered_at": "2026-12-09T16:30:45.249530+05:30"
+      },
+      {
+        "channel_id": "UCJbWK8vleH_oKQC2mVBxn0g",
+        "handle": "@keiyoshorts",
+        "subs": 13500,
+        "sample_video_views": 3068887,
+        "breakout_ratio": 227.325,
+        "discovered_at": "2026-12-09T16:30:45.249543+05:30"
+      },
+      {
+        "channel_id": "UCJHN9Q6_vpQtEcjjiTpIiLg",
+        "handle": "@kipstoriess",
+        "subs": 82800,
+        "sample_video_views": 9681349,
+        "breakout_ratio": 116.925,
+        "discovered_at": "2026-12-09T16:30:45.249512+05:30"
+      }
     ]
   },
-  "updated_at": "2026-12-08T22:00:34.654323+05:30"
+  "updated_at": "2026-12-09T16:30:45.249550+05:30"
 }

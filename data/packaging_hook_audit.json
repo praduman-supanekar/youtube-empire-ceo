@@ -59,6 +59,34 @@
       },
       "single_biggest_fix": "FORMAT: Repeated title/template — Auto-Ban active"
     },
+    "FlickMind": {
+      "avg_title_score": 78.8,
+      "latest_title_lint": {
+        "title": "Gotham erupts as a masked vigilante faces a clown terrified of his hidden foe 😱",
+        "chars": 79,
+        "score": 58,
+        "issues": [
+          "desktop_cut(79>60)",
+          "mobile_cut(>42)",
+          "no_number_or_name"
+        ],
+        "good": []
+      },
+      "hook_score": {
+        "verdict": 34,
+        "band": "WEAK",
+        "weakest": "STAKES",
+        "formula": "Unclassified",
+        "props": {
+          "SPECIFICITY": 34,
+          "ADDRESS": 26,
+          "STAKES": 22,
+          "CURIOSITY": 24,
+          "BREVITY": 100
+        }
+      },
+      "single_biggest_fix": "FORMAT: Repeated title/template — Auto-Ban active"
+    },
     "PanchamDocs": {
       "avg_title_score": 96.0,
       "latest_title_lint": {
@@ -84,34 +112,6 @@
           "STAKES": 36,
           "CURIOSITY": 24,
           "BREVITY": 89
-        }
-      },
-      "single_biggest_fix": "FORMAT: Repeated title/template — Auto-Ban active"
-    },
-    "FlickMind": {
-      "avg_title_score": 78.8,
-      "latest_title_lint": {
-        "title": "Gotham erupts as a masked vigilante faces a clown terrified of his hidden foe 😱",
-        "chars": 79,
-        "score": 58,
-        "issues": [
-          "desktop_cut(79>60)",
-          "mobile_cut(>42)",
-          "no_number_or_name"
-        ],
-        "good": []
-      },
-      "hook_score": {
-        "verdict": 34,
-        "band": "WEAK",
-        "weakest": "STAKES",
-        "formula": "Unclassified",
-        "props": {
-          "SPECIFICITY": 34,
-          "ADDRESS": 26,
-          "STAKES": 22,
-          "CURIOSITY": 24,
-          "BREVITY": 100
         }
       },
       "single_biggest_fix": "FORMAT: Repeated title/template — Auto-Ban active"
@@ -235,8 +235,8 @@
   "report_lines": [
     "• 🟡 <b>DoggoLogic:</b> Title <b>91/100</b> | Fix: <i>HOOK: Weakest=STAKES (32/100)</i>",
     "• 🟡 <b>ThePancham:</b> Title <b>96/100</b> | Fix: <i>FORMAT: Repeated title/template — Auto-Ban active</i>",
-    "• 🟡 <b>PanchamDocs:</b> Title <b>96/100</b> | Fix: <i>FORMAT: Repeated title/template — Auto-Ban active</i>",
     "• 🟡 <b>FlickMind:</b> Title <b>58/100</b> | Fix: <i>FORMAT: Repeated title/template — Auto-Ban active</i>",
+    "• 🟡 <b>PanchamDocs:</b> Title <b>96/100</b> | Fix: <i>FORMAT: Repeated title/template — Auto-Ban active</i>",
     "• 🟡 <b>Inside &amp; Beyond:</b> Title <b>77/100</b> | Fix: <i>HOOK: Weakest=STAKES (34/100)</i>",
     "• 🟡 <b>MidnightPOV:</b> Title <b>91/100</b> | Fix: <i>HOOK: Weakest=STAKES (30/100)</i>",
     "• 🟡 <b>Roughly Smart:</b> Title <b>96/100</b> | Fix: <i>HOOK: Weakest=CURIOSITY (43/100)</i>",

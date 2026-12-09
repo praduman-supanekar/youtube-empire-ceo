@@ -1,33 +1,33 @@
 {
-  "updated_at": "2026-12-08T22:00:34.218929+05:30",
+  "updated_at": "2026-12-09T16:30:44.752212+05:30",
   "niches_mapped": 8,
-  "discovered_today_niche": "Roughly Smart",
+  "discovered_today_niche": "BloxTwist",
   "live_api_used": true,
   "hottest_breakouts": [
     {
       "channel": "MidnightPOV",
-      "top_multiplier": 81.98,
+      "top_multiplier": 74.56,
       "title": "christmas lofi 🎄 8 hours of cozy holiday music"
     },
     {
       "channel": "FlickMind",
-      "top_multiplier": 35.13,
+      "top_multiplier": 35.9,
       "title": "¡El Duende Verde descubre que Spider-Man es Peter! #movie #recap #shorts"
     },
     {
+      "channel": "BloxTwist",
+      "top_multiplier": 31.29,
+      "title": "LANKYBOX Playing POPPY PLAYTIME CHAPTER 5!? (FULL GAMEPLAY!)"
+    },
+    {
       "channel": "Inside & Beyond",
-      "top_multiplier": 31.58,
+      "top_multiplier": 31.27,
       "title": "Are Rogue Waves Real?"
     },
     {
       "channel": "Roughly Smart",
-      "top_multiplier": 13.69,
+      "top_multiplier": 13.34,
       "title": "Banned and Controversial Foods"
-    },
-    {
-      "channel": "BloxTwist",
-      "top_multiplier": 9.71,
-      "title": "LANKYBOX Playing POPPY PLAYTIME CHAPTER 5!? (FULL GAMEPLAY!)"
     }
   ],
   "channel_opportunities": {
@@ -40,24 +40,17 @@
       ],
       "auto_discovered_count": 0,
       "videos_scanned": 16,
-      "outliers_found": 2,
+      "outliers_found": 1,
       "top_outliers": [
         {
-          "title": "How Blocks Balance Past A Table’s Edge 🤔",
-          "views": 5261903,
-          "views_per_hour": 120963.3,
-          "outlier_multiplier": 3.39,
-          "source_handle": "@ZackDFilms"
-        },
-        {
           "title": "Why We Stay When We Should Leave 😢",
-          "views": 4973996,
-          "views_per_hour": 226090.7,
-          "outlier_multiplier": 3.2,
+          "views": 5957600,
+          "views_per_hour": 147101.2,
+          "outlier_multiplier": 3.28,
           "source_handle": "@ZackDFilms"
         }
       ],
-      "recommended_directive_angle": "How Blocks Balance Past A Table’s Edge 🤔"
+      "recommended_directive_angle": "Why We Stay When We Should Leave 😢"
     },
     "DoggoLogic": {
       "niche_label": "Funny Dog Banter & Pet POV",
@@ -72,23 +65,23 @@
       "top_outliers": [
         {
           "title": "Lord Dogity",
-          "views": 1537960,
-          "views_per_hour": 1610.3,
-          "outlier_multiplier": 7.73,
+          "views": 1547198,
+          "views_per_hour": 1589.2,
+          "outlier_multiplier": 7.72,
           "source_handle": "@RapidLiquid"
         },
         {
           "title": "Todd on his way to heal everyone's broken heart ❤️‍🩹",
-          "views": 1463591,
-          "views_per_hour": 4054.3,
-          "outlier_multiplier": 7.36,
+          "views": 1472586,
+          "views_per_hour": 3880.3,
+          "outlier_multiplier": 7.35,
           "source_handle": "@TuckerBudzyn"
         },
         {
           "title": "It's me, It's Dogity",
-          "views": 908449,
-          "views_per_hour": 880.9,
-          "outlier_multiplier": 4.57,
+          "views": 913834,
+          "views_per_hour": 870.5,
+          "outlier_multiplier": 4.56,
           "source_handle": "@RapidLiquid"
         }
       ],
@@ -103,27 +96,27 @@
       ],
       "auto_discovered_count": 0,
       "videos_scanned": 24,
-      "outliers_found": 10,
+      "outliers_found": 11,
       "top_outliers": [
         {
           "title": "christmas lofi 🎄 8 hours of cozy holiday music",
-          "views": 573694,
-          "views_per_hour": 3425.0,
-          "outlier_multiplier": 81.98,
+          "views": 619779,
+          "views_per_hour": 3332.1,
+          "outlier_multiplier": 74.56,
           "source_handle": "@LofiGirl"
         },
         {
           "title": "Chillhop Sanctuary ❄️ [cozy beats / winter lofi mix]",
-          "views": 229920,
-          "views_per_hour": 341.9,
-          "outlier_multiplier": 32.86,
+          "views": 232861,
+          "views_per_hour": 337.0,
+          "outlier_multiplier": 28.01,
           "source_handle": "@ChillhopMusic"
         },
         {
           "title": "❄️ Chillhop Essentials · Winter 2026 [relaxing lofi beats / winter mix]",
-          "views": 127117,
-          "views_per_hour": 754.4,
-          "outlier_multiplier": 18.16,
+          "views": 134206,
+          "views_per_hour": 717.7,
+          "outlier_multiplier": 16.14,
           "source_handle": "@ChillhopMusic"
         }
       ],
@@ -138,27 +131,27 @@
       ],
       "auto_discovered_count": 0,
       "videos_scanned": 16,
-      "outliers_found": 5,
+      "outliers_found": 7,
       "top_outliers": [
         {
           "title": "5 Disturbing TRUE Road Trip Horror Stories",
-          "views": 1000673,
-          "views_per_hour": 2007.0,
-          "outlier_multiplier": 3.51,
-          "source_handle": "@MrNightmare"
-        },
-        {
-          "title": "3 Scary TRUE Home Alone Horror Stories",
-          "views": 946103,
-          "views_per_hour": 1531.4,
-          "outlier_multiplier": 3.32,
+          "views": 1005664,
+          "views_per_hour": 1944.8,
+          "outlier_multiplier": 6.89,
           "source_handle": "@MrNightmare"
         },
         {
           "title": "3 Disturbing TRUE Sleepover Horror Stories",
-          "views": 918076,
-          "views_per_hour": 2147.5,
-          "outlier_multiplier": 3.22,
+          "views": 924219,
+          "views_per_hour": 2072.2,
+          "outlier_multiplier": 6.33,
+          "source_handle": "@MrNightmare"
+        },
+        {
+          "title": "3 Disturbing TRUE Thanksgiving Horror Stories",
+          "views": 867113,
+          "views_per_hour": 2324.7,
+          "outlier_multiplier": 5.94,
           "source_handle": "@MrNightmare"
         }
       ],
@@ -177,23 +170,23 @@
       "top_outliers": [
         {
           "title": "Are Rogue Waves Real?",
-          "views": 13298583,
-          "views_per_hour": 42284.8,
-          "outlier_multiplier": 31.58,
+          "views": 13360703,
+          "views_per_hour": 40122.2,
+          "outlier_multiplier": 31.27,
           "source_handle": "@Veritasium"
         },
         {
           "title": "This AI Company Has No Shame",
-          "views": 7445724,
-          "views_per_hour": 61281.7,
-          "outlier_multiplier": 17.68,
+          "views": 8037868,
+          "views_per_hour": 57413.3,
+          "outlier_multiplier": 18.81,
           "source_handle": "@Kurzgesagt"
         },
         {
           "title": "Something Is Very Wrong Inside Neptune",
-          "views": 7029546,
-          "views_per_hour": 41521.2,
-          "outlier_multiplier": 16.69,
+          "views": 7160782,
+          "views_per_hour": 38129.8,
+          "outlier_multiplier": 16.76,
           "source_handle": "@Kurzgesagt"
         }
       ],
@@ -208,27 +201,27 @@
       ],
       "auto_discovered_count": 2,
       "videos_scanned": 32,
-      "outliers_found": 13,
+      "outliers_found": 12,
       "top_outliers": [
         {
           "title": "¡El Duende Verde descubre que Spider-Man es Peter! #movie #recap #shorts",
-          "views": 1043887,
-          "views_per_hour": 7603.0,
-          "outlier_multiplier": 35.13,
+          "views": 1048029,
+          "views_per_hour": 6726.8,
+          "outlier_multiplier": 35.9,
           "source_handle": "UChvNwa7erT2erDYA1DQF0WA"
         },
         {
           "title": "¡Venom escapa fácilmente con Eddie de la persecución! #movie #recap #shorts",
-          "views": 639832,
-          "views_per_hour": 7295.7,
-          "outlier_multiplier": 21.53,
+          "views": 692423,
+          "views_per_hour": 6520.0,
+          "outlier_multiplier": 23.72,
           "source_handle": "UChvNwa7erT2erDYA1DQF0WA"
         },
         {
           "title": "¡Arthur puede controlar a todas las criaturas del océano! #movie #recap #shorts",
-          "views": 614174,
-          "views_per_hour": 5483.7,
-          "outlier_multiplier": 20.67,
+          "views": 618890,
+          "views_per_hour": 4742.5,
+          "outlier_multiplier": 21.2,
           "source_handle": "UChvNwa7erT2erDYA1DQF0WA"
         }
       ],
@@ -247,23 +240,23 @@
       "top_outliers": [
         {
           "title": "Banned and Controversial Foods",
-          "views": 10427243,
-          "views_per_hour": 439.0,
-          "outlier_multiplier": 13.69,
+          "views": 10429291,
+          "views_per_hour": 438.8,
+          "outlier_multiplier": 13.34,
           "source_handle": "@SamONellaAcademy"
         },
         {
           "title": "Pliny Explains it All: The Historia Naturalis Abridged (Books I-II)",
-          "views": 9540928,
-          "views_per_hour": 557.3,
-          "outlier_multiplier": 12.53,
+          "views": 9542557,
+          "views_per_hour": 556.8,
+          "outlier_multiplier": 12.21,
           "source_handle": "@SamONellaAcademy"
         },
         {
           "title": "Why did MrBeast say that 💀 #filmmaker",
-          "views": 6458305,
-          "views_per_hour": 47452.6,
-          "outlier_multiplier": 8.48,
+          "views": 7105761,
+          "views_per_hour": 45962.2,
+          "outlier_multiplier": 9.09,
           "source_handle": "UC8rsCZVWMe7jt3tHJ4qY-dA"
         }
       ],
@@ -276,23 +269,30 @@
         "@KreekCraft",
         "@LankyBox"
       ],
-      "auto_discovered_count": 0,
-      "videos_scanned": 24,
-      "outliers_found": 2,
+      "auto_discovered_count": 6,
+      "videos_scanned": 47,
+      "outliers_found": 16,
       "top_outliers": [
         {
           "title": "LANKYBOX Playing POPPY PLAYTIME CHAPTER 5!? (FULL GAMEPLAY!)",
-          "views": 9099189,
-          "views_per_hour": 1303.0,
-          "outlier_multiplier": 9.71,
+          "views": 9111959,
+          "views_per_hour": 1301.3,
+          "outlier_multiplier": 31.29,
           "source_handle": "@LankyBox"
         },
         {
           "title": "LankyBox FORGOT TO STOP RECORDING in ESCAPE TSUNAMI FOR BRAINROTS!? (SHOCKING TRUTH REVEALED!)",
-          "views": 3267277,
-          "views_per_hour": 446.3,
-          "outlier_multiplier": 3.49,
+          "views": 3271175,
+          "views_per_hour": 445.7,
+          "outlier_multiplier": 11.23,
           "source_handle": "@LankyBox"
+        },
+        {
+          "title": "In This Town, When You Turn 18, You Get CLAPPED 💀😭 #roblox #rblx #stories",
+          "views": 2646761,
+          "views_per_hour": 4296.0,
+          "outlier_multiplier": 9.09,
+          "source_handle": "UChZiuuNDNVPoYGa2MC93KxQ"
         }
       ],
       "recommended_directive_angle": "LANKYBOX Playing POPPY PLAYTIME CHAPTER 5!? (FULL GAMEPLAY!)"
