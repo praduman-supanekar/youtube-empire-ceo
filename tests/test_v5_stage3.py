@@ -1,4 +1,5 @@
 import unittest
+from unittest.mock import patch
 from src.competitor_intel import run_public_competitor_scan
 from src.experiment_manager import create_experiment, evaluate_experiment
 from src.ceo_audit import compute_ceo_performance_score
@@ -6,7 +7,8 @@ from src.ceo_audit import compute_ceo_performance_score
 
 class TestCEOv5Stage3(unittest.TestCase):
     def test_competitor_scanner_respects_feature_flag(self):
-        res = run_public_competitor_scan(dry_run=True)
+        with patch("src.competitor_intel.get_feature_flags", return_value={"competitor_tracker_enabled": False}):
+            res = run_public_competitor_scan(dry_run=True)
         self.assertEqual(res["status"], "disabled")
 
     def test_experiment_min_sample_and_decision(self):
