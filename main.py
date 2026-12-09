@@ -95,26 +95,17 @@ def fetch_latest_video(uploads_playlist_id: str, access_token: str) -> dict | No
         {
             "part": "snippet,contentDetails,status",
             "playlistId": uploads_playlist_id,
-            "maxResults": 15,
+            "maxResults": 10,
         },
         access_token,
     )
     items = pl.get("items", [])
     if not items:
         return None
-    recent_titles = [
-        str(it.get("snippet", {}).get("title", "")).strip()
-        for it in items
-        if str(it.get("snippet", {}).get("title", "")).strip()
-    ]
-    vid_ids = [
-        str(it.get("contentDetails", {}).get("videoId") or "").strip()
-        for it in items[:10]
-        if str(it.get("contentDetails", {}).get("videoId") or "").strip()
-    ]
-    if not vid_ids:
+    vid = items[0].get("contentDetails", {}).get("videoId")
+    if not vid:
         return None
-    vids = yt_get("videos", {"part": "snippet,statistics,status", "id": ",".join(vid_ids)}, access_token)
+    vids = yt_get("videos", {"part": "snippet,statistics,status", "id": vid}, access_token)
     vitems = vids.get("items", [])
     if not vitems:
         return None
@@ -122,24 +113,17 @@ def fetch_latest_video(uploads_playlist_id: str, access_token: str) -> dict | No
     st = v.get("statistics", {})
     sn = v.get("snippet", {})
     status = v.get("status", {})
-    recent_videos = [
-        {
-            "video_id": str(vi.get("id") or ""),
-            "title": str((vi.get("snippet") or {}).get("title") or ""),
-            "description": str((vi.get("snippet") or {}).get("description") or "")[:240],
-            "published_at": str((vi.get("snippet") or {}).get("publishedAt") or ""),
-            "privacy": str((vi.get("status") or {}).get("privacyStatus") or "unknown"),
-            "views": int((vi.get("statistics") or {}).get("viewCount") or 0),
-        }
-        for vi in vitems
-    ]
+    recent_titles = [
+        str((it.get("snippet") or {}).get("title") or "").strip()
+        for it in items
+        if (it.get("snippet") or {}).get("title")
+    ][:10]
     return {
         "title": sn.get("title", "Untitled"),
         "published_at": sn.get("publishedAt", ""),
         "privacy": status.get("privacyStatus", "unknown"),
         "views": int(st.get("viewCount", 0)),
         "recent_titles": recent_titles,
-        "recent_videos": recent_videos,
     }
 
 
@@ -254,6 +238,7 @@ def collect_empire_metrics(client_id: str, client_secret: str, prev_channels: di
                 "total_views": total_views,
                 "delta_views": delta_views,
                 "delta_subs": delta_subs,
+                "video_count": int(stats.get("videoCount", 0)),
                 "latest_views": latest_views,
                 "latest_title": (latest_video or {}).get("title", "")[:48],
                 "recent_titles": (latest_video or {}).get("recent_titles", []),
@@ -783,29 +768,23 @@ def main() -> int:
     except Exception as _cm_e:
         print(f"[WARN] Comment Manager skipped: {_cm_e}")
     try:
-        from src.repetition_auditor import run_repetition_audit
-        rep_res = run_repetition_audit(metrics, dry_run=dry_run)
-        if rep_res.get("report_lines"):
-            report_html += f"\n{DIVIDER}\n🔁 <b>12. 8-CHANNEL REPETITION AUDITOR &amp; AUTO-BAN</b>\n" + "\n".join(rep_res["report_lines"])
-        print(f"[OK] Repetition Auditor: critical={rep_res['critical_count']} warn={rep_res['warn_count']} clean={rep_res['clean_count']}")
-    except Exception as _re_e:
-        print(f"[WARN] Repetition Auditor skipped: {_re_e}")
-    try:
-        from src.packaging_and_hook_auditor import run_packaging_and_hook_audit
-        pk_res = run_packaging_and_hook_audit(metrics, dry_run=dry_run)
-        if pk_res.get("report_lines"):
-            report_html += f"\n{DIVIDER}\n🎯 <b>13. PACKAGING &amp; SINGLE-FIX AUDITOR (v6.0.2)</b>\n" + "\n".join(pk_res["report_lines"])
-        print(f"[OK] Packaging Auditor: checked={pk_res['checked_channels']} needs_fix={pk_res['needs_packaging_fix']}")
-    except Exception as _pk_e:
-        print(f"[WARN] Packaging Auditor skipped: {_pk_e}")
-    try:
-        from src.title_swapper import run_title_swapper
-        ts_res = run_title_swapper(metrics, dry_run=dry_run)
-        if ts_res.get("report_lines"):
-            report_html += f"\n{DIVIDER}\n🔄 <b>14. 48-HOUR AUTO TITLE-SWAPPER ({esc(ts_res.get('mode', 'shadow').upper())})</b>\n" + "\n".join(ts_res["report_lines"])
-        print(f"[OK] Title Swapper: mode={ts_res.get('mode')} swapped={ts_res.get('swapped')} suggested={ts_res.get('suggested')}")
-    except Exception as _ts_e:
-        print(f"[WARN] Title Swapper skipped: {_ts_e}")
+        from src.anti_slop_watchdog import run_empire_slop_watchdog
+        slop_res = run_empire_slop_watchdog(metrics)
+        if slop_res.get("alerts"):
+            alert_lines = "\n".join(f"• ⚠️ {esc(a)}" for a in slop_res["alerts"][:6])
+            report_html += (
+                f"\n{DIVIDER}\n🛡️ <b>12. ANTI-AI-SLOP &amp; REPETITION WATCHDOG</b>\n"
+                f"• High-Risk Channels: <b>{slop_res['high_risk_count']}/{slop_res['checked_channels']}</b> | Auto-Banned Terms Queued: <b>{slop_res['total_auto_bans']}</b>\n"
+                f"{alert_lines}"
+            )
+        else:
+            report_html += (
+                f"\n{DIVIDER}\n🛡️ <b>12. ANTI-AI-SLOP &amp; REPETITION WATCHDOG</b>\n"
+                f"• All <b>{slop_res['checked_channels']}</b> channels clean — zero repetition loops or slug leaks detected ✅"
+            )
+        print(f"[OK] Anti-Slop Watchdog: high_risk={slop_res['high_risk_count']}, auto_bans={slop_res['total_auto_bans']}")
+    except Exception as _sw_e:
+        print(f"[WARN] Anti-Slop Watchdog skipped: {_sw_e}")
     try:
         from src.cross_repo_manager import run_cross_repo_autopilot
         auto_lines = run_cross_repo_autopilot(metrics, dry_run=dry_run)
