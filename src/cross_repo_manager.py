@@ -1,4 +1,4 @@
-"""Master Empire CEO v6.0 — Governed Cross-Repo Auto-Directives (with 8-Niche Radar Bridge) & Safe Auto-Healer.
+"""Master Empire CEO v6.1 — Governed Cross-Repo Auto-Directives (Anti-Slop + 8-Niche Radar Bridge) & Safe Auto-Healer.
 Respects Emergency Stop, Feature Flags, 4-Level Permission Policy, Idempotency Keys, and Decision Journal."""
 
 from __future__ import annotations
@@ -22,23 +22,34 @@ from src.security_guard import (
     sanitize_untrusted_text,
 )
 
+DEFAULT_GH_OWNER = os.getenv("GH_OWNER", "praduman-supanekar").strip() or "praduman-supanekar"
+
 REPO_MAP: dict[str, tuple[str, str]] = {
-    "PanchamDocs":     ("pancham2008/daily-shorts-bot", "GH_PAT_PANCHAM2008"),
-    "DoggoLogic":      ("pancham2008/doggo-banter-bot", "GH_PAT_PANCHAM2008"),
-    "MidnightPOV":     ("pancham2008/midnight-pov-shorts", "GH_PAT_PANCHAM2008"),
-    "ThePancham":      ("pancham2008/horror-stories-bot", "GH_PAT_PANCHAM2008"),
-    "Inside & Beyond": ("pancham2008/inside-and-beyond-bot", "GH_PAT_PANCHAM2008"),
-    "FlickMind":       ("pancham2008/flickmind-recaps-bot", "GH_PAT_PANCHAM2008"),
-    "Roughly Smart":   ("pancham2008/roughly-smart-bot", "GH_PAT_PANCHAM2008"),
-    "BloxTwist":       ("pancham2008/bloxcine-telegram-youtube-factory", "GH_PAT_PANCHAM2008"),
+    "PanchamDocs":     (f"{DEFAULT_GH_OWNER}/daily-shorts-bot", "GH_PAT_PRADUMAN"),
+    "DoggoLogic":      (f"{DEFAULT_GH_OWNER}/doggo-banter-bot", "GH_PAT_PRADUMAN"),
+    "MidnightPOV":     (f"{DEFAULT_GH_OWNER}/midnight-pov-shorts", "GH_PAT_PRADUMAN"),
+    "ThePancham":      (f"{DEFAULT_GH_OWNER}/horror-stories-bot", "GH_PAT_PRADUMAN"),
+    "Inside & Beyond": (f"{DEFAULT_GH_OWNER}/inside-and-beyond-bot", "GH_PAT_PRADUMAN"),
+    "FlickMind":       (f"{DEFAULT_GH_OWNER}/flickmind-recaps-bot", "GH_PAT_PRADUMAN"),
+    "Roughly Smart":   (f"{DEFAULT_GH_OWNER}/roughly-smart-bot", "GH_PAT_PRADUMAN"),
+    "BloxTwist":       (f"{DEFAULT_GH_OWNER}/bloxcine-telegram-youtube-factory", "GH_PAT_PRADUMAN"),
 }
+
+
+def _resolve_gh_token(preferred_env: str) -> str:
+    """Resolve GitHub PAT across migrated praduman-supanekar and legacy env variable names."""
+    for env_name in (preferred_env, "GH_PAT", "GH_PAT_PANCHAM2008", "GITHUB_TOKEN"):
+        val = os.getenv(env_name, "").strip()
+        if val:
+            return val
+    return ""
 
 
 def _gh_headers(token: str) -> dict[str, str]:
     return {
         "Authorization": f"Bearer {token}",
         "Accept": "application/vnd.github+json",
-        "User-Agent": "YouTube-Empire-CEO-v6-RadarBridge",
+        "User-Agent": "YouTube-Empire-CEO-v6.1-AntiSlopBridge",
     }
 
 
@@ -140,7 +151,7 @@ def _push_ceo_directives(name: str, repo: str, token: str, metric: dict[str, Any
     url = f"https://api.github.com/repos/{repo}/contents/{path}"
     headers = _gh_headers(token)
 
-    existing_data: dict[str, Any] = {"winner_hooks": [], "avoid_lessons": []}
+    existing_data: dict[str, Any] = {"winner_hooks": [], "avoid_lessons": [], "banned_topics": []}
     sha = None
     try:
         r = requests.get(url, headers=headers, timeout=20)
@@ -158,6 +169,7 @@ def _push_ceo_directives(name: str, repo: str, token: str, metric: dict[str, Any
 
     winner_hooks = list(existing_data.get("winner_hooks") or [])
     avoid_lessons = list(existing_data.get("avoid_lessons") or [])
+    banned_topics = list(existing_data.get("banned_topics") or [])
 
     verdict = "NORMAL"
     if latest_title and latest_views >= max(50, avg_views * 2.0):
@@ -170,69 +182,62 @@ def _push_ceo_directives(name: str, repo: str, token: str, metric: dict[str, Any
         if lesson not in avoid_lessons:
             avoid_lessons.append(lesson)
 
-    radar_op = _load_radar_for_channel(name)
-    rep_audit = metric.get("repetition_audit") or {}
-    banned_titles = [sanitize_untrusted_text(t, max_len=80) for t in (rep_audit.get("banned_titles") or [])[:8] if t]
-    avoid_patterns = [sanitize_untrusted_text(p, max_len=50) for p in (rep_audit.get("avoid_patterns") or [])[:6] if p]
+    # Merge Anti-AI-Slop Watchdog auto-banned topics & warnings directly into channel directives
+    for term in metric.get("auto_banned_topics") or []:
+        t_clean = sanitize_untrusted_text(str(term), max_len=48).strip().lower()
+        if t_clean and t_clean not in banned_topics:
+            banned_topics.append(t_clean)
+    for w_lesson in metric.get("watchdog_avoid_lessons") or []:
+        w_clean = sanitize_untrusted_text(str(w_lesson), max_len=140).strip()
+        if w_clean and w_clean not in avoid_lessons:
+            avoid_lessons.append(w_clean)
 
-    if banned_titles or avoid_patterns:
-        ban_summary = "; ".join(banned_titles[:3])
-        if avoid_patterns:
-            ban_summary = (ban_summary + " | patterns: " + ", ".join(avoid_patterns[:3])).strip(" |")
-        ban_lesson = f"AUTO-BAN REPEATED TITLES: Do NOT reuse {ban_summary}"
-        if ban_lesson not in avoid_lessons:
-            avoid_lessons.append(ban_lesson)
-        # Inject into radar_opportunity.recommended_angle so all 7 channels enforce it immediately via get_ceo_radar_hint()
-        if not radar_op:
-            radar_op = {"niche_label": name, "recommended_angle": "", "top_outliers": []}
-        base_angle = str(radar_op.get("recommended_angle") or "").strip()
-        prefix = f"STRICT DO-NOT-REPEAT BAN ({ban_summary[:120]}). "
-        radar_op["recommended_angle"] = (prefix + base_angle)[:260].strip()
+    radar_op = _load_radar_for_channel(name)
+    radar_hint = str(radar_op.get("recommended_angle") or "").strip()
+    slop_risk = str((metric.get("slop_audit") or {}).get("slop_risk") or "LOW")
 
     directives = {
-        "schema_version": "6.0.1-repetition-guard",
+        "schema_version": "6.1.0-antislop-bridge",
         "updated_utc": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
         "channel": name,
         "confidence": conf,
         "confidence_reason": conf_reason,
         "latest_verdict": verdict,
+        "slop_risk": slop_risk,
         "latest_views": latest_views,
         "avg_views": round(avg_views, 1),
+        "banned_topics": banned_topics[-20:],
         "winner_hooks": winner_hooks[-10:],
-        "avoid_lessons": avoid_lessons[-10:],
+        "avoid_lessons": avoid_lessons[-12:],
+        "radar_hint": radar_hint,
         "radar_opportunity": radar_op,
-        "packaging_rules": {
-            "mobile_title_max_chars": 42,
-            "banned_vague_words": ["amazing", "incredible", "insane", "crazy", "ultimate", "secret", "mindblowing"],
-            "single_biggest_fix": ((metric.get("packaging_audit") or {}).get("single_biggest_fix") or ""),
-        },
-        "repetition_guard": {
-            "status": rep_audit.get("status", "CLEAN"),
-            "banned_titles": banned_titles,
-            "avoid_patterns": avoid_patterns,
-        },
         "phase2_rules": [
             "Open with 0-2.5s Four-S curiosity hook",
             "Trigger visual punch-in at 3.0s and rehook at 20s",
             "End with seamless loop or polarizing 1-line CTA",
+            "Rotate pillar, visual style, and voice every upload — zero consecutive repeats",
         ],
     }
 
     if dry_run:
-        return f"[DRY] Directives + Radar ready ({verdict}, conf={conf})"
+        return f"[DRY] Directives + AntiSlop ready ({verdict}, slop={slop_risk}, bans={len(directives['banned_topics'])}, conf={conf})"
 
     try:
         content_b64 = base64.b64encode(json.dumps(directives, indent=2, ensure_ascii=False).encode("utf-8")).decode("ascii")
         body: dict[str, Any] = {
-            "message": f"CEO v6.0: sync directives & niche radar ({verdict}, conf={conf})",
+            "message": f"CEO v6.1: sync anti-slop directives & radar ({verdict}, slop={slop_risk}, conf={conf})",
             "content": content_b64,
         }
         if sha:
             body["sha"] = sha
         put_r = requests.put(url, headers=headers, json=body, timeout=20)
-        res_msg = f"Directives + Radar synced ({verdict}, conf={conf})" if put_r.status_code in (200, 201) else f"Sync HTTP {put_r.status_code}"
+        res_msg = (
+            f"Directives + AntiSlop synced ({verdict}, slop={slop_risk}, bans={len(directives['banned_topics'])})"
+            if put_r.status_code in (200, 201)
+            else f"Sync HTTP {put_r.status_code}"
+        )
         record_decision(
-            channel=name, trigger="preflight_or_nightly_directives", problem=f"Latest video verdict={verdict}",
+            channel=name, trigger="preflight_or_nightly_directives", problem=f"Latest video verdict={verdict}, slop={slop_risk}",
             chosen_action="update_ceo_directives", permission_level="LEVEL_2_CONTROLLED",
             confidence=conf, reason=conf_reason, result=res_msg, idempotency_key=idem_key, dry_run=dry_run
         )
@@ -252,7 +257,7 @@ def run_cross_repo_autopilot(metrics: list[dict[str, Any]], dry_run: bool = Fals
         if name not in REPO_MAP:
             continue
         repo, env_key = REPO_MAP[name]
-        token = os.getenv(env_key, "").strip()
+        token = _resolve_gh_token(env_key)
         if not token:
             continue
         heal_msg = _check_and_heal_latest_run(name, repo, token, dry_run=dry_run)
