@@ -1196,6 +1196,19 @@
       "reason": "very small sample (<3 videos)",
       "result": "Sync HTTP 404",
       "dry_run": false
+    },
+    {
+      "decision_id": "dec_4d119ee3bb",
+      "timestamp_utc": "2026-12-10T16:31:02Z",
+      "channel": "Roughly Smart",
+      "trigger": "nightly_health",
+      "problem": "Run #48236490405 failed attempt 2",
+      "chosen_action": "escalate_to_owner",
+      "permission_level": "LEVEL_1_AUTONOMOUS",
+      "confidence": 0.92,
+      "reason": "Repeat failure — blind retry stopped",
+      "result": "Escalated",
+      "dry_run": false
     }
   ],
   "idempotency_keys": [
