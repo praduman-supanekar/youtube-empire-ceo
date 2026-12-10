@@ -1,18 +1,18 @@
 {
-  "generated_utc": "2026-12-09T11:00:57Z",
+  "generated_utc": "2026-12-10T11:00:51Z",
   "window_days": 28,
   "channels": {
     "PanchamDocs": {
       "window_days": 28,
-      "start": "2026-11-11",
-      "end": "2026-12-08",
+      "start": "2026-11-12",
+      "end": "2026-12-09",
       "totals": {
-        "views": 2121,
+        "views": 2125,
         "minutes_watched": 804,
         "avg_duration_sec": 39.0,
-        "avg_view_pct": 71.6,
+        "avg_view_pct": 71.5,
         "likes": 89,
-        "comments": 10,
+        "comments": 11,
         "shares": 2,
         "subs_gained": 9,
         "subs_lost": 1
@@ -87,17 +87,17 @@
     },
     "DoggoLogic": {
       "window_days": 28,
-      "start": "2026-11-11",
-      "end": "2026-12-08",
+      "start": "2026-11-12",
+      "end": "2026-12-09",
       "totals": {
-        "views": 7176,
-        "minutes_watched": 1154,
+        "views": 7754,
+        "minutes_watched": 1263,
         "avg_duration_sec": 18.0,
-        "avg_view_pct": 40.4,
-        "likes": 121,
-        "comments": 17,
-        "shares": 0,
-        "subs_gained": 13,
+        "avg_view_pct": 39.7,
+        "likes": 129,
+        "comments": 18,
+        "shares": 1,
+        "subs_gained": 14,
         "subs_lost": 3
       },
       "traffic": {
@@ -119,9 +119,9 @@
       },
       "verdict": {
         "status": "ok",
-        "eligible": 13,
+        "eligible": 14,
         "needed": 5,
-        "median_avp": 34.4,
+        "median_avp": 34.3,
         "winners": [
           {
             "video_id": "6Cs_C3q5W7c",
@@ -142,8 +142,8 @@
           {
             "video_id": "aChzsW0pGLQ",
             "title": "Choose Money or Friends? 🤔 #Shorts",
-            "views": 791,
-            "avp": 47.9,
+            "views": 855,
+            "avp": 47.5,
             "avg_duration_sec": 23.0,
             "subs_gained": 1
           }
@@ -153,15 +153,15 @@
     },
     "MidnightPOV": {
       "window_days": 28,
-      "start": "2026-11-11",
-      "end": "2026-12-08",
+      "start": "2026-11-12",
+      "end": "2026-12-09",
       "totals": {
         "views": 3346,
         "minutes_watched": 207,
         "avg_duration_sec": 9.0,
         "avg_view_pct": 91.2,
         "likes": 61,
-        "comments": 8,
+        "comments": 9,
         "shares": 1,
         "subs_gained": 2,
         "subs_lost": 0
@@ -212,14 +212,14 @@
     },
     "ThePancham": {
       "window_days": 28,
-      "start": "2026-11-11",
-      "end": "2026-12-08",
+      "start": "2026-11-12",
+      "end": "2026-12-09",
       "totals": {
-        "views": 3410,
-        "minutes_watched": 380,
+        "views": 3429,
+        "minutes_watched": 384,
         "avg_duration_sec": 18.0,
-        "avg_view_pct": 41.3,
-        "likes": 27,
+        "avg_view_pct": 41.4,
+        "likes": 28,
         "comments": 8,
         "shares": 2,
         "subs_gained": 7,
@@ -262,29 +262,29 @@
     },
     "Inside & Beyond": {
       "window_days": 28,
-      "start": "2026-11-11",
-      "end": "2026-12-08",
+      "start": "2026-11-12",
+      "end": "2026-12-09",
       "totals": {
-        "views": 315,
-        "minutes_watched": 55,
+        "views": 328,
+        "minutes_watched": 56,
         "avg_duration_sec": 29.0,
-        "avg_view_pct": 60.8,
+        "avg_view_pct": 59.3,
         "likes": 11,
-        "comments": 8,
+        "comments": 9,
         "shares": 0,
         "subs_gained": 3,
         "subs_lost": 2
       },
       "traffic": {
-        "shorts_feed_pct": 96.8,
+        "shorts_feed_pct": 96.6,
         "top_sources": [
           {
             "source": "SHORTS",
-            "pct": 96.8
+            "pct": 96.6
           },
           {
             "source": "YT_SEARCH",
-            "pct": 2.2
+            "pct": 2.4
           },
           {
             "source": "EXT_URL",
@@ -302,56 +302,64 @@
     },
     "FlickMind": {
       "window_days": 28,
-      "start": "2026-11-11",
-      "end": "2026-12-08",
+      "start": "2026-11-12",
+      "end": "2026-12-09",
       "totals": {
         "views": 569,
-        "minutes_watched": 55,
-        "avg_duration_sec": 21.0,
-        "avg_view_pct": 51.0,
-        "likes": 4,
-        "comments": 8,
+        "minutes_watched": 47,
+        "avg_duration_sec": 20.0,
+        "avg_view_pct": 46.9,
+        "likes": 3,
+        "comments": 9,
         "shares": 0,
         "subs_gained": 1,
         "subs_lost": 1
       },
       "traffic": {
-        "shorts_feed_pct": 76.7,
+        "shorts_feed_pct": 82.7,
         "top_sources": [
           {
             "source": "SHORTS",
-            "pct": 76.7
+            "pct": 82.7
           },
           {
             "source": "YT_SEARCH",
-            "pct": 21.4
+            "pct": 15.0
           },
           {
-            "source": "YT_OTHER_PAGE",
-            "pct": 1.1
+            "source": "NOTIFICATION",
+            "pct": 1.6
           }
         ]
       },
       "verdict": {
         "status": "ok",
-        "eligible": 8,
+        "eligible": 9,
         "needed": 5,
-        "median_avp": 36.0,
+        "median_avp": 36.1,
         "winners": [
+          {
+            "video_id": "_F32bsey2Hw",
+            "title": "Hidden Badge: Waiter’s Secret Unveiled 🍽️ #Shorts",
+            "views": 64,
+            "avp": 89.3,
+            "avg_duration_sec": 35.0,
+            "subs_gained": 0
+          },
           {
             "video_id": "XkMp0wOefOU",
             "title": "What Happens If You Eat ONLY Carrots? 🥕",
-            "views": 113,
-            "avp": 82.7,
-            "avg_duration_sec": 30.0,
+            "views": 53,
+            "avp": 74.2,
+            "avg_duration_sec": 27.0,
             "subs_gained": 0
           },
           {
             "video_id": "QUByM0mh1Is",
             "title": "Why Did Karna Really Lose? 3 Curses",
-            "views": 64,
-            "avp": 52.6,
-            "avg_duration_sec": 24.0,
+            "views": 48,
+            "avp": 47.9,
+            "avg_duration_sec": 22.0,
             "subs_gained": 0
           }
         ],
@@ -363,14 +371,22 @@
             "avp": 21.1,
             "avg_duration_sec": 10.0,
             "subs_gained": 0
+          },
+          {
+            "video_id": "Q-NxymDGZ2k",
+            "title": "One Observation Saves Him 😱 #Shorts",
+            "views": 34,
+            "avp": 25.2,
+            "avg_duration_sec": 10.0,
+            "subs_gained": 0
           }
         ]
       }
     },
     "Roughly Smart": {
       "window_days": 28,
-      "start": "2026-11-11",
-      "end": "2026-12-08",
+      "start": "2026-11-12",
+      "end": "2026-12-09",
       "totals": {
         "views": 1,
         "minutes_watched": 0,
@@ -405,8 +421,8 @@
     },
     "BloxTwist": {
       "window_days": 28,
-      "start": "2026-11-11",
-      "end": "2026-12-08",
+      "start": "2026-11-12",
+      "end": "2026-12-09",
       "totals": {
         "views": 5,
         "minutes_watched": 1,
