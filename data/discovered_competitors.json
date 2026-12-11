@@ -98,7 +98,57 @@
         "breakout_ratio": 11.564,
         "discovered_at": "2026-12-10T22:00:32.337425+05:30"
       }
+    ],
+    "DoggoLogic": [
+      {
+        "channel_id": "UCYzJKRVV222CExEZ-6--dqw",
+        "handle": "@rajendraclaycraft",
+        "subs": 8760,
+        "sample_video_views": 8542554,
+        "breakout_ratio": 975.177,
+        "discovered_at": "2026-12-11T16:30:35.059646+05:30"
+      },
+      {
+        "channel_id": "UCBEez6z2cLtb_9FhN41MUGA",
+        "handle": "@majimemofu",
+        "subs": 2750,
+        "sample_video_views": 1597939,
+        "breakout_ratio": 581.069,
+        "discovered_at": "2026-12-11T16:30:35.059584+05:30"
+      },
+      {
+        "channel_id": "UCiQN3MoY0WnK0kNLW9Uye2g",
+        "handle": "@世界から見たスゴイ日本",
+        "subs": 12700,
+        "sample_video_views": 4202105,
+        "breakout_ratio": 330.874,
+        "discovered_at": "2026-12-11T16:30:35.059551+05:30"
+      },
+      {
+        "channel_id": "UCwVQ5s9UamKIW2Dybjz7eeg",
+        "handle": "@nikkori_animal7",
+        "subs": 16800,
+        "sample_video_views": 1341183,
+        "breakout_ratio": 79.832,
+        "discovered_at": "2026-12-11T16:30:35.059624+05:30"
+      },
+      {
+        "channel_id": "UCtFe9IQ-0Cqurj2uhUZeKkg",
+        "handle": "@subhashmardiofficial",
+        "subs": 10900,
+        "sample_video_views": 823885,
+        "breakout_ratio": 75.586,
+        "discovered_at": "2026-12-11T16:30:35.059639+05:30"
+      },
+      {
+        "channel_id": "UCmew3gc2LVsZTUU5fIzJFYA",
+        "handle": "@pawschooselove",
+        "subs": 14400,
+        "sample_video_views": 695100,
+        "breakout_ratio": 48.271,
+        "discovered_at": "2026-12-11T16:30:35.059591+05:30"
+      }
     ]
   },
-  "updated_at": "2026-12-10T22:00:32.337443+05:30"
+  "updated_at": "2026-12-11T16:30:35.059655+05:30"
 }

@@ -1,15 +1,15 @@
 {
-  "updated_at": "2026-12-10T22:00:31.716046+05:30",
+  "updated_at": "2026-12-11T16:30:34.469894+05:30",
   "budget_inr": 0,
   "strict_zero_cost": true,
   "overall_risk": "LOW",
   "quotas": {
     "github_actions_min_monthly": {
-      "used": 360.0,
+      "used": 396.0,
       "limit": 2000.0,
       "unit": "min",
       "period": "monthly",
-      "utilization_pct": 18.0,
+      "utilization_pct": 19.8,
       "projected_pct": 54.0,
       "risk": "LOW"
     },
