@@ -1,6 +1,6 @@
 {
   "schema_version": "5.0.0-stage2",
-  "updated_utc": "2026-12-12T11:00:28Z",
+  "updated_utc": "2026-12-12T16:30:26Z",
   "channel": "MidnightPOV",
   "format": "shorts_music_only_pov",
   "voice_lock": "music_only",
@@ -11,18 +11,18 @@
   ],
   "stats": {
     "subs": 3,
-    "total_views": 4208,
-    "latest_views": 246,
-    "avg_views": 300.6,
+    "total_views": 4319,
+    "latest_views": 302,
+    "avg_views": 287.9,
     "sync_lag": false
   },
   "ypp_progress": {
     "subs_current": 3,
     "subs_target": 1000,
     "subs_pct": 0.3,
-    "views_current": 4208,
+    "views_current": 4319,
     "views_target": 10000000,
-    "views_pct": 0.042
+    "views_pct": 0.043
   },
   "winning_patterns": [],
   "failure_lessons": []

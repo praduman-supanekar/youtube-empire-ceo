@@ -1,6 +1,6 @@
 {
   "schema_version": "5.0.0-stage3",
-  "updated_utc": "2026-12-12T11:00:28Z",
+  "updated_utc": "2026-12-12T16:30:26Z",
   "ceo_score": 65.0,
   "grade": "C",
   "breakdown": {
@@ -8,11 +8,11 @@
     "ops_delivery_35": 0.0,
     "governance_25": 25.0
   },
-  "journal_decisions_logged": 103,
+  "journal_decisions_logged": 112,
   "forecast_30d_views_estimate": {
-    "current_verified_views": 18535,
-    "estimated_low": 27754,
-    "estimated_high": 35656,
+    "current_verified_views": 18757,
+    "estimated_low": 28753,
+    "estimated_high": 37321,
     "note": "Estimate only (+/-30% uncertainty band); not a guarantee."
   }
 }
