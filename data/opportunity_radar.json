@@ -1,33 +1,33 @@
 {
-  "updated_at": "2026-12-11T22:00:34.183223+05:30",
+  "updated_at": "2026-12-12T16:30:28.185707+05:30",
   "niches_mapped": 8,
-  "discovered_today_niche": "DoggoLogic",
+  "discovered_today_niche": "MidnightPOV",
   "live_api_used": true,
   "hottest_breakouts": [
     {
       "channel": "MidnightPOV",
-      "top_multiplier": 70.47,
-      "title": "christmas lofi 🎄 8 hours of cozy holiday music"
+      "top_multiplier": 64.86,
+      "title": "which planet did you land on? #asmr"
     },
     {
       "channel": "FlickMind",
-      "top_multiplier": 33.93,
+      "top_multiplier": 36.21,
       "title": "¡Este es el héroe más misterioso de Marvel! #movie #recap #shorts"
     },
     {
       "channel": "Inside & Beyond",
-      "top_multiplier": 33.92,
+      "top_multiplier": 32.75,
       "title": "Are Rogue Waves Real?"
     },
     {
-      "channel": "BloxTwist",
-      "top_multiplier": 23.31,
-      "title": "LANKYBOX Playing POPPY PLAYTIME CHAPTER 5!? (FULL GAMEPLAY!)"
+      "channel": "DoggoLogic",
+      "top_multiplier": 19.09,
+      "title": "Little One's Spa Time 😴😴😴 #asmr #shibainu #cute #spa"
     },
     {
-      "channel": "DoggoLogic",
-      "top_multiplier": 18.75,
-      "title": "Little One's Spa Time 😴😴😴 #asmr #shibainu #cute #spa"
+      "channel": "BloxTwist",
+      "top_multiplier": 18.43,
+      "title": "LANKYBOX Playing POPPY PLAYTIME CHAPTER 5!? (FULL GAMEPLAY!)"
     }
   ],
   "channel_opportunities": {
@@ -40,31 +40,24 @@
       ],
       "auto_discovered_count": 1,
       "videos_scanned": 24,
-      "outliers_found": 3,
+      "outliers_found": 2,
       "top_outliers": [
         {
-          "title": "Who Would Be Liable For The Orangutan’s Throw? 🤔",
-          "views": 5020066,
-          "views_per_hour": 119525.4,
-          "outlier_multiplier": 4.81,
-          "source_handle": "@ZackDFilms"
-        },
-        {
           "title": "How A Man In The Middle Attack Works 😨",
-          "views": 3447471,
-          "views_per_hour": 191526.2,
-          "outlier_multiplier": 3.3,
+          "views": 5600762,
+          "views_per_hour": 153445.5,
+          "outlier_multiplier": 4.01,
           "source_handle": "@ZackDFilms"
         },
         {
-          "title": "Fish Gets A Fake Eye After Being Bullied 😥",
-          "views": 3312204,
-          "views_per_hour": 132488.2,
-          "outlier_multiplier": 3.17,
+          "title": "How Street Gum Became Sneaker Soles 😮",
+          "views": 4942201,
+          "views_per_hour": 229869.8,
+          "outlier_multiplier": 3.54,
           "source_handle": "@ZackDFilms"
         }
       ],
-      "recommended_directive_angle": "Who Would Be Liable For The Orangutan’s Throw? 🤔"
+      "recommended_directive_angle": "How A Man In The Middle Attack Works 😨"
     },
     "DoggoLogic": {
       "niche_label": "Funny Dog Banter & Pet POV",
@@ -79,23 +72,23 @@
       "top_outliers": [
         {
           "title": "Little One's Spa Time 😴😴😴 #asmr #shibainu #cute #spa",
-          "views": 2486797,
-          "views_per_hour": 16757.4,
-          "outlier_multiplier": 18.75,
+          "views": 2552258,
+          "views_per_hour": 15292.1,
+          "outlier_multiplier": 19.09,
           "source_handle": "UCwwNiiKdysaFZ1SOeQq74Jg"
         },
         {
           "title": "Special Dogs day🐾🥰💤 #shibainu #pets #asmr #cute",
-          "views": 1659362,
-          "views_per_hour": 2643.6,
-          "outlier_multiplier": 12.51,
+          "views": 1724899,
+          "views_per_hour": 2669.3,
+          "outlier_multiplier": 12.9,
           "source_handle": "UCwwNiiKdysaFZ1SOeQq74Jg"
         },
         {
           "title": "Lord Dogity",
-          "views": 1568949,
-          "views_per_hour": 1527.6,
-          "outlier_multiplier": 11.83,
+          "views": 1579611,
+          "views_per_hour": 1510.7,
+          "outlier_multiplier": 11.82,
           "source_handle": "@RapidLiquid"
         }
       ],
@@ -108,33 +101,33 @@
         "@LofiGirl",
         "@ChillhopMusic"
       ],
-      "auto_discovered_count": 0,
-      "videos_scanned": 24,
-      "outliers_found": 11,
+      "auto_discovered_count": 5,
+      "videos_scanned": 48,
+      "outliers_found": 19,
       "top_outliers": [
         {
+          "title": "which planet did you land on? #asmr",
+          "views": 788668,
+          "views_per_hour": 3327.7,
+          "outlier_multiplier": 64.86,
+          "source_handle": "UCShuogYiHw43JQ6MGollVCA"
+        },
+        {
           "title": "christmas lofi 🎄 8 hours of cozy holiday music",
-          "views": 733580,
-          "views_per_hour": 3063.0,
-          "outlier_multiplier": 70.47,
+          "views": 768963,
+          "views_per_hour": 2980.5,
+          "outlier_multiplier": 63.24,
           "source_handle": "@LofiGirl"
         },
         {
-          "title": "Chillhop Sanctuary ❄️ [cozy beats / winter lofi mix]",
-          "views": 240415,
-          "views_per_hour": 322.9,
-          "outlier_multiplier": 23.09,
-          "source_handle": "@ChillhopMusic"
-        },
-        {
-          "title": "❄️ Chillhop Essentials · Winter 2026 [relaxing lofi beats / winter mix]",
-          "views": 153959,
-          "views_per_hour": 640.2,
-          "outlier_multiplier": 14.79,
-          "source_handle": "@ChillhopMusic"
+          "title": "can my bf name my makeup products correctly? #asmr",
+          "views": 607189,
+          "views_per_hour": 5189.6,
+          "outlier_multiplier": 49.94,
+          "source_handle": "UCShuogYiHw43JQ6MGollVCA"
         }
       ],
-      "recommended_directive_angle": "christmas lofi 🎄 8 hours of cozy holiday music"
+      "recommended_directive_angle": "which planet did you land on? #asmr"
     },
     "ThePancham": {
       "niche_label": "Psychological Horror & Dark Stories",
@@ -145,27 +138,27 @@
       ],
       "auto_discovered_count": 0,
       "videos_scanned": 16,
-      "outliers_found": 7,
+      "outliers_found": 6,
       "top_outliers": [
         {
           "title": "3 Disturbing TRUE Thanksgiving Horror Stories",
-          "views": 873552,
-          "views_per_hour": 2048.2,
-          "outlier_multiplier": 7.22,
+          "views": 875567,
+          "views_per_hour": 1967.6,
+          "outlier_multiplier": 5.0,
           "source_handle": "@MrNightmare"
         },
         {
           "title": "3 Terrifying TRUE Hiking Horror Stories",
-          "views": 829921,
-          "views_per_hour": 2496.0,
-          "outlier_multiplier": 6.86,
+          "views": 836062,
+          "views_per_hour": 2381.9,
+          "outlier_multiplier": 4.78,
           "source_handle": "@MrNightmare"
         },
         {
           "title": "4 Disturbing TRUE Scary Stories",
-          "views": 739737,
-          "views_per_hour": 3154.5,
-          "outlier_multiplier": 6.11,
+          "views": 748742,
+          "views_per_hour": 2959.5,
+          "outlier_multiplier": 4.28,
           "source_handle": "@MrNightmare"
         }
       ],
@@ -184,23 +177,23 @@
       "top_outliers": [
         {
           "title": "Are Rogue Waves Real?",
-          "views": 13567765,
-          "views_per_hour": 35104.2,
-          "outlier_multiplier": 33.92,
+          "views": 13670038,
+          "views_per_hour": 33753.2,
+          "outlier_multiplier": 32.75,
           "source_handle": "@Veritasium"
         },
         {
           "title": "This AI Company Has No Shame",
-          "views": 9301666,
-          "views_per_hour": 48070.6,
-          "outlier_multiplier": 23.26,
+          "views": 9519371,
+          "views_per_hour": 44902.7,
+          "outlier_multiplier": 22.81,
           "source_handle": "@Kurzgesagt"
         },
         {
           "title": "Stealth is so much weirder than I thought...",
-          "views": 7601625,
-          "views_per_hour": 79348.9,
-          "outlier_multiplier": 19.01,
+          "views": 8049383,
+          "views_per_hour": 70423.3,
+          "outlier_multiplier": 19.29,
           "source_handle": "@Veritasium"
         }
       ],
@@ -215,28 +208,28 @@
       ],
       "auto_discovered_count": 2,
       "videos_scanned": 32,
-      "outliers_found": 13,
+      "outliers_found": 12,
       "top_outliers": [
         {
           "title": "¡Este es el héroe más misterioso de Marvel! #movie #recap #shorts",
-          "views": 994572,
-          "views_per_hour": 8573.9,
-          "outlier_multiplier": 33.93,
+          "views": 1085464,
+          "views_per_hour": 8070.4,
+          "outlier_multiplier": 36.21,
           "source_handle": "UChvNwa7erT2erDYA1DQF0WA"
         },
         {
           "title": "¡Venom escapa fácilmente con Eddie de la persecución! #movie #recap #shorts",
-          "views": 955752,
-          "views_per_hour": 5984.7,
-          "outlier_multiplier": 32.61,
+          "views": 1019221,
+          "views_per_hour": 5719.5,
+          "outlier_multiplier": 34.0,
           "source_handle": "UChvNwa7erT2erDYA1DQF0WA"
         },
         {
-          "title": "¡Arthur puede controlar a todas las criaturas del océano! #movie #recap #shorts",
-          "views": 630698,
-          "views_per_hour": 3427.7,
-          "outlier_multiplier": 21.52,
-          "source_handle": "UChvNwa7erT2erDYA1DQF0WA"
+          "title": "He Got Revenge On His Ex Girlfriend By Dating Her Step Mom",
+          "views": 493696,
+          "views_per_hour": 45.8,
+          "outlier_multiplier": 16.47,
+          "source_handle": "@StoryRecapped"
         }
       ],
       "recommended_directive_angle": "¡Este es el héroe más misterioso de Marvel! #movie #recap #shorts"
@@ -250,27 +243,27 @@
       ],
       "auto_discovered_count": 2,
       "videos_scanned": 40,
-      "outliers_found": 10,
+      "outliers_found": 9,
       "top_outliers": [
         {
           "title": "Banned and Controversial Foods",
-          "views": 10435739,
-          "views_per_hour": 438.0,
-          "outlier_multiplier": 11.85,
+          "views": 10438899,
+          "views_per_hour": 437.8,
+          "outlier_multiplier": 11.36,
           "source_handle": "@SamONellaAcademy"
         },
         {
           "title": "Pliny Explains it All: The Historia Naturalis Abridged (Books I-II)",
-          "views": 9546581,
-          "views_per_hour": 555.3,
-          "outlier_multiplier": 10.84,
+          "views": 9548287,
+          "views_per_hour": 554.8,
+          "outlier_multiplier": 10.39,
           "source_handle": "@SamONellaAcademy"
         },
         {
           "title": "Why did MrBeast say that 💀 #filmmaker",
-          "views": 8379759,
-          "views_per_hour": 40267.9,
-          "outlier_multiplier": 9.51,
+          "views": 8752900,
+          "views_per_hour": 38627.1,
+          "outlier_multiplier": 9.53,
           "source_handle": "UC8rsCZVWMe7jt3tHJ4qY-dA"
         }
       ],
@@ -285,28 +278,28 @@
       ],
       "auto_discovered_count": 6,
       "videos_scanned": 48,
-      "outliers_found": 13,
+      "outliers_found": 12,
       "top_outliers": [
         {
           "title": "LANKYBOX Playing POPPY PLAYTIME CHAPTER 5!? (FULL GAMEPLAY!)",
-          "views": 9145535,
-          "views_per_hour": 1296.2,
-          "outlier_multiplier": 23.31,
+          "views": 9161501,
+          "views_per_hour": 1295.1,
+          "outlier_multiplier": 18.43,
           "source_handle": "@LankyBox"
+        },
+        {
+          "title": "Monster?! 😰😂 best compilation version",
+          "views": 4996905,
+          "views_per_hour": 302842.7,
+          "outlier_multiplier": 10.05,
+          "source_handle": "UCrxVKe3y65o-u5jZ-EXby8w"
         },
         {
           "title": "LankyBox FORGOT TO STOP RECORDING in ESCAPE TSUNAMI FOR BRAINROTS!? (SHOCKING TRUTH REVEALED!)",
-          "views": 3282133,
-          "views_per_hour": 443.9,
-          "outlier_multiplier": 8.36,
+          "views": 3286490,
+          "views_per_hour": 443.4,
+          "outlier_multiplier": 6.61,
           "source_handle": "@LankyBox"
-        },
-        {
-          "title": "In This Town, When You Turn 18, You Get CLAPPED 💀😭 #roblox #rblx #stories",
-          "views": 2713530,
-          "views_per_hour": 4052.5,
-          "outlier_multiplier": 6.92,
-          "source_handle": "UChZiuuNDNVPoYGa2MC93KxQ"
         }
       ],
       "recommended_directive_angle": "LANKYBOX Playing POPPY PLAYTIME CHAPTER 5!? (FULL GAMEPLAY!)"

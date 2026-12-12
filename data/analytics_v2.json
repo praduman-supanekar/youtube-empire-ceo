@@ -1,18 +1,18 @@
 {
-  "generated_utc": "2026-12-11T16:31:02Z",
+  "generated_utc": "2026-12-12T11:00:39Z",
   "window_days": 28,
   "channels": {
     "PanchamDocs": {
       "window_days": 28,
-      "start": "2026-11-13",
-      "end": "2026-12-10",
+      "start": "2026-11-14",
+      "end": "2026-12-11",
       "totals": {
-        "views": 2138,
+        "views": 2141,
         "minutes_watched": 807,
         "avg_duration_sec": 39.0,
         "avg_view_pct": 71.2,
         "likes": 89,
-        "comments": 12,
+        "comments": 13,
         "shares": 2,
         "subs_gained": 9,
         "subs_lost": 1
@@ -26,7 +26,7 @@
           },
           {
             "source": "YT_SEARCH",
-            "pct": 5.3
+            "pct": 5.4
           },
           {
             "source": "EXT_URL",
@@ -87,29 +87,29 @@
     },
     "DoggoLogic": {
       "window_days": 28,
-      "start": "2026-11-13",
-      "end": "2026-12-10",
+      "start": "2026-11-14",
+      "end": "2026-12-11",
       "totals": {
-        "views": 8086,
-        "minutes_watched": 1310,
+        "views": 8305,
+        "minutes_watched": 1328,
         "avg_duration_sec": 18.0,
-        "avg_view_pct": 39.4,
-        "likes": 134,
-        "comments": 19,
+        "avg_view_pct": 39.1,
+        "likes": 136,
+        "comments": 20,
         "shares": 1,
         "subs_gained": 14,
         "subs_lost": 3
       },
       "traffic": {
-        "shorts_feed_pct": 95.4,
+        "shorts_feed_pct": 95.3,
         "top_sources": [
           {
             "source": "SHORTS",
-            "pct": 95.4
+            "pct": 95.3
           },
           {
             "source": "YT_SEARCH",
-            "pct": 3.4
+            "pct": 3.5
           },
           {
             "source": "YT_OTHER_PAGE",
@@ -119,9 +119,9 @@
       },
       "verdict": {
         "status": "ok",
-        "eligible": 15,
+        "eligible": 16,
         "needed": 5,
-        "median_avp": 34.4,
+        "median_avp": 34.0,
         "winners": [
           {
             "video_id": "6Cs_C3q5W7c",
@@ -153,25 +153,25 @@
     },
     "MidnightPOV": {
       "window_days": 28,
-      "start": "2026-11-13",
-      "end": "2026-12-10",
+      "start": "2026-11-14",
+      "end": "2026-12-11",
       "totals": {
-        "views": 3346,
-        "minutes_watched": 207,
+        "views": 3350,
+        "minutes_watched": 208,
         "avg_duration_sec": 9.0,
         "avg_view_pct": 91.2,
         "likes": 61,
-        "comments": 10,
+        "comments": 11,
         "shares": 1,
         "subs_gained": 2,
         "subs_lost": 0
       },
       "traffic": {
-        "shorts_feed_pct": 95.8,
+        "shorts_feed_pct": 95.6,
         "top_sources": [
           {
             "source": "SHORTS",
-            "pct": 95.8
+            "pct": 95.6
           },
           {
             "source": "YT_OTHER_PAGE",
@@ -179,7 +179,7 @@
           },
           {
             "source": "YT_SEARCH",
-            "pct": 1.3
+            "pct": 1.4
           }
         ]
       },
@@ -187,7 +187,7 @@
         "status": "ok",
         "eligible": 8,
         "needed": 5,
-        "median_avp": 91.8,
+        "median_avp": 91.9,
         "winners": [
           {
             "video_id": "TyO5ZdbLk2w",
@@ -212,25 +212,25 @@
     },
     "ThePancham": {
       "window_days": 28,
-      "start": "2026-11-13",
-      "end": "2026-12-10",
+      "start": "2026-11-14",
+      "end": "2026-12-11",
       "totals": {
-        "views": 3510,
-        "minutes_watched": 394,
-        "avg_duration_sec": 18.0,
-        "avg_view_pct": 41.3,
-        "likes": 28,
-        "comments": 9,
+        "views": 3561,
+        "minutes_watched": 402,
+        "avg_duration_sec": 19.0,
+        "avg_view_pct": 41.6,
+        "likes": 29,
+        "comments": 10,
         "shares": 2,
         "subs_gained": 7,
         "subs_lost": 1
       },
       "traffic": {
-        "shorts_feed_pct": 95.4,
+        "shorts_feed_pct": 95.5,
         "top_sources": [
           {
             "source": "SHORTS",
-            "pct": 95.4
+            "pct": 95.5
           },
           {
             "source": "YT_SEARCH",
@@ -244,9 +244,9 @@
       },
       "verdict": {
         "status": "ok",
-        "eligible": 9,
+        "eligible": 10,
         "needed": 5,
-        "median_avp": 41.0,
+        "median_avp": 41.1,
         "winners": [
           {
             "video_id": "fw2YRoLby7A",
@@ -255,6 +255,14 @@
             "avp": 89.5,
             "avg_duration_sec": 42.0,
             "subs_gained": 0
+          },
+          {
+            "video_id": "RCsk0X0pXHY",
+            "title": "The 3‑Second Voicemail That Won't Stop Playing 😨 #Shorts",
+            "views": 31,
+            "avp": 69.4,
+            "avg_duration_sec": 31.0,
+            "subs_gained": 0
           }
         ],
         "weak": []
@@ -262,73 +270,91 @@
     },
     "Inside & Beyond": {
       "window_days": 28,
-      "start": "2026-11-13",
-      "end": "2026-12-10",
+      "start": "2026-11-14",
+      "end": "2026-12-11",
       "totals": {
-        "views": 339,
-        "minutes_watched": 58,
-        "avg_duration_sec": 29.0,
-        "avg_view_pct": 58.9,
-        "likes": 11,
-        "comments": 10,
+        "views": 441,
+        "minutes_watched": 70,
+        "avg_duration_sec": 27.0,
+        "avg_view_pct": 56.0,
+        "likes": 14,
+        "comments": 11,
         "shares": 0,
         "subs_gained": 3,
         "subs_lost": 2
       },
       "traffic": {
-        "shorts_feed_pct": 96.8,
+        "shorts_feed_pct": 96.6,
         "top_sources": [
           {
             "source": "SHORTS",
-            "pct": 96.8
+            "pct": 96.6
           },
           {
             "source": "YT_SEARCH",
-            "pct": 2.4
+            "pct": 2.3
           },
           {
-            "source": "EXT_URL",
-            "pct": 0.6
+            "source": "YT_OTHER_PAGE",
+            "pct": 0.5
           }
         ]
       },
       "verdict": {
-        "status": "insufficient_data",
-        "eligible": 4,
+        "status": "ok",
+        "eligible": 5,
         "needed": 5,
-        "winners": [],
+        "median_avp": 50.8,
+        "winners": [
+          {
+            "video_id": "ZZWoaASDBOc",
+            "title": "Can a squid see in total darkness? 🦑 #Shorts",
+            "views": 64,
+            "avp": 70.4,
+            "avg_duration_sec": 31.0,
+            "subs_gained": 2
+          },
+          {
+            "video_id": "102r2jA3rX4",
+            "title": "Impossible Deep‑Sea Wave 🌊 #Shorts",
+            "views": 62,
+            "avp": 63.5,
+            "avg_duration_sec": 31.0,
+            "subs_gained": 0
+          }
+        ],
         "weak": []
       }
     },
     "FlickMind": {
       "window_days": 28,
-      "start": "2026-11-13",
-      "end": "2026-12-10",
+      "start": "2026-11-14",
+      "end": "2026-12-11",
       "totals": {
-        "views": 571,
-        "minutes_watched": 40,
-        "avg_duration_sec": 18.0,
-        "avg_view_pct": 41.5,
+        "views": 584,
+        "minutes_watched": 48,
+        "avg_duration_sec": 22.0,
+        "avg_view_pct": 50.1,
         "likes": 3,
-        "comments": 10,
+        "comments": 11,
         "shares": 0,
         "subs_gained": 1,
         "subs_lost": 1
       },
       "traffic": {
-        "shorts_feed_pct": 87.7,
+        "shorts_feed_pct": 90.8,
         "top_sources": [
           {
             "source": "SHORTS",
-            "pct": 87.7
+            "pct": 90.8
           },
           {
             "source": "YT_SEARCH",
-            "pct": 10.0
+            "pct": 7.0
           },
           {
             "source": "NOTIFICATION",
-            "pct": 1.6
+            "pct": 1.5
           }
         ]
       },
@@ -339,19 +365,19 @@
         "median_avp": 35.0,
         "winners": [
           {
-            "video_id": "_F32bsey2Hw",
-            "title": "Hidden Badge: Waiter’s Secret Unveiled 🍽️ #Shorts",
-            "views": 78,
-            "avp": 78.4,
-            "avg_duration_sec": 31.0,
+            "video_id": "On3gt3d5SNY",
+            "title": "Gotham erupts as a masked vigilante faces a clown terrified of his hidden foe 😱 ",
+            "views": 46,
+            "avp": 138.3,
+            "avg_duration_sec": 63.0,
             "subs_gained": 0
           },
           {
-            "video_id": "XkMp0wOefOU",
-            "title": "What Happens If You Eat ONLY Carrots? 🥕",
-            "views": 37,
-            "avp": 58.3,
-            "avg_duration_sec": 21.0,
+            "video_id": "_F32bsey2Hw",
+            "title": "Hidden Badge: Waiter’s Secret Unveiled 🍽️ #Shorts",
+            "views": 75,
+            "avp": 78.4,
+            "avg_duration_sec": 31.0,
             "subs_gained": 0
           }
         ],
@@ -369,10 +395,10 @@
     },
     "Roughly Smart": {
       "window_days": 28,
-      "start": "2026-11-13",
-      "end": "2026-12-10",
+      "start": "2026-11-14",
+      "end": "2026-12-11",
       "totals": {
-        "views": 1,
+        "views": 5,
         "minutes_watched": 0,
         "avg_duration_sec": 41.0,
         "avg_view_pct": 14.8,
@@ -386,8 +412,12 @@
         "shorts_feed_pct": 0.0,
         "top_sources": [
           {
+            "source": "YT_SEARCH",
+            "pct": 80.0
+          },
+          {
             "source": "EXT_URL",
-            "pct": 100.0
+            "pct": 20.0
           },
           {
             "source": "NO_LINK_OTHER",
@@ -405,8 +435,8 @@
     },
     "BloxTwist": {
       "window_days": 28,
-      "start": "2026-11-13",
-      "end": "2026-12-10",
+      "start": "2026-11-14",
+      "end": "2026-12-11",
       "totals": {
         "views": 5,
         "minutes_watched": 1,
