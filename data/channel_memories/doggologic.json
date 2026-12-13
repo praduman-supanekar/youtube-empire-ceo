@@ -1,6 +1,6 @@
 {
   "schema_version": "5.0.0-stage2",
-  "updated_utc": "2026-12-13T11:00:31Z",
+  "updated_utc": "2026-12-13T16:30:29Z",
   "channel": "DoggoLogic",
   "format": "shorts_comedy_banter",
   "voice_lock": "en-US-AnaNeural + en-US-GuyNeural",
@@ -12,8 +12,8 @@
   "stats": {
     "subs": 12,
     "total_views": 9998,
-    "latest_views": 940,
-    "avg_views": 499.9,
+    "latest_views": 72,
+    "avg_views": 476.1,
     "sync_lag": false
   },
   "ypp_progress": {

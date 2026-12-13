@@ -1,32 +1,7 @@
 {
   "niches": {
     "MidnightPOV": [],
-    "ThePancham": [
-      {
-        "channel_id": "UC4d8L52_i-flkEb2YLRvhAw",
-        "handle": "@sofiehagencomedy",
-        "subs": 9580,
-        "sample_video_views": 2283,
-        "breakout_ratio": 0.238,
-        "discovered_at": "2026-12-13T16:30:31.836965+05:30"
-      },
-      {
-        "channel_id": "UCAYAGs3m-JaLJPyUM4dfHuA",
-        "handle": "@horrorstories9999-w7b",
-        "subs": 28300,
-        "sample_video_views": 5117,
-        "breakout_ratio": 0.181,
-        "discovered_at": "2026-12-13T16:30:31.836958+05:30"
-      },
-      {
-        "channel_id": "UC4H0Ig_-z5EkDDk3MEHFDbg",
-        "handle": "@고라니율",
-        "subs": 328000,
-        "sample_video_views": 5269,
-        "breakout_ratio": 0.016,
-        "discovered_at": "2026-12-13T16:30:31.836935+05:30"
-      }
-    ],
+    "ThePancham": [],
     "Inside & Beyond": [],
     "FlickMind": [
       {
@@ -167,5 +142,5 @@
       }
     ]
   },
-  "updated_at": "2026-12-13T16:30:31.836971+05:30"
+  "updated_at": "2026-12-13T22:00:29.728814+05:30"
 }

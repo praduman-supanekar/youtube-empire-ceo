@@ -1,6 +1,6 @@
 {
   "schema_version": "5.0.0-stage2",
-  "updated_utc": "2026-12-13T11:00:31Z",
+  "updated_utc": "2026-12-13T16:30:29Z",
   "channel": "FlickMind",
   "format": "shorts_thriller_recap",
   "voice_lock": "en-US-SteffanNeural",
@@ -11,16 +11,16 @@
   ],
   "stats": {
     "subs": 6,
-    "total_views": 612,
-    "latest_views": 16,
-    "avg_views": 43.7,
+    "total_views": 626,
+    "latest_views": 0,
+    "avg_views": 41.7,
     "sync_lag": false
   },
   "ypp_progress": {
     "subs_current": 6,
     "subs_target": 1000,
     "subs_pct": 0.6,
-    "views_current": 612,
+    "views_current": 626,
     "views_target": 10000000,
     "views_pct": 0.006
   },

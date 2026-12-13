@@ -1,24 +1,17 @@
 {
   "health": {
-    "checked_at": "2026-12-13T16:30:31.438573+05:30",
+    "checked_at": "2026-12-13T22:00:29.200685+05:30",
     "health_score": 100,
     "status": "HEALTHY",
     "deductions": []
   },
   "publishing": {
-    "checked_at": "2026-12-13T16:30:31.427806+05:30",
+    "checked_at": "2026-12-13T22:00:29.191578+05:30",
     "total_channels": 8,
     "verified_count": 8,
     "failed_count": 0,
     "anomalies": [],
     "channels": [
-      {
-        "channel": "DoggoLogic",
-        "status": "VERIFIED",
-        "privacy": "unknown",
-        "hours_since_upload": null,
-        "issues": []
-      },
       {
         "channel": "MidnightPOV",
         "status": "VERIFIED",
@@ -27,7 +20,7 @@
         "issues": []
       },
       {
-        "channel": "Inside & Beyond",
+        "channel": "DoggoLogic",
         "status": "VERIFIED",
         "privacy": "unknown",
         "hours_since_upload": null,
@@ -41,7 +34,7 @@
         "issues": []
       },
       {
-        "channel": "FlickMind",
+        "channel": "Inside & Beyond",
         "status": "VERIFIED",
         "privacy": "unknown",
         "hours_since_upload": null,
@@ -49,6 +42,13 @@
       },
       {
         "channel": "PanchamDocs",
+        "status": "VERIFIED",
+        "privacy": "unknown",
+        "hours_since_upload": null,
+        "issues": []
+      },
+      {
+        "channel": "FlickMind",
         "status": "VERIFIED",
         "privacy": "unknown",
         "hours_since_upload": null,
@@ -71,7 +71,7 @@
     ]
   },
   "resource_cfo": {
-    "updated_at": "2026-12-13T16:30:31.427839+05:30",
+    "updated_at": "2026-12-13T22:00:29.191609+05:30",
     "budget_inr": 0,
     "strict_zero_cost": true,
     "overall_risk": "LOW",
@@ -126,7 +126,7 @@
     "throttle_recommendations": []
   },
   "repo_drift": {
-    "audited_at": "2026-12-13T16:30:31.428158+05:30",
+    "audited_at": "2026-12-13T22:00:29.191875+05:30",
     "channels_audited": 8,
     "drift_score": 100,
     "findings_count": 0,
@@ -135,15 +135,15 @@
   },
   "backup": {
     "latest": {
-      "timestamp_ist": "2026-12-13T16:30:31.428429+05:30",
-      "archive": "data/backups/empire_backup_20261213_163031.zip",
+      "timestamp_ist": "2026-12-13T22:00:29.192075+05:30",
+      "archive": "data/backups/empire_backup_20261213_220029.zip",
       "file_count": 35,
       "dry_run": false,
-      "manifest_hash": "512fc4b92cc71385e6d5ececbfb21d3304e5a28fa88c3cd18829c1a5a0f89f9d"
+      "manifest_hash": "1752d29d17d494e3f688cad871d2ac9e407c519e0d89f35d39f8cc10545d4124"
     },
     "restore_verified": true,
     "verify_detail": {
-      "archive": "data/backups/empire_backup_20261213_163031.zip",
+      "archive": "data/backups/empire_backup_20261213_220029.zip",
       "verified_files": 35,
       "total_files": 35,
       "mismatches": []

@@ -1,33 +1,33 @@
 {
-  "updated_at": "2026-12-13T16:30:31.442872+05:30",
+  "updated_at": "2026-12-13T22:00:29.204021+05:30",
   "niches_mapped": 8,
   "discovered_today_niche": "ThePancham",
   "live_api_used": true,
   "hottest_breakouts": [
     {
       "channel": "MidnightPOV",
-      "top_multiplier": 75.15,
+      "top_multiplier": 73.37,
       "title": "christmas lofi 🎄 8 hours of cozy holiday music"
     },
     {
-      "channel": "ThePancham",
-      "top_multiplier": 54.0,
-      "title": "3 Disturbing TRUE Thanksgiving Horror Stories"
-    },
-    {
       "channel": "FlickMind",
-      "top_multiplier": 42.41,
+      "top_multiplier": 42.54,
       "title": "¡Este es el héroe más misterioso de Marvel! #movie #recap #shorts"
     },
     {
       "channel": "Inside & Beyond",
-      "top_multiplier": 31.64,
+      "top_multiplier": 31.55,
       "title": "Are Rogue Waves Real?"
     },
     {
-      "channel": "BloxTwist",
-      "top_multiplier": 22.42,
-      "title": "LANKYBOX Playing POPPY PLAYTIME CHAPTER 5!? (FULL GAMEPLAY!)"
+      "channel": "PanchamDocs",
+      "top_multiplier": 21.5,
+      "title": "The Chipotle Bowl Ordering Hack 😏"
+    },
+    {
+      "channel": "DoggoLogic",
+      "top_multiplier": 20.15,
+      "title": "Little One's Spa Time 😴😴😴 #asmr #shibainu #cute #spa"
     }
   ],
   "channel_opportunities": {
@@ -40,27 +40,27 @@
       ],
       "auto_discovered_count": 1,
       "videos_scanned": 24,
-      "outliers_found": 3,
+      "outliers_found": 5,
       "top_outliers": [
         {
           "title": "The Chipotle Bowl Ordering Hack 😏",
-          "views": 9676160,
-          "views_per_hour": 774092.8,
-          "outlier_multiplier": 7.0,
-          "source_handle": "@ZackDFilms"
-        },
-        {
-          "title": "How Spies Hid Secrets In Chess Pieces 🧐",
-          "views": 3780315,
-          "views_per_hour": 103570.3,
-          "outlier_multiplier": 2.74,
+          "views": 18102731,
+          "views_per_hour": 1005707.3,
+          "outlier_multiplier": 21.5,
           "source_handle": "@ZackDFilms"
         },
         {
           "title": "Why Moms Are So Good At Finding Things 🤔",
-          "views": 3572687,
-          "views_per_hour": 216526.5,
-          "outlier_multiplier": 2.59,
+          "views": 4539729,
+          "views_per_hour": 206351.3,
+          "outlier_multiplier": 5.39,
+          "source_handle": "@ZackDFilms"
+        },
+        {
+          "title": "How Spies Hid Secrets In Chess Pieces 🧐",
+          "views": 3876511,
+          "views_per_hour": 92297.9,
+          "outlier_multiplier": 4.6,
           "source_handle": "@ZackDFilms"
         }
       ],
@@ -79,23 +79,23 @@
       "top_outliers": [
         {
           "title": "Little One's Spa Time 😴😴😴 #asmr #shibainu #cute #spa",
-          "views": 2676151,
-          "views_per_hour": 14018.6,
-          "outlier_multiplier": 20.63,
+          "views": 2694705,
+          "views_per_hour": 13720.5,
+          "outlier_multiplier": 20.15,
           "source_handle": "UCwwNiiKdysaFZ1SOeQq74Jg"
         },
         {
           "title": "Special Dogs day🐾🥰💤 #shibainu #pets #asmr #cute",
-          "views": 1828578,
-          "views_per_hour": 2728.4,
-          "outlier_multiplier": 14.1,
+          "views": 1855924,
+          "views_per_hour": 2746.7,
+          "outlier_multiplier": 13.88,
           "source_handle": "UCwwNiiKdysaFZ1SOeQq74Jg"
         },
         {
           "title": "Lord Dogity",
-          "views": 1594111,
-          "views_per_hour": 1490.4,
-          "outlier_multiplier": 12.29,
+          "views": 1596631,
+          "views_per_hour": 1485.1,
+          "outlier_multiplier": 11.94,
           "source_handle": "@RapidLiquid"
         }
       ],
@@ -114,23 +114,23 @@
       "top_outliers": [
         {
           "title": "christmas lofi 🎄 8 hours of cozy holiday music",
-          "views": 805837,
-          "views_per_hour": 2857.6,
-          "outlier_multiplier": 75.15,
+          "views": 812571,
+          "views_per_hour": 2826.3,
+          "outlier_multiplier": 73.37,
           "source_handle": "@LofiGirl"
         },
         {
           "title": "Chillhop Sanctuary ❄️ [cozy beats / winter lofi mix]",
-          "views": 245750,
-          "views_per_hour": 312.3,
-          "outlier_multiplier": 22.92,
+          "views": 246204,
+          "views_per_hour": 310.7,
+          "outlier_multiplier": 22.23,
           "source_handle": "@ChillhopMusic"
         },
         {
           "title": "❄️ Chillhop Essentials · Winter 2026 [relaxing lofi beats / winter mix]",
-          "views": 165710,
-          "views_per_hour": 585.5,
-          "outlier_multiplier": 15.45,
+          "views": 166830,
+          "views_per_hour": 578.3,
+          "outlier_multiplier": 15.06,
           "source_handle": "@ChillhopMusic"
         }
       ],
@@ -143,29 +143,29 @@
         "@BeBusta",
         "@Chills"
       ],
-      "auto_discovered_count": 3,
-      "videos_scanned": 40,
-      "outliers_found": 10,
+      "auto_discovered_count": 0,
+      "videos_scanned": 16,
+      "outliers_found": 7,
       "top_outliers": [
         {
           "title": "3 Disturbing TRUE Thanksgiving Horror Stories",
-          "views": 877965,
-          "views_per_hour": 1872.0,
-          "outlier_multiplier": 54.0,
+          "views": 878392,
+          "views_per_hour": 1851.2,
+          "outlier_multiplier": 4.31,
           "source_handle": "@MrNightmare"
         },
         {
           "title": "3 Terrifying TRUE Hiking Horror Stories",
-          "views": 843200,
-          "views_per_hour": 2248.5,
-          "outlier_multiplier": 51.86,
+          "views": 844537,
+          "views_per_hour": 2219.5,
+          "outlier_multiplier": 4.15,
           "source_handle": "@MrNightmare"
         },
         {
           "title": "4 Disturbing TRUE Scary Stories",
-          "views": 760641,
-          "views_per_hour": 2746.0,
-          "outlier_multiplier": 46.78,
+          "views": 762844,
+          "views_per_hour": 2700.3,
+          "outlier_multiplier": 3.74,
           "source_handle": "@MrNightmare"
         }
       ],
@@ -184,23 +184,23 @@
       "top_outliers": [
         {
           "title": "Are Rogue Waves Real?",
-          "views": 13877896,
-          "views_per_hour": 32349.4,
-          "outlier_multiplier": 31.64,
+          "views": 13931234,
+          "views_per_hour": 32062.7,
+          "outlier_multiplier": 31.55,
           "source_handle": "@Veritasium"
         },
         {
           "title": "This AI Company Has No Shame",
-          "views": 9842693,
-          "views_per_hour": 41706.3,
-          "outlier_multiplier": 22.44,
+          "views": 9917305,
+          "views_per_hour": 41065.4,
+          "outlier_multiplier": 22.46,
           "source_handle": "@Kurzgesagt"
         },
         {
           "title": "Stealth is so much weirder than I thought...",
-          "views": 8553200,
-          "views_per_hour": 61845.3,
-          "outlier_multiplier": 19.5,
+          "views": 8634120,
+          "views_per_hour": 60042.6,
+          "outlier_multiplier": 19.55,
           "source_handle": "@Veritasium"
         }
       ],
@@ -219,23 +219,23 @@
       "top_outliers": [
         {
           "title": "¡Este es el héroe más misterioso de Marvel! #movie #recap #shorts",
-          "views": 1272605,
-          "views_per_hour": 8029.1,
-          "outlier_multiplier": 42.41,
+          "views": 1294815,
+          "views_per_hour": 7895.2,
+          "outlier_multiplier": 42.54,
           "source_handle": "UChvNwa7erT2erDYA1DQF0WA"
         },
         {
           "title": "¡Spider-Man decide abandonar su identidad y volver a la vida normal! #movie #recap #shorts",
-          "views": 553005,
-          "views_per_hour": 4154.8,
-          "outlier_multiplier": 18.43,
+          "views": 565451,
+          "views_per_hour": 4079.7,
+          "outlier_multiplier": 18.58,
           "source_handle": "UChvNwa7erT2erDYA1DQF0WA"
         },
         {
           "title": "¡Este chico tiene el poder de anular las habilidades de otros mutantes! #movie #recap #shorts",
-          "views": 514183,
-          "views_per_hour": 16375.3,
-          "outlier_multiplier": 17.14,
+          "views": 520060,
+          "views_per_hour": 14093.8,
+          "outlier_multiplier": 17.09,
           "source_handle": "UChvNwa7erT2erDYA1DQF0WA"
         }
       ],
@@ -254,23 +254,23 @@
       "top_outliers": [
         {
           "title": "Banned and Controversial Foods",
-          "views": 10443179,
-          "views_per_hour": 437.6,
-          "outlier_multiplier": 11.24,
+          "views": 10443668,
+          "views_per_hour": 437.5,
+          "outlier_multiplier": 11.23,
           "source_handle": "@SamONellaAcademy"
         },
         {
           "title": "Pliny Explains it All: The Historia Naturalis Abridged (Books I-II)",
-          "views": 9550413,
-          "views_per_hour": 554.1,
-          "outlier_multiplier": 10.28,
+          "views": 9550759,
+          "views_per_hour": 554.0,
+          "outlier_multiplier": 10.27,
           "source_handle": "@SamONellaAcademy"
         },
         {
           "title": "Why did MrBeast say that 💀 #filmmaker",
-          "views": 8760355,
-          "views_per_hour": 34957.5,
-          "outlier_multiplier": 9.43,
+          "views": 8761530,
+          "views_per_hour": 34211.4,
+          "outlier_multiplier": 9.42,
           "source_handle": "UC8rsCZVWMe7jt3tHJ4qY-dA"
         }
       ],
@@ -285,27 +285,27 @@
       ],
       "auto_discovered_count": 6,
       "videos_scanned": 48,
-      "outliers_found": 14,
+      "outliers_found": 11,
       "top_outliers": [
         {
           "title": "LANKYBOX Playing POPPY PLAYTIME CHAPTER 5!? (FULL GAMEPLAY!)",
-          "views": 9190002,
-          "views_per_hour": 1294.7,
-          "outlier_multiplier": 22.42,
+          "views": 9195776,
+          "views_per_hour": 1294.5,
+          "outlier_multiplier": 17.0,
           "source_handle": "@LankyBox"
         },
         {
           "title": "Monster?! 😰😂 best compilation version",
-          "views": 7182008,
-          "views_per_hour": 177333.5,
-          "outlier_multiplier": 17.52,
+          "views": 7206094,
+          "views_per_hour": 156654.2,
+          "outlier_multiplier": 13.32,
           "source_handle": "UCrxVKe3y65o-u5jZ-EXby8w"
         },
         {
           "title": "LankyBox FORGOT TO STOP RECORDING in ESCAPE TSUNAMI FOR BRAINROTS!? (SHOCKING TRUTH REVEALED!)",
-          "views": 3294495,
-          "views_per_hour": 443.0,
-          "outlier_multiplier": 8.04,
+          "views": 3296039,
+          "views_per_hour": 442.9,
+          "outlier_multiplier": 6.09,
           "source_handle": "@LankyBox"
         }
       ],
