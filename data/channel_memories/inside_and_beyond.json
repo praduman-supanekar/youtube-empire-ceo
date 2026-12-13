@@ -1,6 +1,6 @@
 {
   "schema_version": "5.0.0-stage2",
-  "updated_utc": "2026-12-12T16:30:26Z",
+  "updated_utc": "2026-12-13T11:00:31Z",
   "channel": "Inside & Beyond",
   "format": "shorts_3d_science",
   "voice_lock": "en-US-EricNeural",
@@ -11,21 +11,22 @@
   ],
   "stats": {
     "subs": 2,
-    "total_views": 494,
-    "latest_views": 16,
-    "avg_views": 35.3,
+    "total_views": 615,
+    "latest_views": 130,
+    "avg_views": 43.9,
     "sync_lag": false
   },
   "ypp_progress": {
     "subs_current": 2,
     "subs_target": 1000,
     "subs_pct": 0.2,
-    "views_current": 494,
+    "views_current": 615,
     "views_target": 10000000,
-    "views_pct": 0.005
+    "views_pct": 0.006
   },
   "winning_patterns": [
-    "Why a Jellyfish Can Survive 11km Deep? 🐙 #Shorts"
+    "Why a Jellyfish Can Survive 11km Deep? 🐙 #Shorts",
+    "What If You Touched a Neutron Star for a Second?"
   ],
   "failure_lessons": []
 }
