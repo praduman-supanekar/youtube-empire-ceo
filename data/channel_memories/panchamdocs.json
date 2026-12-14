@@ -1,6 +1,6 @@
 {
   "schema_version": "5.0.0-stage2",
-  "updated_utc": "2026-12-14T11:00:38Z",
+  "updated_utc": "2026-12-14T16:30:35Z",
   "channel": "PanchamDocs",
   "format": "shorts_3d_documentary",
   "voice_lock": "en-US-BrianMultilingualNeural",
@@ -12,8 +12,8 @@
   "stats": {
     "subs": 8,
     "total_views": 680,
-    "latest_views": 4,
-    "avg_views": 52.3,
+    "latest_views": 10,
+    "avg_views": 48.6,
     "sync_lag": false
   },
   "ypp_progress": {
