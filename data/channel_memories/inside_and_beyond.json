@@ -1,6 +1,6 @@
 {
   "schema_version": "5.0.0-stage2",
-  "updated_utc": "2026-12-13T16:30:29Z",
+  "updated_utc": "2026-12-14T11:00:38Z",
   "channel": "Inside & Beyond",
   "format": "shorts_3d_science",
   "voice_lock": "en-US-EricNeural",
@@ -11,18 +11,18 @@
   ],
   "stats": {
     "subs": 2,
-    "total_views": 629,
-    "latest_views": 11,
-    "avg_views": 41.9,
+    "total_views": 679,
+    "latest_views": 53,
+    "avg_views": 45.3,
     "sync_lag": false
   },
   "ypp_progress": {
     "subs_current": 2,
     "subs_target": 1000,
     "subs_pct": 0.2,
-    "views_current": 629,
+    "views_current": 679,
     "views_target": 10000000,
-    "views_pct": 0.006
+    "views_pct": 0.007
   },
   "winning_patterns": [
     "Why a Jellyfish Can Survive 11km Deep? 🐙 #Shorts",

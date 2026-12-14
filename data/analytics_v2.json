@@ -1,44 +1,44 @@
 {
-  "generated_utc": "2026-12-13T16:30:54Z",
+  "generated_utc": "2026-12-14T11:00:52Z",
   "window_days": 28,
   "channels": {
     "PanchamDocs": {
       "window_days": 28,
-      "start": "2026-11-15",
-      "end": "2026-12-12",
+      "start": "2026-11-16",
+      "end": "2026-12-13",
       "totals": {
-        "views": 2154,
-        "minutes_watched": 808,
+        "views": 2196,
+        "minutes_watched": 813,
         "avg_duration_sec": 38.0,
-        "avg_view_pct": 71.2,
-        "likes": 89,
-        "comments": 14,
+        "avg_view_pct": 70.8,
+        "likes": 90,
+        "comments": 15,
         "shares": 2,
         "subs_gained": 9,
         "subs_lost": 1
       },
       "traffic": {
-        "shorts_feed_pct": 91.2,
+        "shorts_feed_pct": 91.1,
         "top_sources": [
           {
             "source": "SHORTS",
-            "pct": 91.2
+            "pct": 91.1
           },
           {
             "source": "YT_SEARCH",
-            "pct": 5.5
+            "pct": 5.7
           },
           {
             "source": "EXT_URL",
-            "pct": 1.6
+            "pct": 1.5
           }
         ]
       },
       "verdict": {
         "status": "ok",
-        "eligible": 10,
+        "eligible": 11,
         "needed": 5,
-        "median_avp": 76.7,
+        "median_avp": 73.4,
         "winners": [
           {
             "video_id": "2hs0vQGwpwg",
@@ -55,9 +55,25 @@
             "avp": 111.1,
             "avg_duration_sec": 67.0,
             "subs_gained": 4
+          },
+          {
+            "video_id": "wLsT5OSy2VI",
+            "title": "STOP Falling For This historical_mysteries_treasures Trap! #Shorts",
+            "views": 34,
+            "avp": 92.6,
+            "avg_duration_sec": 62.0,
+            "subs_gained": 0
           }
         ],
         "weak": [
+          {
+            "video_id": "Kmwpzk18xX4",
+            "title": "What Became of the $100M Sunken Gold on SS Central America? #Shorts",
+            "views": 37,
+            "avp": 35.5,
+            "avg_duration_sec": 17.0,
+            "subs_gained": 0
+          },
           {
             "video_id": "fjSI5nigKbM",
             "title": "The $200 Doorbell That Costs $1,200 #Shorts",
@@ -73,39 +89,31 @@
             "avp": 45.5,
             "avg_duration_sec": 20.0,
             "subs_gained": 0
-          },
-          {
-            "video_id": "T_I-ewbpc6I",
-            "title": "STOP Falling For This genius_heists_escapes Trap! #Shorts",
-            "views": 50,
-            "avp": 52.8,
-            "avg_duration_sec": 32.0,
-            "subs_gained": 1
           }
         ]
       }
     },
     "DoggoLogic": {
       "window_days": 28,
-      "start": "2026-11-15",
-      "end": "2026-12-12",
+      "start": "2026-11-16",
+      "end": "2026-12-13",
       "totals": {
-        "views": 8664,
-        "minutes_watched": 1384,
+        "views": 8986,
+        "minutes_watched": 1433,
         "avg_duration_sec": 18.0,
-        "avg_view_pct": 38.7,
-        "likes": 140,
-        "comments": 21,
+        "avg_view_pct": 38.4,
+        "likes": 142,
+        "comments": 22,
         "shares": 1,
         "subs_gained": 14,
         "subs_lost": 3
       },
       "traffic": {
-        "shorts_feed_pct": 95.3,
+        "shorts_feed_pct": 95.4,
         "top_sources": [
           {
             "source": "SHORTS",
-            "pct": 95.3
+            "pct": 95.4
           },
           {
             "source": "YT_SEARCH",
@@ -119,9 +127,9 @@
       },
       "verdict": {
         "status": "ok",
-        "eligible": 17,
+        "eligible": 18,
         "needed": 5,
-        "median_avp": 33.9,
+        "median_avp": 34.0,
         "winners": [
           {
             "video_id": "6Cs_C3q5W7c",
@@ -148,22 +156,31 @@
             "subs_gained": 1
           }
         ],
-        "weak": []
+        "weak": [
+          {
+            "video_id": "EbmwmYx-Sks",
+            "title": "I Said No Fries, Then Ate Yours 😂 #Shorts",
+            "views": 414,
+            "avp": 22.4,
+            "avg_duration_sec": 10.0,
+            "subs_gained": 0
+          }
+        ]
       }
     },
     "MidnightPOV": {
       "window_days": 28,
-      "start": "2026-11-15",
-      "end": "2026-12-12",
+      "start": "2026-11-16",
+      "end": "2026-12-13",
       "totals": {
-        "views": 3837,
-        "minutes_watched": 234,
+        "views": 4315,
+        "minutes_watched": 254,
         "avg_duration_sec": 9.0,
-        "avg_view_pct": 90.8,
-        "likes": 62,
-        "comments": 12,
+        "avg_view_pct": 89.7,
+        "likes": 68,
+        "comments": 13,
         "shares": 1,
-        "subs_gained": 2,
+        "subs_gained": 3,
         "subs_lost": 0
       },
       "traffic": {
@@ -179,15 +196,15 @@
           },
           {
             "source": "YT_SEARCH",
-            "pct": 1.4
+            "pct": 1.5
           }
         ]
       },
       "verdict": {
         "status": "ok",
-        "eligible": 9,
+        "eligible": 10,
         "needed": 5,
-        "median_avp": 87.3,
+        "median_avp": 85.7,
         "winners": [
           {
             "video_id": "TyO5ZdbLk2w",
@@ -195,6 +212,14 @@
             "views": 154,
             "avp": 163.7,
             "avg_duration_sec": 16.0,
+            "subs_gained": 0
+          },
+          {
+            "video_id": "5axbll6_WNk",
+            "title": "When the night hears your heart 💫 #Shorts",
+            "views": 139,
+            "avp": 107.9,
+            "avg_duration_sec": 10.0,
             "subs_gained": 0
           }
         ],
@@ -212,15 +237,15 @@
     },
     "ThePancham": {
       "window_days": 28,
-      "start": "2026-11-15",
-      "end": "2026-12-12",
+      "start": "2026-11-16",
+      "end": "2026-12-13",
       "totals": {
-        "views": 3618,
-        "minutes_watched": 408,
-        "avg_duration_sec": 19.0,
-        "avg_view_pct": 41.5,
+        "views": 3688,
+        "minutes_watched": 415,
+        "avg_duration_sec": 18.0,
+        "avg_view_pct": 41.4,
         "likes": 30,
-        "comments": 11,
+        "comments": 12,
         "shares": 2,
         "subs_gained": 7,
         "subs_lost": 1
@@ -234,7 +259,7 @@
           },
           {
             "source": "YT_SEARCH",
-            "pct": 4.3
+            "pct": 4.4
           },
           {
             "source": "YT_CHANNEL",
@@ -244,9 +269,9 @@
       },
       "verdict": {
         "status": "ok",
-        "eligible": 11,
+        "eligible": 12,
         "needed": 5,
-        "median_avp": 40.8,
+        "median_avp": 39.9,
         "winners": [
           {
             "video_id": "fw2YRoLby7A",
@@ -259,7 +284,7 @@
           {
             "video_id": "RCsk0X0pXHY",
             "title": "The 3‑Second Voicemail That Won't Stop Playing 😨 #Shorts",
-            "views": 31,
+            "views": 30,
             "avp": 69.4,
             "avg_duration_sec": 31.0,
             "subs_gained": 0
@@ -270,15 +295,15 @@
     },
     "Inside & Beyond": {
       "window_days": 28,
-      "start": "2026-11-15",
-      "end": "2026-12-12",
+      "start": "2026-11-16",
+      "end": "2026-12-13",
       "totals": {
-        "views": 473,
-        "minutes_watched": 77,
-        "avg_duration_sec": 28.0,
-        "avg_view_pct": 56.4,
+        "views": 498,
+        "minutes_watched": 79,
+        "avg_duration_sec": 27.0,
+        "avg_view_pct": 55.4,
         "likes": 15,
-        "comments": 12,
+        "comments": 13,
         "shares": 0,
         "subs_gained": 3,
         "subs_lost": 2
@@ -292,7 +317,7 @@
           },
           {
             "source": "YT_SEARCH",
-            "pct": 2.5
+            "pct": 2.4
           },
           {
             "source": "YT_OTHER_PAGE",
@@ -302,9 +327,9 @@
       },
       "verdict": {
         "status": "ok",
-        "eligible": 5,
+        "eligible": 6,
         "needed": 5,
-        "median_avp": 50.8,
+        "median_avp": 52.7,
         "winners": [
           {
             "video_id": "ZZWoaASDBOc",
@@ -313,14 +338,6 @@
             "avp": 70.4,
             "avg_duration_sec": 31.0,
             "subs_gained": 2
-          },
-          {
-            "video_id": "102r2jA3rX4",
-            "title": "Impossible Deep‑Sea Wave 🌊 #Shorts",
-            "views": 62,
-            "avp": 63.5,
-            "avg_duration_sec": 31.0,
-            "subs_gained": 0
           }
         ],
         "weak": []
@@ -328,29 +345,29 @@
     },
     "FlickMind": {
       "window_days": 28,
-      "start": "2026-11-15",
-      "end": "2026-12-12",
+      "start": "2026-11-16",
+      "end": "2026-12-13",
       "totals": {
-        "views": 606,
-        "minutes_watched": 47,
-        "avg_duration_sec": 21.0,
-        "avg_view_pct": 49.4,
+        "views": 616,
+        "minutes_watched": 48,
+        "avg_duration_sec": 22.0,
+        "avg_view_pct": 50.7,
         "likes": 3,
-        "comments": 12,
+        "comments": 13,
         "shares": 0,
         "subs_gained": 1,
         "subs_lost": 1
       },
       "traffic": {
-        "shorts_feed_pct": 92.2,
+        "shorts_feed_pct": 93.3,
         "top_sources": [
           {
             "source": "SHORTS",
-            "pct": 92.2
+            "pct": 93.3
           },
           {
             "source": "YT_SEARCH",
-            "pct": 5.8
+            "pct": 4.7
           },
           {
             "source": "NOTIFICATION",
@@ -367,9 +384,17 @@
           {
             "video_id": "On3gt3d5SNY",
             "title": "Gotham erupts as a masked vigilante faces a clown terrified of his hidden foe 😱 ",
-            "views": 50,
+            "views": 51,
             "avp": 118.5,
             "avg_duration_sec": 54.0,
+            "subs_gained": 0
+          },
+          {
+            "video_id": "z6qWUbjW2qo",
+            "title": "The Janitor Who Holds the Villain's Worst Nightmare 😱 #Shorts",
+            "views": 32,
+            "avp": 81.0,
+            "avg_duration_sec": 39.0,
             "subs_gained": 0
           },
           {
@@ -378,14 +403,6 @@
             "views": 75,
             "avp": 78.4,
             "avg_duration_sec": 31.0,
-            "subs_gained": 0
-          },
-          {
-            "video_id": "z6qWUbjW2qo",
-            "title": "The Janitor Who Holds the Villain's Worst Nightmare 😱 #Shorts",
-            "views": 30,
-            "avp": 77.6,
-            "avg_duration_sec": 38.0,
             "subs_gained": 0
           }
         ],
@@ -419,8 +436,8 @@
     },
     "Roughly Smart": {
       "window_days": 28,
-      "start": "2026-11-15",
-      "end": "2026-12-12",
+      "start": "2026-11-16",
+      "end": "2026-12-13",
       "totals": {
         "views": 5,
         "minutes_watched": 0,
@@ -459,8 +476,8 @@
     },
     "BloxTwist": {
       "window_days": 28,
-      "start": "2026-11-15",
-      "end": "2026-12-12",
+      "start": "2026-11-16",
+      "end": "2026-12-13",
       "totals": {
         "views": 5,
         "minutes_watched": 1,
