@@ -1,18 +1,18 @@
 {
-  "generated_utc": "2026-12-14T16:31:23Z",
+  "generated_utc": "2026-12-15T16:30:52Z",
   "window_days": 28,
   "channels": {
     "PanchamDocs": {
       "window_days": 28,
-      "start": "2026-11-16",
-      "end": "2026-12-13",
+      "start": "2026-11-17",
+      "end": "2026-12-14",
       "totals": {
-        "views": 2196,
-        "minutes_watched": 813,
+        "views": 2203,
+        "minutes_watched": 814,
         "avg_duration_sec": 38.0,
-        "avg_view_pct": 70.8,
+        "avg_view_pct": 70.7,
         "likes": 90,
-        "comments": 15,
+        "comments": 16,
         "shares": 2,
         "subs_gained": 9,
         "subs_lost": 1
@@ -26,7 +26,7 @@
           },
           {
             "source": "YT_SEARCH",
-            "pct": 5.7
+            "pct": 5.8
           },
           {
             "source": "EXT_URL",
@@ -69,9 +69,9 @@
           {
             "video_id": "Kmwpzk18xX4",
             "title": "What Became of the $100M Sunken Gold on SS Central America? #Shorts",
-            "views": 37,
-            "avp": 35.5,
-            "avg_duration_sec": 17.0,
+            "views": 38,
+            "avp": 34.1,
+            "avg_duration_sec": 16.0,
             "subs_gained": 0
           },
           {
@@ -95,41 +95,41 @@
     },
     "DoggoLogic": {
       "window_days": 28,
-      "start": "2026-11-16",
-      "end": "2026-12-13",
+      "start": "2026-11-17",
+      "end": "2026-12-14",
       "totals": {
-        "views": 8986,
-        "minutes_watched": 1433,
+        "views": 10032,
+        "minutes_watched": 1612,
         "avg_duration_sec": 18.0,
-        "avg_view_pct": 38.4,
-        "likes": 142,
-        "comments": 22,
+        "avg_view_pct": 39.0,
+        "likes": 163,
+        "comments": 23,
         "shares": 1,
-        "subs_gained": 14,
-        "subs_lost": 3
+        "subs_gained": 16,
+        "subs_lost": 4
       },
       "traffic": {
-        "shorts_feed_pct": 95.4,
+        "shorts_feed_pct": 95.7,
         "top_sources": [
           {
             "source": "SHORTS",
-            "pct": 95.4
+            "pct": 95.7
           },
           {
             "source": "YT_SEARCH",
-            "pct": 3.5
+            "pct": 3.2
           },
           {
             "source": "YT_OTHER_PAGE",
-            "pct": 0.9
+            "pct": 0.8
           }
         ]
       },
       "verdict": {
         "status": "ok",
-        "eligible": 18,
+        "eligible": 19,
         "needed": 5,
-        "median_avp": 34.0,
+        "median_avp": 34.4,
         "winners": [
           {
             "video_id": "6Cs_C3q5W7c",
@@ -160,7 +160,7 @@
           {
             "video_id": "EbmwmYx-Sks",
             "title": "I Said No Fries, Then Ate Yours 😂 #Shorts",
-            "views": 414,
+            "views": 413,
             "avp": 22.4,
             "avg_duration_sec": 10.0,
             "subs_gained": 0
@@ -170,41 +170,41 @@
     },
     "MidnightPOV": {
       "window_days": 28,
-      "start": "2026-11-16",
-      "end": "2026-12-13",
+      "start": "2026-11-17",
+      "end": "2026-12-14",
       "totals": {
-        "views": 4315,
-        "minutes_watched": 254,
+        "views": 4759,
+        "minutes_watched": 280,
         "avg_duration_sec": 9.0,
-        "avg_view_pct": 89.7,
-        "likes": 68,
-        "comments": 13,
+        "avg_view_pct": 92.1,
+        "likes": 70,
+        "comments": 14,
         "shares": 1,
         "subs_gained": 3,
         "subs_lost": 0
       },
       "traffic": {
-        "shorts_feed_pct": 95.7,
+        "shorts_feed_pct": 95.9,
         "top_sources": [
           {
             "source": "SHORTS",
-            "pct": 95.7
+            "pct": 95.9
           },
           {
             "source": "YT_OTHER_PAGE",
-            "pct": 2.2
+            "pct": 2.1
           },
           {
             "source": "YT_SEARCH",
-            "pct": 1.5
+            "pct": 1.4
           }
         ]
       },
       "verdict": {
         "status": "ok",
-        "eligible": 10,
+        "eligible": 11,
         "needed": 5,
-        "median_avp": 85.7,
+        "median_avp": 92.5,
         "winners": [
           {
             "video_id": "TyO5ZdbLk2w",
@@ -212,14 +212,6 @@
             "views": 154,
             "avp": 163.7,
             "avg_duration_sec": 16.0,
-            "subs_gained": 0
-          },
-          {
-            "video_id": "5axbll6_WNk",
-            "title": "When the night hears your heart 💫 #Shorts",
-            "views": 139,
-            "avp": 107.9,
-            "avg_duration_sec": 10.0,
             "subs_gained": 0
           }
         ],
@@ -237,25 +229,25 @@
     },
     "ThePancham": {
       "window_days": 28,
-      "start": "2026-11-16",
-      "end": "2026-12-13",
+      "start": "2026-11-17",
+      "end": "2026-12-14",
       "totals": {
-        "views": 3688,
-        "minutes_watched": 415,
+        "views": 3752,
+        "minutes_watched": 422,
         "avg_duration_sec": 18.0,
         "avg_view_pct": 41.4,
         "likes": 30,
-        "comments": 12,
+        "comments": 13,
         "shares": 2,
-        "subs_gained": 7,
-        "subs_lost": 1
+        "subs_gained": 8,
+        "subs_lost": 2
       },
       "traffic": {
-        "shorts_feed_pct": 95.5,
+        "shorts_feed_pct": 95.4,
         "top_sources": [
           {
             "source": "SHORTS",
-            "pct": 95.5
+            "pct": 95.4
           },
           {
             "source": "YT_SEARCH",
@@ -269,9 +261,9 @@
       },
       "verdict": {
         "status": "ok",
-        "eligible": 12,
+        "eligible": 13,
         "needed": 5,
-        "median_avp": 39.9,
+        "median_avp": 40.8,
         "winners": [
           {
             "video_id": "fw2YRoLby7A",
@@ -295,39 +287,39 @@
     },
     "Inside & Beyond": {
       "window_days": 28,
-      "start": "2026-11-16",
-      "end": "2026-12-13",
+      "start": "2026-11-17",
+      "end": "2026-12-14",
       "totals": {
-        "views": 498,
-        "minutes_watched": 79,
-        "avg_duration_sec": 27.0,
-        "avg_view_pct": 55.4,
-        "likes": 15,
-        "comments": 13,
+        "views": 631,
+        "minutes_watched": 121,
+        "avg_duration_sec": 30.0,
+        "avg_view_pct": 58.9,
+        "likes": 18,
+        "comments": 14,
         "shares": 0,
         "subs_gained": 3,
         "subs_lost": 2
       },
       "traffic": {
-        "shorts_feed_pct": 96.6,
+        "shorts_feed_pct": 97.0,
         "top_sources": [
           {
             "source": "SHORTS",
-            "pct": 96.6
+            "pct": 97.0
           },
           {
             "source": "YT_SEARCH",
-            "pct": 2.4
+            "pct": 2.1
           },
           {
             "source": "YT_OTHER_PAGE",
-            "pct": 0.4
+            "pct": 0.5
           }
         ]
       },
       "verdict": {
         "status": "ok",
-        "eligible": 6,
+        "eligible": 7,
         "needed": 5,
         "median_avp": 52.7,
         "winners": [
@@ -338,6 +330,14 @@
             "avp": 70.4,
             "avg_duration_sec": 31.0,
             "subs_gained": 2
+          },
+          {
+            "video_id": "Occfl9dEODI",
+            "title": "What If You Touched a Neutron Star for a Second? 🌟 #Shorts",
+            "views": 133,
+            "avp": 66.3,
+            "avg_duration_sec": 37.0,
+            "subs_gained": 0
           }
         ],
         "weak": []
@@ -345,25 +345,25 @@
     },
     "FlickMind": {
       "window_days": 28,
-      "start": "2026-11-16",
-      "end": "2026-12-13",
+      "start": "2026-11-17",
+      "end": "2026-12-14",
       "totals": {
-        "views": 616,
-        "minutes_watched": 48,
-        "avg_duration_sec": 22.0,
-        "avg_view_pct": 50.7,
+        "views": 637,
+        "minutes_watched": 50,
+        "avg_duration_sec": 21.0,
+        "avg_view_pct": 49.2,
         "likes": 3,
-        "comments": 13,
+        "comments": 14,
         "shares": 0,
         "subs_gained": 1,
         "subs_lost": 1
       },
       "traffic": {
-        "shorts_feed_pct": 93.3,
+        "shorts_feed_pct": 93.4,
         "top_sources": [
           {
             "source": "SHORTS",
-            "pct": 93.3
+            "pct": 93.4
           },
           {
             "source": "YT_SEARCH",
@@ -371,15 +371,15 @@
           },
           {
             "source": "NOTIFICATION",
-            "pct": 1.5
+            "pct": 1.4
           }
         ]
       },
       "verdict": {
         "status": "ok",
-        "eligible": 9,
+        "eligible": 10,
         "needed": 5,
-        "median_avp": 36.1,
+        "median_avp": 35.0,
         "winners": [
           {
             "video_id": "On3gt3d5SNY",
@@ -414,30 +414,14 @@
             "avp": 21.1,
             "avg_duration_sec": 10.0,
             "subs_gained": 0
-          },
-          {
-            "video_id": "-uL5Qj1eHjQ",
-            "title": "Revenge on the Rooftop: Dating Her Step‑Mom 😈 #Shorts",
-            "views": 66,
-            "avp": 24.6,
-            "avg_duration_sec": 12.0,
-            "subs_gained": 0
-          },
-          {
-            "video_id": "Q-NxymDGZ2k",
-            "title": "One Observation Saves Him 😱 #Shorts",
-            "views": 34,
-            "avp": 25.2,
-            "avg_duration_sec": 10.0,
-            "subs_gained": 0
           }
         ]
       }
     },
     "Roughly Smart": {
       "window_days": 28,
-      "start": "2026-11-16",
-      "end": "2026-12-13",
+      "start": "2026-11-17",
+      "end": "2026-12-14",
       "totals": {
         "views": 5,
         "minutes_watched": 0,
@@ -476,8 +460,8 @@
     },
     "BloxTwist": {
       "window_days": 28,
-      "start": "2026-11-16",
-      "end": "2026-12-13",
+      "start": "2026-11-17",
+      "end": "2026-12-14",
       "totals": {
         "views": 5,
         "minutes_watched": 1,

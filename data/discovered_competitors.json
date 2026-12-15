@@ -5,20 +5,52 @@
     "Inside & Beyond": [],
     "FlickMind": [
       {
-        "channel_id": "UCmGn_awJKwh7vcONkxrPjYA",
-        "handle": "@primiumrecap",
-        "subs": 124000,
-        "sample_video_views": 2280067,
-        "breakout_ratio": 18.388,
-        "discovered_at": "2026-12-07T22:00:34.162228+05:30"
+        "channel_id": "UC7YplK7zHbyHhn1H9K1fJ8A",
+        "handle": "@aditya1",
+        "subs": 8370,
+        "sample_video_views": 5356369,
+        "breakout_ratio": 639.949,
+        "discovered_at": "2026-12-15T22:00:33.295883+05:30"
       },
       {
-        "channel_id": "UChvNwa7erT2erDYA1DQF0WA",
-        "handle": "@moviem-tk9ri",
-        "subs": 102000,
-        "sample_video_views": 1600487,
-        "breakout_ratio": 15.691,
-        "discovered_at": "2026-12-07T22:00:34.162209+05:30"
+        "channel_id": "UCUFuNAR0q6f6eKWyhC0gC7A",
+        "handle": "@wasted.clips67",
+        "subs": 3480,
+        "sample_video_views": 1718065,
+        "breakout_ratio": 493.697,
+        "discovered_at": "2026-12-15T22:00:33.295862+05:30"
+      },
+      {
+        "channel_id": "UCIgRkA5b4bpWxkEoRkSFvfw",
+        "handle": "@hollowcitadel-v5s",
+        "subs": 6630,
+        "sample_video_views": 2221687,
+        "breakout_ratio": 335.096,
+        "discovered_at": "2026-12-15T22:00:33.295875+05:30"
+      },
+      {
+        "channel_id": "UCM8I0XqQYWvzi1X5tdI19HQ",
+        "handle": "@reynaldabagg",
+        "subs": 13400,
+        "sample_video_views": 2675095,
+        "breakout_ratio": 199.634,
+        "discovered_at": "2026-12-15T22:00:33.295867+05:30"
+      },
+      {
+        "channel_id": "UCyQK0EzCwgd7t2-20mgsOmg",
+        "handle": "@movieecho-g6h",
+        "subs": 11000,
+        "sample_video_views": 1782135,
+        "breakout_ratio": 162.012,
+        "discovered_at": "2026-12-15T22:00:33.295887+05:30"
+      },
+      {
+        "channel_id": "UCdvkcaUI6WPV6uSr_fkKhWw",
+        "handle": "@aestheticstelugu",
+        "subs": 7760,
+        "sample_video_views": 1181770,
+        "breakout_ratio": 152.29,
+        "discovered_at": "2026-12-15T22:00:33.295845+05:30"
       }
     ],
     "Roughly Smart": [
@@ -142,5 +174,5 @@
       }
     ]
   },
-  "updated_at": "2026-12-14T22:00:36.364999+05:30"
+  "updated_at": "2026-12-15T22:00:33.295895+05:30"
 }
