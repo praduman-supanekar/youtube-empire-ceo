@@ -1,12 +1,12 @@
 {
   "health": {
-    "checked_at": "2026-12-16T22:00:38.807614+05:30",
+    "checked_at": "2026-12-17T16:30:54.111594+05:30",
     "health_score": 100,
     "status": "HEALTHY",
     "deductions": []
   },
   "publishing": {
-    "checked_at": "2026-12-16T22:00:38.792245+05:30",
+    "checked_at": "2026-12-17T16:30:54.102559+05:30",
     "total_channels": 8,
     "verified_count": 8,
     "failed_count": 0,
@@ -27,14 +27,14 @@
         "issues": []
       },
       {
-        "channel": "PanchamDocs",
+        "channel": "Inside & Beyond",
         "status": "VERIFIED",
         "privacy": "unknown",
         "hours_since_upload": null,
         "issues": []
       },
       {
-        "channel": "Inside & Beyond",
+        "channel": "PanchamDocs",
         "status": "VERIFIED",
         "privacy": "unknown",
         "hours_since_upload": null,
@@ -71,17 +71,17 @@
     ]
   },
   "resource_cfo": {
-    "updated_at": "2026-12-16T22:00:38.792273+05:30",
+    "updated_at": "2026-12-17T16:30:54.102583+05:30",
     "budget_inr": 0,
     "strict_zero_cost": true,
     "overall_risk": "LOW",
     "quotas": {
       "github_actions_min_monthly": {
-        "used": 576.0,
+        "used": 612.0,
         "limit": 2000.0,
         "unit": "min",
         "period": "monthly",
-        "utilization_pct": 28.8,
+        "utilization_pct": 30.6,
         "projected_pct": 54.0,
         "risk": "LOW"
       },
@@ -126,7 +126,7 @@
     "throttle_recommendations": []
   },
   "repo_drift": {
-    "audited_at": "2026-12-16T22:00:38.792581+05:30",
+    "audited_at": "2026-12-17T16:30:54.102819+05:30",
     "channels_audited": 8,
     "drift_score": 100,
     "findings_count": 0,
@@ -135,15 +135,15 @@
   },
   "backup": {
     "latest": {
-      "timestamp_ist": "2026-12-16T22:00:38.792838+05:30",
-      "archive": "data/backups/empire_backup_20261216_220038.zip",
+      "timestamp_ist": "2026-12-17T16:30:54.102980+05:30",
+      "archive": "data/backups/empire_backup_20261217_163054.zip",
       "file_count": 35,
       "dry_run": false,
-      "manifest_hash": "e2768e15a739bec2b53bc63c471c8750e6bc19433ebfed97c3c20320296339f1"
+      "manifest_hash": "4bf945c6154e7d63aa0b762d3681b78793e88796c542572326c7363382a147c9"
     },
     "restore_verified": true,
     "verify_detail": {
-      "archive": "data/backups/empire_backup_20261216_220038.zip",
+      "archive": "data/backups/empire_backup_20261217_163054.zip",
       "verified_files": 35,
       "total_files": 35,
       "mismatches": []

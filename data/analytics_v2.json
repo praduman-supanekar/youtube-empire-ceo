@@ -1,18 +1,18 @@
 {
-  "generated_utc": "2026-12-16T16:30:53Z",
+  "generated_utc": "2026-12-17T11:01:17Z",
   "window_days": 28,
   "channels": {
     "PanchamDocs": {
       "window_days": 28,
-      "start": "2026-11-18",
-      "end": "2026-12-15",
+      "start": "2026-11-19",
+      "end": "2026-12-16",
       "totals": {
-        "views": 2209,
-        "minutes_watched": 815,
+        "views": 2222,
+        "minutes_watched": 817,
         "avg_duration_sec": 38.0,
         "avg_view_pct": 70.5,
         "likes": 90,
-        "comments": 17,
+        "comments": 18,
         "shares": 2,
         "subs_gained": 9,
         "subs_lost": 1
@@ -69,7 +69,7 @@
           {
             "video_id": "Kmwpzk18xX4",
             "title": "What Became of the $100M Sunken Gold on SS Central America? #Shorts",
-            "views": 37,
+            "views": 38,
             "avp": 34.1,
             "avg_duration_sec": 16.0,
             "subs_gained": 0
@@ -95,15 +95,15 @@
     },
     "DoggoLogic": {
       "window_days": 28,
-      "start": "2026-11-18",
-      "end": "2026-12-15",
+      "start": "2026-11-19",
+      "end": "2026-12-16",
       "totals": {
-        "views": 10289,
-        "minutes_watched": 1661,
+        "views": 10764,
+        "minutes_watched": 1748,
         "avg_duration_sec": 18.0,
-        "avg_view_pct": 38.7,
-        "likes": 167,
-        "comments": 24,
+        "avg_view_pct": 38.1,
+        "likes": 176,
+        "comments": 25,
         "shares": 1,
         "subs_gained": 16,
         "subs_lost": 4
@@ -117,7 +117,7 @@
           },
           {
             "source": "YT_SEARCH",
-            "pct": 3.3
+            "pct": 3.2
           },
           {
             "source": "YT_OTHER_PAGE",
@@ -127,9 +127,9 @@
       },
       "verdict": {
         "status": "ok",
-        "eligible": 20,
+        "eligible": 21,
         "needed": 5,
-        "median_avp": 34.0,
+        "median_avp": 33.5,
         "winners": [
           {
             "video_id": "6Cs_C3q5W7c",
@@ -170,15 +170,15 @@
     },
     "MidnightPOV": {
       "window_days": 28,
-      "start": "2026-11-18",
-      "end": "2026-12-15",
+      "start": "2026-11-19",
+      "end": "2026-12-16",
       "totals": {
-        "views": 4896,
-        "minutes_watched": 287,
+        "views": 5013,
+        "minutes_watched": 291,
         "avg_duration_sec": 9.0,
-        "avg_view_pct": 92.3,
-        "likes": 72,
-        "comments": 16,
+        "avg_view_pct": 91.8,
+        "likes": 73,
+        "comments": 17,
         "shares": 1,
         "subs_gained": 3,
         "subs_lost": 0
@@ -196,15 +196,15 @@
           },
           {
             "source": "YT_SEARCH",
-            "pct": 1.4
+            "pct": 1.5
           }
         ]
       },
       "verdict": {
         "status": "ok",
-        "eligible": 12,
+        "eligible": 13,
         "needed": 5,
-        "median_avp": 97.5,
+        "median_avp": 92.5,
         "winners": [
           {
             "video_id": "TyO5ZdbLk2w",
@@ -225,11 +225,11 @@
             "subs_gained": 0
           },
           {
-            "video_id": "CbVOru-vyM4",
-            "title": "Cancelled plans? The universe is lying 😏 #Shorts",
-            "views": 341,
-            "avp": 65.5,
-            "avg_duration_sec": 6.0,
+            "video_id": "1c196mUhLf4",
+            "title": "Empty train platform secret 👀 #Shorts",
+            "views": 118,
+            "avp": 57.2,
+            "avg_duration_sec": 5.0,
             "subs_gained": 0
           }
         ]
@@ -237,29 +237,29 @@
     },
     "ThePancham": {
       "window_days": 28,
-      "start": "2026-11-18",
-      "end": "2026-12-15",
+      "start": "2026-11-19",
+      "end": "2026-12-16",
       "totals": {
-        "views": 3837,
-        "minutes_watched": 432,
-        "avg_duration_sec": 18.0,
-        "avg_view_pct": 41.5,
+        "views": 3856,
+        "minutes_watched": 436,
+        "avg_duration_sec": 19.0,
+        "avg_view_pct": 41.9,
         "likes": 30,
-        "comments": 14,
+        "comments": 15,
         "shares": 2,
         "subs_gained": 8,
         "subs_lost": 2
       },
       "traffic": {
-        "shorts_feed_pct": 95.5,
+        "shorts_feed_pct": 95.4,
         "top_sources": [
           {
             "source": "SHORTS",
-            "pct": 95.5
+            "pct": 95.4
           },
           {
             "source": "YT_SEARCH",
-            "pct": 4.3
+            "pct": 4.5
           },
           {
             "source": "YT_CHANNEL",
@@ -288,6 +288,14 @@
             "avp": 69.4,
             "avg_duration_sec": 31.0,
             "subs_gained": 0
+          },
+          {
+            "video_id": "tl5c2gPb9kA",
+            "title": "Why Does the Motel Clerk’s Rule 3 Keep Guests Awake? 🕯️ #Shorts",
+            "views": 81,
+            "avp": 66.7,
+            "avg_duration_sec": 27.0,
+            "subs_gained": 0
           }
         ],
         "weak": []
@@ -295,29 +303,29 @@
     },
     "Inside & Beyond": {
       "window_days": 28,
-      "start": "2026-11-18",
-      "end": "2026-12-15",
+      "start": "2026-11-19",
+      "end": "2026-12-16",
       "totals": {
-        "views": 695,
-        "minutes_watched": 145,
-        "avg_duration_sec": 31.0,
-        "avg_view_pct": 59.9,
-        "likes": 19,
-        "comments": 15,
+        "views": 726,
+        "minutes_watched": 150,
+        "avg_duration_sec": 30.0,
+        "avg_view_pct": 58.3,
+        "likes": 20,
+        "comments": 16,
         "shares": 0,
         "subs_gained": 3,
         "subs_lost": 2
       },
       "traffic": {
-        "shorts_feed_pct": 97.0,
+        "shorts_feed_pct": 97.1,
         "top_sources": [
           {
             "source": "SHORTS",
-            "pct": 97.0
+            "pct": 97.1
           },
           {
             "source": "YT_SEARCH",
-            "pct": 2.0
+            "pct": 1.9
           },
           {
             "source": "YT_OTHER_PAGE",
@@ -329,36 +337,36 @@
         "status": "ok",
         "eligible": 8,
         "needed": 5,
-        "median_avp": 58.1,
+        "median_avp": 57.9,
         "winners": [],
         "weak": []
       }
     },
     "FlickMind": {
       "window_days": 28,
-      "start": "2026-11-18",
-      "end": "2026-12-15",
+      "start": "2026-11-19",
+      "end": "2026-12-16",
       "totals": {
-        "views": 687,
+        "views": 696,
         "minutes_watched": 54,
         "avg_duration_sec": 21.0,
-        "avg_view_pct": 48.1,
+        "avg_view_pct": 47.5,
         "likes": 3,
-        "comments": 15,
+        "comments": 16,
         "shares": 0,
         "subs_gained": 1,
         "subs_lost": 1
       },
       "traffic": {
-        "shorts_feed_pct": 93.6,
+        "shorts_feed_pct": 94.1,
         "top_sources": [
           {
             "source": "SHORTS",
-            "pct": 93.6
+            "pct": 94.1
           },
           {
             "source": "YT_SEARCH",
-            "pct": 4.5
+            "pct": 3.9
           },
           {
             "source": "NOTIFICATION",
@@ -368,9 +376,9 @@
       },
       "verdict": {
         "status": "ok",
-        "eligible": 11,
+        "eligible": 12,
         "needed": 5,
-        "median_avp": 33.8,
+        "median_avp": 35.0,
         "winners": [
           {
             "video_id": "On3gt3d5SNY",
@@ -401,7 +409,7 @@
           {
             "video_id": "7F2xYuKc7nI",
             "title": "The Parcel with the Wrong Tracking Number 🔍 #Shorts",
-            "views": 31,
+            "views": 36,
             "avp": 19.7,
             "avg_duration_sec": 8.0,
             "subs_gained": 0
@@ -419,8 +427,8 @@
     },
     "Roughly Smart": {
       "window_days": 28,
-      "start": "2026-11-18",
-      "end": "2026-12-15",
+      "start": "2026-11-19",
+      "end": "2026-12-16",
       "totals": {
         "views": 5,
         "minutes_watched": 0,
@@ -459,8 +467,8 @@
     },
     "BloxTwist": {
       "window_days": 28,
-      "start": "2026-11-18",
-      "end": "2026-12-15",
+      "start": "2026-11-19",
+      "end": "2026-12-16",
       "totals": {
         "views": 5,
         "minutes_watched": 1,
