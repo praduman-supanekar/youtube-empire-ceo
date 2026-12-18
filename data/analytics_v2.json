@@ -1,44 +1,44 @@
 {
-  "generated_utc": "2026-12-17T16:30:57Z",
+  "generated_utc": "2026-12-18T11:01:09Z",
   "window_days": 28,
   "channels": {
     "PanchamDocs": {
       "window_days": 28,
-      "start": "2026-11-19",
-      "end": "2026-12-16",
+      "start": "2026-11-20",
+      "end": "2026-12-17",
       "totals": {
-        "views": 2222,
-        "minutes_watched": 817,
+        "views": 2374,
+        "minutes_watched": 867,
         "avg_duration_sec": 38.0,
-        "avg_view_pct": 70.5,
+        "avg_view_pct": 70.8,
         "likes": 90,
-        "comments": 18,
+        "comments": 19,
         "shares": 2,
         "subs_gained": 9,
         "subs_lost": 1
       },
       "traffic": {
-        "shorts_feed_pct": 90.9,
+        "shorts_feed_pct": 91.2,
         "top_sources": [
           {
             "source": "SHORTS",
-            "pct": 90.9
+            "pct": 91.2
           },
           {
             "source": "YT_SEARCH",
-            "pct": 5.9
+            "pct": 5.7
           },
           {
             "source": "EXT_URL",
-            "pct": 1.6
+            "pct": 1.5
           }
         ]
       },
       "verdict": {
         "status": "ok",
-        "eligible": 11,
+        "eligible": 12,
         "needed": 5,
-        "median_avp": 73.4,
+        "median_avp": 75.0,
         "winners": [
           {
             "video_id": "2hs0vQGwpwg",
@@ -55,14 +55,6 @@
             "avp": 111.1,
             "avg_duration_sec": 67.0,
             "subs_gained": 4
-          },
-          {
-            "video_id": "wLsT5OSy2VI",
-            "title": "STOP Falling For This historical_mysteries_treasures Trap! #Shorts",
-            "views": 34,
-            "avp": 92.6,
-            "avg_duration_sec": 62.0,
-            "subs_gained": 0
           }
         ],
         "weak": [
@@ -95,25 +87,25 @@
     },
     "DoggoLogic": {
       "window_days": 28,
-      "start": "2026-11-19",
-      "end": "2026-12-16",
+      "start": "2026-11-20",
+      "end": "2026-12-17",
       "totals": {
-        "views": 10764,
-        "minutes_watched": 1748,
+        "views": 11136,
+        "minutes_watched": 1808,
         "avg_duration_sec": 18.0,
-        "avg_view_pct": 38.1,
-        "likes": 176,
-        "comments": 25,
+        "avg_view_pct": 38.0,
+        "likes": 180,
+        "comments": 26,
         "shares": 1,
         "subs_gained": 16,
         "subs_lost": 4
       },
       "traffic": {
-        "shorts_feed_pct": 95.7,
+        "shorts_feed_pct": 95.8,
         "top_sources": [
           {
             "source": "SHORTS",
-            "pct": 95.7
+            "pct": 95.8
           },
           {
             "source": "YT_SEARCH",
@@ -121,15 +113,15 @@
           },
           {
             "source": "YT_OTHER_PAGE",
-            "pct": 0.8
+            "pct": 0.9
           }
         ]
       },
       "verdict": {
         "status": "ok",
-        "eligible": 21,
+        "eligible": 22,
         "needed": 5,
-        "median_avp": 33.5,
+        "median_avp": 34.0,
         "winners": [
           {
             "video_id": "6Cs_C3q5W7c",
@@ -170,25 +162,25 @@
     },
     "MidnightPOV": {
       "window_days": 28,
-      "start": "2026-11-19",
-      "end": "2026-12-16",
+      "start": "2026-11-20",
+      "end": "2026-12-17",
       "totals": {
-        "views": 5013,
-        "minutes_watched": 291,
+        "views": 5168,
+        "minutes_watched": 297,
         "avg_duration_sec": 9.0,
-        "avg_view_pct": 91.8,
-        "likes": 73,
-        "comments": 17,
+        "avg_view_pct": 91.7,
+        "likes": 75,
+        "comments": 18,
         "shares": 1,
         "subs_gained": 3,
         "subs_lost": 0
       },
       "traffic": {
-        "shorts_feed_pct": 95.9,
+        "shorts_feed_pct": 95.8,
         "top_sources": [
           {
             "source": "SHORTS",
-            "pct": 95.9
+            "pct": 95.8
           },
           {
             "source": "YT_OTHER_PAGE",
@@ -196,15 +188,15 @@
           },
           {
             "source": "YT_SEARCH",
-            "pct": 1.5
+            "pct": 1.6
           }
         ]
       },
       "verdict": {
         "status": "ok",
-        "eligible": 13,
+        "eligible": 14,
         "needed": 5,
-        "median_avp": 92.5,
+        "median_avp": 88.1,
         "winners": [
           {
             "video_id": "TyO5ZdbLk2w",
@@ -237,15 +229,15 @@
     },
     "ThePancham": {
       "window_days": 28,
-      "start": "2026-11-19",
-      "end": "2026-12-16",
+      "start": "2026-11-20",
+      "end": "2026-12-17",
       "totals": {
-        "views": 3856,
-        "minutes_watched": 436,
+        "views": 3872,
+        "minutes_watched": 439,
         "avg_duration_sec": 19.0,
-        "avg_view_pct": 41.9,
+        "avg_view_pct": 42.1,
         "likes": 30,
-        "comments": 15,
+        "comments": 16,
         "shares": 2,
         "subs_gained": 8,
         "subs_lost": 2
@@ -303,70 +295,104 @@
     },
     "Inside & Beyond": {
       "window_days": 28,
-      "start": "2026-11-19",
-      "end": "2026-12-16",
+      "start": "2026-11-20",
+      "end": "2026-12-17",
       "totals": {
-        "views": 726,
-        "minutes_watched": 150,
+        "views": 771,
+        "minutes_watched": 151,
         "avg_duration_sec": 30.0,
-        "avg_view_pct": 58.3,
+        "avg_view_pct": 57.5,
         "likes": 20,
-        "comments": 16,
+        "comments": 17,
         "shares": 0,
         "subs_gained": 3,
         "subs_lost": 2
       },
       "traffic": {
-        "shorts_feed_pct": 97.1,
+        "shorts_feed_pct": 96.4,
         "top_sources": [
           {
             "source": "SHORTS",
-            "pct": 97.1
+            "pct": 96.4
           },
           {
             "source": "YT_SEARCH",
-            "pct": 1.9
+            "pct": 2.2
           },
           {
-            "source": "YT_OTHER_PAGE",
-            "pct": 0.6
+            "source": "NO_LINK_OTHER",
+            "pct": 0.5
           }
         ]
       },
       "verdict": {
         "status": "ok",
-        "eligible": 8,
+        "eligible": 10,
         "needed": 5,
-        "median_avp": 57.9,
-        "winners": [],
-        "weak": []
+        "median_avp": 51.8,
+        "winners": [
+          {
+            "video_id": "ZZWoaASDBOc",
+            "title": "Can a squid see in total darkness? 🦑 #Shorts",
+            "views": 64,
+            "avp": 70.4,
+            "avg_duration_sec": 31.0,
+            "subs_gained": 2
+          },
+          {
+            "video_id": "Occfl9dEODI",
+            "title": "What If You Touched a Neutron Star for a Second? 🌟 #Shorts",
+            "views": 144,
+            "avp": 66.5,
+            "avg_duration_sec": 37.0,
+            "subs_gained": 0
+          }
+        ],
+        "weak": [
+          {
+            "video_id": "z2UhCGS1ZUM",
+            "title": "Why Do Your Eyes Twitch When You’re Tired? 👀 #Shorts",
+            "views": 44,
+            "avp": 18.6,
+            "avg_duration_sec": 9.0,
+            "subs_gained": 0
+          },
+          {
+            "video_id": "b5X1zUDsjgo",
+            "title": "What If a Tungsten Rod Hit Earth at Orbital Speed? 🚀 #Shorts",
+            "views": 30,
+            "avp": 33.9,
+            "avg_duration_sec": 19.0,
+            "subs_gained": 0
+          }
+        ]
       }
     },
     "FlickMind": {
       "window_days": 28,
-      "start": "2026-11-19",
-      "end": "2026-12-16",
+      "start": "2026-11-20",
+      "end": "2026-12-17",
       "totals": {
-        "views": 696,
-        "minutes_watched": 54,
-        "avg_duration_sec": 21.0,
-        "avg_view_pct": 47.5,
+        "views": 691,
+        "minutes_watched": 53,
+        "avg_duration_sec": 20.0,
+        "avg_view_pct": 46.5,
         "likes": 3,
-        "comments": 16,
+        "comments": 17,
         "shares": 0,
         "subs_gained": 1,
         "subs_lost": 1
       },
       "traffic": {
-        "shorts_feed_pct": 94.1,
+        "shorts_feed_pct": 94.8,
         "top_sources": [
           {
             "source": "SHORTS",
-            "pct": 94.1
+            "pct": 94.8
           },
           {
             "source": "YT_SEARCH",
-            "pct": 3.9
+            "pct": 3.2
           },
           {
             "source": "NOTIFICATION",
@@ -409,7 +435,7 @@
           {
             "video_id": "7F2xYuKc7nI",
             "title": "The Parcel with the Wrong Tracking Number 🔍 #Shorts",
-            "views": 36,
+            "views": 35,
             "avp": 19.7,
             "avg_duration_sec": 8.0,
             "subs_gained": 0
@@ -427,8 +453,8 @@
     },
     "Roughly Smart": {
       "window_days": 28,
-      "start": "2026-11-19",
-      "end": "2026-12-16",
+      "start": "2026-11-20",
+      "end": "2026-12-17",
       "totals": {
         "views": 5,
         "minutes_watched": 0,
@@ -467,8 +493,8 @@
     },
     "BloxTwist": {
       "window_days": 28,
-      "start": "2026-11-19",
-      "end": "2026-12-16",
+      "start": "2026-11-20",
+      "end": "2026-12-17",
       "totals": {
         "views": 5,
         "minutes_watched": 1,
