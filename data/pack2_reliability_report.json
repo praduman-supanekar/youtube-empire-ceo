@@ -1,24 +1,17 @@
 {
   "health": {
-    "checked_at": "2026-12-18T16:30:38.532404+05:30",
+    "checked_at": "2026-12-18T22:00:36.733072+05:30",
     "health_score": 100,
     "status": "HEALTHY",
     "deductions": []
   },
   "publishing": {
-    "checked_at": "2026-12-18T16:30:38.516945+05:30",
+    "checked_at": "2026-12-18T22:00:36.721528+05:30",
     "total_channels": 8,
     "verified_count": 8,
     "failed_count": 0,
     "anomalies": [],
     "channels": [
-      {
-        "channel": "MidnightPOV",
-        "status": "VERIFIED",
-        "privacy": "unknown",
-        "hours_since_upload": null,
-        "issues": []
-      },
       {
         "channel": "DoggoLogic",
         "status": "VERIFIED",
@@ -27,7 +20,14 @@
         "issues": []
       },
       {
-        "channel": "Inside & Beyond",
+        "channel": "MidnightPOV",
+        "status": "VERIFIED",
+        "privacy": "unknown",
+        "hours_since_upload": null,
+        "issues": []
+      },
+      {
+        "channel": "ThePancham",
         "status": "VERIFIED",
         "privacy": "unknown",
         "hours_since_upload": null,
@@ -41,7 +41,7 @@
         "issues": []
       },
       {
-        "channel": "ThePancham",
+        "channel": "Inside & Beyond",
         "status": "VERIFIED",
         "privacy": "unknown",
         "hours_since_upload": null,
@@ -71,7 +71,7 @@
     ]
   },
   "resource_cfo": {
-    "updated_at": "2026-12-18T16:30:38.516972+05:30",
+    "updated_at": "2026-12-18T22:00:36.721562+05:30",
     "budget_inr": 0,
     "strict_zero_cost": true,
     "overall_risk": "LOW",
@@ -126,7 +126,7 @@
     "throttle_recommendations": []
   },
   "repo_drift": {
-    "audited_at": "2026-12-18T16:30:38.517258+05:30",
+    "audited_at": "2026-12-18T22:00:36.721856+05:30",
     "channels_audited": 8,
     "drift_score": 100,
     "findings_count": 0,
@@ -135,15 +135,15 @@
   },
   "backup": {
     "latest": {
-      "timestamp_ist": "2026-12-18T16:30:38.517500+05:30",
-      "archive": "data/backups/empire_backup_20261218_163038.zip",
+      "timestamp_ist": "2026-12-18T22:00:36.722056+05:30",
+      "archive": "data/backups/empire_backup_20261218_220036.zip",
       "file_count": 35,
       "dry_run": false,
-      "manifest_hash": "866bcae063c3524695e992325123b9a94a1991358e869175d9048fd9966cd978"
+      "manifest_hash": "93e4a7514f32135d307ea1644fce992cdbfa2d4691cc89087c70db1dddb61c4f"
     },
     "restore_verified": true,
     "verify_detail": {
-      "archive": "data/backups/empire_backup_20261218_163038.zip",
+      "archive": "data/backups/empire_backup_20261218_220036.zip",
       "verified_files": 35,
       "total_files": 35,
       "mismatches": []
