@@ -1,6 +1,6 @@
 {
   "schema_version": "5.0.0-stage2",
-  "updated_utc": "2026-12-18T16:30:36Z",
+  "updated_utc": "2026-12-19T11:00:40Z",
   "channel": "PanchamDocs",
   "format": "shorts_3d_documentary",
   "voice_lock": "en-US-BrianMultilingualNeural",
@@ -11,18 +11,18 @@
   ],
   "stats": {
     "subs": 8,
-    "total_views": 874,
+    "total_views": 843,
     "latest_views": 2,
-    "avg_views": 54.6,
+    "avg_views": 52.7,
     "sync_lag": false
   },
   "ypp_progress": {
     "subs_current": 8,
     "subs_target": 1000,
     "subs_pct": 0.8,
-    "views_current": 874,
+    "views_current": 843,
     "views_target": 10000000,
-    "views_pct": 0.009
+    "views_pct": 0.008
   },
   "winning_patterns": [
     "Amber Room Mystery: Nazi Loot Vanishes in 1945 #"

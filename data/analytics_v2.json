@@ -1,18 +1,18 @@
 {
-  "generated_utc": "2026-12-18T16:30:56Z",
+  "generated_utc": "2026-12-19T11:01:22Z",
   "window_days": 28,
   "channels": {
     "PanchamDocs": {
       "window_days": 28,
-      "start": "2026-11-20",
-      "end": "2026-12-17",
+      "start": "2026-11-21",
+      "end": "2026-12-18",
       "totals": {
-        "views": 2374,
-        "minutes_watched": 867,
+        "views": 2382,
+        "minutes_watched": 873,
         "avg_duration_sec": 38.0,
-        "avg_view_pct": 70.8,
+        "avg_view_pct": 71.1,
         "likes": 90,
-        "comments": 19,
+        "comments": 20,
         "shares": 2,
         "subs_gained": 9,
         "subs_lost": 1
@@ -38,7 +38,7 @@
         "status": "ok",
         "eligible": 12,
         "needed": 5,
-        "median_avp": 75.0,
+        "median_avp": 75.1,
         "winners": [
           {
             "video_id": "2hs0vQGwpwg",
@@ -87,41 +87,41 @@
     },
     "DoggoLogic": {
       "window_days": 28,
-      "start": "2026-11-20",
-      "end": "2026-12-17",
+      "start": "2026-11-21",
+      "end": "2026-12-18",
       "totals": {
-        "views": 11136,
-        "minutes_watched": 1808,
-        "avg_duration_sec": 18.0,
-        "avg_view_pct": 38.0,
-        "likes": 180,
-        "comments": 26,
+        "views": 11936,
+        "minutes_watched": 1877,
+        "avg_duration_sec": 17.0,
+        "avg_view_pct": 37.7,
+        "likes": 192,
+        "comments": 27,
         "shares": 1,
         "subs_gained": 16,
         "subs_lost": 4
       },
       "traffic": {
-        "shorts_feed_pct": 95.8,
+        "shorts_feed_pct": 95.9,
         "top_sources": [
           {
             "source": "SHORTS",
-            "pct": 95.8
+            "pct": 95.9
           },
           {
             "source": "YT_SEARCH",
-            "pct": 3.2
+            "pct": 3.0
           },
           {
             "source": "YT_OTHER_PAGE",
-            "pct": 0.9
+            "pct": 0.8
           }
         ]
       },
       "verdict": {
         "status": "ok",
-        "eligible": 22,
+        "eligible": 23,
         "needed": 5,
-        "median_avp": 34.0,
+        "median_avp": 33.5,
         "winners": [
           {
             "video_id": "6Cs_C3q5W7c",
@@ -152,8 +152,8 @@
           {
             "video_id": "EbmwmYx-Sks",
             "title": "I Said No Fries, Then Ate Yours 😂 #Shorts",
-            "views": 412,
-            "avp": 22.4,
+            "views": 414,
+            "avp": 22.3,
             "avg_duration_sec": 10.0,
             "subs_gained": 0
           }
@@ -162,41 +162,41 @@
     },
     "MidnightPOV": {
       "window_days": 28,
-      "start": "2026-11-20",
-      "end": "2026-12-17",
+      "start": "2026-11-21",
+      "end": "2026-12-18",
       "totals": {
-        "views": 5168,
-        "minutes_watched": 297,
+        "views": 5681,
+        "minutes_watched": 318,
         "avg_duration_sec": 9.0,
-        "avg_view_pct": 91.7,
-        "likes": 75,
-        "comments": 18,
+        "avg_view_pct": 89.8,
+        "likes": 81,
+        "comments": 19,
         "shares": 1,
         "subs_gained": 3,
         "subs_lost": 0
       },
       "traffic": {
-        "shorts_feed_pct": 95.8,
+        "shorts_feed_pct": 95.9,
         "top_sources": [
           {
             "source": "SHORTS",
-            "pct": 95.8
+            "pct": 95.9
           },
           {
             "source": "YT_OTHER_PAGE",
-            "pct": 2.1
+            "pct": 2.0
           },
           {
             "source": "YT_SEARCH",
-            "pct": 1.6
+            "pct": 1.5
           }
         ]
       },
       "verdict": {
         "status": "ok",
-        "eligible": 14,
+        "eligible": 15,
         "needed": 5,
-        "median_avp": 88.1,
+        "median_avp": 83.7,
         "winners": [
           {
             "video_id": "TyO5ZdbLk2w",
@@ -204,6 +204,22 @@
             "views": 154,
             "avp": 163.7,
             "avg_duration_sec": 16.0,
+            "subs_gained": 0
+          },
+          {
+            "video_id": "5axbll6_WNk",
+            "title": "When the night hears your heart 💫 #Shorts",
+            "views": 139,
+            "avp": 107.9,
+            "avg_duration_sec": 10.0,
+            "subs_gained": 0
+          },
+          {
+            "video_id": "DtLM9JBjFx8",
+            "title": "Cancel culture in your head 🌙 #Shorts",
+            "views": 800,
+            "avp": 107.5,
+            "avg_duration_sec": 10.0,
             "subs_gained": 0
           }
         ],
@@ -219,7 +235,7 @@
           {
             "video_id": "1c196mUhLf4",
             "title": "Empty train platform secret 👀 #Shorts",
-            "views": 118,
+            "views": 114,
             "avp": 57.2,
             "avg_duration_sec": 5.0,
             "subs_gained": 0
@@ -229,25 +245,25 @@
     },
     "ThePancham": {
       "window_days": 28,
-      "start": "2026-11-20",
-      "end": "2026-12-17",
+      "start": "2026-11-21",
+      "end": "2026-12-18",
       "totals": {
-        "views": 3872,
-        "minutes_watched": 439,
+        "views": 3878,
+        "minutes_watched": 441,
         "avg_duration_sec": 19.0,
         "avg_view_pct": 42.1,
         "likes": 30,
-        "comments": 16,
+        "comments": 17,
         "shares": 2,
         "subs_gained": 8,
         "subs_lost": 2
       },
       "traffic": {
-        "shorts_feed_pct": 95.4,
+        "shorts_feed_pct": 95.3,
         "top_sources": [
           {
             "source": "SHORTS",
-            "pct": 95.4
+            "pct": 95.3
           },
           {
             "source": "YT_SEARCH",
@@ -295,33 +311,33 @@
     },
     "Inside & Beyond": {
       "window_days": 28,
-      "start": "2026-11-20",
-      "end": "2026-12-17",
+      "start": "2026-11-21",
+      "end": "2026-12-18",
       "totals": {
-        "views": 771,
-        "minutes_watched": 151,
+        "views": 781,
+        "minutes_watched": 153,
         "avg_duration_sec": 30.0,
-        "avg_view_pct": 57.5,
+        "avg_view_pct": 57.0,
         "likes": 20,
-        "comments": 17,
+        "comments": 18,
         "shares": 0,
         "subs_gained": 3,
         "subs_lost": 2
       },
       "traffic": {
-        "shorts_feed_pct": 96.4,
+        "shorts_feed_pct": 96.3,
         "top_sources": [
           {
             "source": "SHORTS",
-            "pct": 96.4
+            "pct": 96.3
           },
           {
             "source": "YT_SEARCH",
             "pct": 2.2
           },
           {
-            "source": "NO_LINK_OTHER",
-            "pct": 0.5
+            "source": "YT_OTHER_PAGE",
+            "pct": 0.6
           }
         ]
       },
@@ -370,29 +386,29 @@
     },
     "FlickMind": {
       "window_days": 28,
-      "start": "2026-11-20",
-      "end": "2026-12-17",
+      "start": "2026-11-21",
+      "end": "2026-12-18",
       "totals": {
-        "views": 691,
+        "views": 694,
         "minutes_watched": 53,
         "avg_duration_sec": 20.0,
-        "avg_view_pct": 46.5,
+        "avg_view_pct": 45.9,
         "likes": 3,
-        "comments": 17,
+        "comments": 18,
         "shares": 0,
         "subs_gained": 1,
         "subs_lost": 1
       },
       "traffic": {
-        "shorts_feed_pct": 94.8,
+        "shorts_feed_pct": 94.7,
         "top_sources": [
           {
             "source": "SHORTS",
-            "pct": 94.8
+            "pct": 94.7
           },
           {
             "source": "YT_SEARCH",
-            "pct": 3.2
+            "pct": 3.3
           },
           {
             "source": "NOTIFICATION",
@@ -453,8 +469,8 @@
     },
     "Roughly Smart": {
       "window_days": 28,
-      "start": "2026-11-20",
-      "end": "2026-12-17",
+      "start": "2026-11-21",
+      "end": "2026-12-18",
       "totals": {
         "views": 5,
         "minutes_watched": 0,
@@ -493,8 +509,8 @@
     },
     "BloxTwist": {
       "window_days": 28,
-      "start": "2026-11-20",
-      "end": "2026-12-17",
+      "start": "2026-11-21",
+      "end": "2026-12-18",
       "totals": {
         "views": 5,
         "minutes_watched": 1,

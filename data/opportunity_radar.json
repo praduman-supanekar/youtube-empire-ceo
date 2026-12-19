@@ -1,33 +1,33 @@
 {
-  "updated_at": "2026-12-18T22:00:36.737053+05:30",
+  "updated_at": "2026-12-19T16:30:40.601429+05:30",
   "niches_mapped": 8,
-  "discovered_today_niche": "PanchamDocs",
+  "discovered_today_niche": "DoggoLogic",
   "live_api_used": true,
   "hottest_breakouts": [
     {
-      "channel": "PanchamDocs",
-      "top_multiplier": 84.01,
-      "title": "They Disguised McDonald's As Organic Food 😬"
+      "channel": "DoggoLogic",
+      "top_multiplier": 64.53,
+      "title": "Lord Dogity"
     },
     {
       "channel": "Roughly Smart",
-      "top_multiplier": 46.5,
+      "top_multiplier": 47.79,
       "title": "I Was So Nervous to do this..."
     },
     {
-      "channel": "Inside & Beyond",
-      "top_multiplier": 32.82,
-      "title": "Are Rogue Waves Real?"
-    },
-    {
       "channel": "FlickMind",
-      "top_multiplier": 30.88,
+      "top_multiplier": 37.15,
       "title": "4 Secrets Rockstar Hid in GTA 6"
     },
     {
-      "channel": "MidnightPOV",
-      "top_multiplier": 19.3,
-      "title": "cozy winter music ❄️ lofi beats to study / relax to"
+      "channel": "Inside & Beyond",
+      "top_multiplier": 33.04,
+      "title": "Are Rogue Waves Real?"
+    },
+    {
+      "channel": "PanchamDocs",
+      "top_multiplier": 27.0,
+      "title": "What Too Much Tuna Does To Your Body 😱"
     }
   ],
   "channel_opportunities": {
@@ -40,31 +40,31 @@
       ],
       "auto_discovered_count": 4,
       "videos_scanned": 40,
-      "outliers_found": 18,
+      "outliers_found": 17,
       "top_outliers": [
         {
-          "title": "They Disguised McDonald's As Organic Food 😬",
-          "views": 5531743,
-          "views_per_hour": 204879.4,
-          "outlier_multiplier": 84.01,
-          "source_handle": "@ZackDFilms"
-        },
-        {
-          "title": "How Seal Guts Became Waterproof Parkas 😮",
-          "views": 5100895,
-          "views_per_hour": 121449.9,
-          "outlier_multiplier": 77.46,
-          "source_handle": "@ZackDFilms"
-        },
-        {
           "title": "What Too Much Tuna Does To Your Body 😱",
-          "views": 3303075,
-          "views_per_hour": 165153.8,
-          "outlier_multiplier": 50.16,
+          "views": 4040552,
+          "views_per_hour": 104949.4,
+          "outlier_multiplier": 27.0,
+          "source_handle": "@ZackDFilms"
+        },
+        {
+          "title": "Husband Builds Rotating House For His Wife 🤯",
+          "views": 3632033,
+          "views_per_hour": 99507.8,
+          "outlier_multiplier": 24.27,
+          "source_handle": "@ZackDFilms"
+        },
+        {
+          "title": "How The Krukenberg Hand Surgery Works 🤨",
+          "views": 2884084,
+          "views_per_hour": 198902.3,
+          "outlier_multiplier": 19.27,
           "source_handle": "@ZackDFilms"
         }
       ],
-      "recommended_directive_angle": "They Disguised McDonald's As Organic Food 😬"
+      "recommended_directive_angle": "What Too Much Tuna Does To Your Body 😱"
     },
     "DoggoLogic": {
       "niche_label": "Funny Dog Banter & Pet POV",
@@ -75,31 +75,31 @@
       ],
       "auto_discovered_count": 5,
       "videos_scanned": 48,
-      "outliers_found": 9,
+      "outliers_found": 22,
       "top_outliers": [
         {
-          "title": "The Incredible Transformation Of A Shiba After 3 Months 😳 | Scholar De Hen",
-          "views": 3478731,
-          "views_per_hour": 23269.1,
-          "outlier_multiplier": 18.22,
-          "source_handle": "UCoUZAByK_-hHkJIbl9eBBew"
+          "title": "Lord Dogity",
+          "views": 1686957,
+          "views_per_hour": 1390.0,
+          "outlier_multiplier": 64.53,
+          "source_handle": "@RapidLiquid"
         },
         {
-          "title": "Little One's Spa Time 😴😴😴 #asmr #shibainu #cute #spa",
-          "views": 3016994,
-          "views_per_hour": 9535.4,
-          "outlier_multiplier": 15.81,
-          "source_handle": "UCwwNiiKdysaFZ1SOeQq74Jg"
+          "title": "Todd on his way to heal everyone's broken heart ❤️‍🩹",
+          "views": 1522287,
+          "views_per_hour": 2457.3,
+          "outlier_multiplier": 58.23,
+          "source_handle": "@TuckerBudzyn"
         },
         {
-          "title": "Special Dogs day🐾🥰💤 #shibainu #pets #asmr #cute",
-          "views": 2025712,
-          "views_per_hour": 2545.8,
-          "outlier_multiplier": 10.61,
-          "source_handle": "UCwwNiiKdysaFZ1SOeQq74Jg"
+          "title": "GAJRA WALA || FULL VIDEO || SHIBA || SHABNAM || PALU || NIRMALA || NEW SANTALI VIDEO 2026 - 2027",
+          "views": 1321707,
+          "views_per_hour": 2986.9,
+          "outlier_multiplier": 50.55,
+          "source_handle": "UCtFe9IQ-0Cqurj2uhUZeKkg"
         }
       ],
-      "recommended_directive_angle": "The Incredible Transformation Of A Shiba After 3 Months 😳 | Scholar De Hen"
+      "recommended_directive_angle": "Lord Dogity"
     },
     "MidnightPOV": {
       "niche_label": "Late Night Aesthetic & Relatable POV",
@@ -110,27 +110,27 @@
       ],
       "auto_discovered_count": 0,
       "videos_scanned": 24,
-      "outliers_found": 8,
+      "outliers_found": 7,
       "top_outliers": [
         {
           "title": "cozy winter music ❄️ lofi beats to study / relax to",
-          "views": 373341,
-          "views_per_hour": 3889.0,
-          "outlier_multiplier": 19.3,
+          "views": 417370,
+          "views_per_hour": 3645.2,
+          "outlier_multiplier": 19.29,
           "source_handle": "@LofiGirl"
         },
         {
           "title": "Chillhop Sanctuary ❄️ [cozy beats / winter lofi mix]",
-          "views": 262194,
-          "views_per_hour": 287.3,
-          "outlier_multiplier": 13.56,
+          "views": 264300,
+          "views_per_hour": 283.9,
+          "outlier_multiplier": 12.22,
           "source_handle": "@ChillhopMusic"
         },
         {
           "title": "❄️ Chillhop Essentials · Winter 2026 [relaxing lofi beats / winter mix]",
-          "views": 194286,
-          "views_per_hour": 475.6,
-          "outlier_multiplier": 10.05,
+          "views": 197350,
+          "views_per_hour": 462.2,
+          "outlier_multiplier": 9.12,
           "source_handle": "@ChillhopMusic"
         }
       ],
@@ -145,27 +145,27 @@
       ],
       "auto_discovered_count": 0,
       "videos_scanned": 16,
-      "outliers_found": 7,
+      "outliers_found": 6,
       "top_outliers": [
         {
           "title": "10 Scariest TRUE Stories of 2026",
-          "views": 917731,
-          "views_per_hour": 4476.7,
-          "outlier_multiplier": 5.28,
+          "views": 949770,
+          "views_per_hour": 4249.5,
+          "outlier_multiplier": 3.66,
           "source_handle": "@MrNightmare"
         },
         {
           "title": "4 Disturbing TRUE Scary Stories",
-          "views": 807722,
-          "views_per_hour": 2006.8,
-          "outlier_multiplier": 4.65,
+          "views": 814110,
+          "views_per_hour": 1933.8,
+          "outlier_multiplier": 3.14,
           "source_handle": "@MrNightmare"
         },
         {
           "title": "4 Disturbing TRUE Scary Stories",
-          "views": 790911,
-          "views_per_hour": 3372.8,
-          "outlier_multiplier": 4.55,
+          "views": 808643,
+          "views_per_hour": 3196.2,
+          "outlier_multiplier": 3.12,
           "source_handle": "@MrNightmare"
         }
       ],
@@ -184,23 +184,23 @@
       "top_outliers": [
         {
           "title": "Are Rogue Waves Real?",
-          "views": 15118686,
-          "views_per_hour": 27265.4,
-          "outlier_multiplier": 32.82,
+          "views": 15262250,
+          "views_per_hour": 26635.7,
+          "outlier_multiplier": 33.04,
           "source_handle": "@Veritasium"
         },
         {
           "title": "This AI Company Has No Shame",
-          "views": 11151664,
-          "views_per_hour": 30848.3,
-          "outlier_multiplier": 24.21,
+          "views": 11241254,
+          "views_per_hour": 29582.2,
+          "outlier_multiplier": 24.33,
           "source_handle": "@Kurzgesagt"
         },
         {
           "title": "Stealth is so much weirder than I thought...",
-          "views": 9737672,
-          "views_per_hour": 36913.1,
-          "outlier_multiplier": 21.14,
+          "views": 9850339,
+          "views_per_hour": 34893.2,
+          "outlier_multiplier": 21.32,
           "source_handle": "@Veritasium"
         }
       ],
@@ -219,23 +219,23 @@
       "top_outliers": [
         {
           "title": "4 Secrets Rockstar Hid in GTA 6",
-          "views": 901924,
-          "views_per_hour": 13109.4,
-          "outlier_multiplier": 30.88,
+          "views": 965821,
+          "views_per_hour": 11063.2,
+          "outlier_multiplier": 37.15,
+          "source_handle": "UCUFuNAR0q6f6eKWyhC0gC7A"
+        },
+        {
+          "title": "How to Get a Pet Tiger for Free in GTA 6",
+          "views": 608118,
+          "views_per_hour": 16003.1,
+          "outlier_multiplier": 23.39,
           "source_handle": "UCUFuNAR0q6f6eKWyhC0gC7A"
         },
         {
           "title": "He Got Revenge On His Ex Girlfriend By Dating Her Step Mom",
-          "views": 494291,
-          "views_per_hour": 45.3,
-          "outlier_multiplier": 16.92,
-          "source_handle": "@StoryRecapped"
-        },
-        {
-          "title": "Actress Falls In Love W/ Her On Screen Dad But Gets Pregnant",
-          "views": 382475,
-          "views_per_hour": 37.9,
-          "outlier_multiplier": 13.1,
+          "views": 494361,
+          "views_per_hour": 45.2,
+          "outlier_multiplier": 19.01,
           "source_handle": "@StoryRecapped"
         }
       ],
@@ -254,23 +254,23 @@
       "top_outliers": [
         {
           "title": "I Was So Nervous to do this...",
-          "views": 26657858,
-          "views_per_hour": 50316.8,
-          "outlier_multiplier": 46.5,
+          "views": 27454190,
+          "views_per_hour": 50062.3,
+          "outlier_multiplier": 47.79,
           "source_handle": "UCTf4yfhWYZWh2ZdOxFt42zQ"
         },
         {
           "title": "Banned and Controversial Foods",
-          "views": 10460641,
-          "views_per_hour": 436.0,
-          "outlier_multiplier": 18.24,
+          "views": 10463264,
+          "views_per_hour": 435.8,
+          "outlier_multiplier": 18.22,
           "source_handle": "@SamONellaAcademy"
         },
         {
           "title": "Pliny Explains it All: The Historia Naturalis Abridged (Books I-II)",
-          "views": 9561487,
-          "views_per_hour": 550.8,
-          "outlier_multiplier": 16.68,
+          "views": 9563398,
+          "views_per_hour": 550.3,
+          "outlier_multiplier": 16.65,
           "source_handle": "@SamONellaAcademy"
         }
       ],
@@ -285,27 +285,27 @@
       ],
       "auto_discovered_count": 4,
       "videos_scanned": 47,
-      "outliers_found": 7,
+      "outliers_found": 9,
       "top_outliers": [
         {
           "title": "LANKYBOX Playing POPPY PLAYTIME CHAPTER 5!? (FULL GAMEPLAY!)",
-          "views": 9289045,
-          "views_per_hour": 1285.9,
-          "outlier_multiplier": 16.42,
+          "views": 9304787,
+          "views_per_hour": 1284.8,
+          "outlier_multiplier": 17.26,
           "source_handle": "@LankyBox"
         },
         {
           "title": "LankyBox FORGOT TO STOP RECORDING in ESCAPE TSUNAMI FOR BRAINROTS!? (SHOCKING TRUTH REVEALED!)",
-          "views": 3331387,
-          "views_per_hour": 440.6,
-          "outlier_multiplier": 5.89,
+          "views": 3336739,
+          "views_per_hour": 440.2,
+          "outlier_multiplier": 6.19,
           "source_handle": "@LankyBox"
         },
         {
           "title": "UNBOXING 100 GIANT MYSTERY HEADS! (ROBLOX, LILO & STITCH, LANKYBOX, FNAF, & MORE!)",
-          "views": 2200816,
-          "views_per_hour": 295.1,
-          "outlier_multiplier": 3.89,
+          "views": 2204411,
+          "views_per_hour": 294.9,
+          "outlier_multiplier": 4.09,
           "source_handle": "@LankyBox"
         }
       ],
