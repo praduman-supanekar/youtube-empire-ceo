@@ -1,26 +1,26 @@
 {
   "health": {
-    "checked_at": "2026-12-20T16:31:05.318488+05:30",
+    "checked_at": "2026-12-20T22:00:34.086033+05:30",
     "health_score": 100,
     "status": "HEALTHY",
     "deductions": []
   },
   "publishing": {
-    "checked_at": "2026-12-20T16:31:05.306527+05:30",
+    "checked_at": "2026-12-20T22:00:34.070285+05:30",
     "total_channels": 8,
     "verified_count": 8,
     "failed_count": 0,
     "anomalies": [],
     "channels": [
       {
-        "channel": "MidnightPOV",
+        "channel": "DoggoLogic",
         "status": "VERIFIED",
         "privacy": "unknown",
         "hours_since_upload": null,
         "issues": []
       },
       {
-        "channel": "DoggoLogic",
+        "channel": "MidnightPOV",
         "status": "VERIFIED",
         "privacy": "unknown",
         "hours_since_upload": null,
@@ -71,7 +71,7 @@
     ]
   },
   "resource_cfo": {
-    "updated_at": "2026-12-20T16:31:05.306555+05:30",
+    "updated_at": "2026-12-20T22:00:34.070316+05:30",
     "budget_inr": 0,
     "strict_zero_cost": true,
     "overall_risk": "LOW",
@@ -126,7 +126,7 @@
     "throttle_recommendations": []
   },
   "repo_drift": {
-    "audited_at": "2026-12-20T16:31:05.306928+05:30",
+    "audited_at": "2026-12-20T22:00:34.070647+05:30",
     "channels_audited": 8,
     "drift_score": 100,
     "findings_count": 0,
@@ -135,15 +135,15 @@
   },
   "backup": {
     "latest": {
-      "timestamp_ist": "2026-12-20T16:31:05.307148+05:30",
-      "archive": "data/backups/empire_backup_20261220_163105.zip",
+      "timestamp_ist": "2026-12-20T22:00:34.070880+05:30",
+      "archive": "data/backups/empire_backup_20261220_220034.zip",
       "file_count": 35,
       "dry_run": false,
-      "manifest_hash": "1cf21fa2321eff6a969294d46e3b9689c35d76114e5df59fa1ed88c75b4eb7dd"
+      "manifest_hash": "89de84791009c48925f4bcc47f0262cda349aa6344aac227c3e3c27230491d14"
     },
     "restore_verified": true,
     "verify_detail": {
-      "archive": "data/backups/empire_backup_20261220_163105.zip",
+      "archive": "data/backups/empire_backup_20261220_220034.zip",
       "verified_files": 35,
       "total_files": 35,
       "mismatches": []

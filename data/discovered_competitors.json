@@ -1,39 +1,6 @@
 {
   "niches": {
-    "MidnightPOV": [
-      {
-        "channel_id": "UCShuogYiHw43JQ6MGollVCA",
-        "handle": "@nannoasmr",
-        "subs": 468000,
-        "sample_video_views": 2497429,
-        "breakout_ratio": 5.336,
-        "discovered_at": "2026-12-20T16:31:05.786069+05:30"
-      },
-      {
-        "channel_id": "UCFUWVLGE849OP_rqs8q14Fw",
-        "handle": "@daft_cz",
-        "subs": 7510,
-        "sample_video_views": 14728,
-        "breakout_ratio": 1.961,
-        "discovered_at": "2026-12-20T16:31:05.786053+05:30"
-      },
-      {
-        "channel_id": "UCktH4TDcbPbh0K0xhroQ2QA",
-        "handle": "@3amthoughtsdiary",
-        "subs": 7130,
-        "sample_video_views": 8887,
-        "breakout_ratio": 1.246,
-        "discovered_at": "2026-12-20T16:31:05.786061+05:30"
-      },
-      {
-        "channel_id": "UCQMpBvDl5LPmHAeCY8Eqiqg",
-        "handle": "@tashasdivineguidance7302",
-        "subs": 92700,
-        "sample_video_views": 23253,
-        "breakout_ratio": 0.251,
-        "discovered_at": "2026-12-20T16:31:05.786035+05:30"
-      }
-    ],
+    "MidnightPOV": [],
     "ThePancham": [],
     "Inside & Beyond": [],
     "FlickMind": [
@@ -215,5 +182,5 @@
       }
     ]
   },
-  "updated_at": "2026-12-20T16:31:05.786080+05:30"
+  "updated_at": "2026-12-20T22:00:34.764229+05:30"
 }

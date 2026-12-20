@@ -2,19 +2,6 @@
   "schema_version": "5.0.0",
   "entries": [
     {
-      "decision_id": "dec_5838f459dd",
-      "timestamp_utc": "2026-12-08T11:01:13Z",
-      "channel": "ThePancham",
-      "trigger": "nightly_health",
-      "problem": "Run #47842651342 failed attempt 2",
-      "chosen_action": "escalate_to_owner",
-      "permission_level": "LEVEL_1_AUTONOMOUS",
-      "confidence": 0.92,
-      "reason": "Repeat failure — blind retry stopped",
-      "result": "Escalated",
-      "dry_run": false
-    },
-    {
       "decision_id": "dec_64ff40cbaa",
       "timestamp_utc": "2026-12-08T11:01:15Z",
       "channel": "ThePancham",
@@ -1559,6 +1546,19 @@
       "confidence": 0.5,
       "reason": "very small sample (<3 videos)",
       "result": "Sync HTTP 404",
+      "dry_run": false
+    },
+    {
+      "decision_id": "dec_980a55d395",
+      "timestamp_utc": "2026-12-20T16:31:01Z",
+      "channel": "Roughly Smart",
+      "trigger": "nightly_health",
+      "problem": "Run #50586225553 failed attempt 2",
+      "chosen_action": "escalate_to_owner",
+      "permission_level": "LEVEL_1_AUTONOMOUS",
+      "confidence": 0.92,
+      "reason": "Repeat failure — blind retry stopped",
+      "result": "Escalated",
       "dry_run": false
     }
   ],
