@@ -1,6 +1,6 @@
 {
   "schema_version": "5.0.0-stage2",
-  "updated_utc": "2026-12-19T16:31:05Z",
+  "updated_utc": "2026-12-20T11:01:05Z",
   "channel": "DoggoLogic",
   "format": "shorts_comedy_banter",
   "voice_lock": "en-US-AnaNeural + en-US-GuyNeural",
@@ -10,19 +10,19 @@
     "5-photo Q3 rotation"
   ],
   "stats": {
-    "subs": 12,
-    "total_views": 12093,
-    "latest_views": 117,
-    "avg_views": 465.1,
+    "subs": 13,
+    "total_views": 12293,
+    "latest_views": 235,
+    "avg_views": 455.3,
     "sync_lag": false
   },
   "ypp_progress": {
-    "subs_current": 12,
+    "subs_current": 13,
     "subs_target": 1000,
-    "subs_pct": 1.2,
-    "views_current": 12093,
+    "subs_pct": 1.3,
+    "views_current": 12293,
     "views_target": 10000000,
-    "views_pct": 0.121
+    "views_pct": 0.123
   },
   "winning_patterns": [],
   "failure_lessons": []

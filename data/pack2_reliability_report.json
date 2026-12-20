@@ -1,12 +1,12 @@
 {
   "health": {
-    "checked_at": "2026-12-19T22:01:05.345053+05:30",
+    "checked_at": "2026-12-20T16:31:05.318488+05:30",
     "health_score": 100,
     "status": "HEALTHY",
     "deductions": []
   },
   "publishing": {
-    "checked_at": "2026-12-19T22:01:05.333029+05:30",
+    "checked_at": "2026-12-20T16:31:05.306527+05:30",
     "total_channels": 8,
     "verified_count": 8,
     "failed_count": 0,
@@ -71,17 +71,17 @@
     ]
   },
   "resource_cfo": {
-    "updated_at": "2026-12-19T22:01:05.333061+05:30",
+    "updated_at": "2026-12-20T16:31:05.306555+05:30",
     "budget_inr": 0,
     "strict_zero_cost": true,
     "overall_risk": "LOW",
     "quotas": {
       "github_actions_min_monthly": {
-        "used": 684.0,
+        "used": 720.0,
         "limit": 2000.0,
         "unit": "min",
         "period": "monthly",
-        "utilization_pct": 34.2,
+        "utilization_pct": 36.0,
         "projected_pct": 54.0,
         "risk": "LOW"
       },
@@ -126,7 +126,7 @@
     "throttle_recommendations": []
   },
   "repo_drift": {
-    "audited_at": "2026-12-19T22:01:05.333508+05:30",
+    "audited_at": "2026-12-20T16:31:05.306928+05:30",
     "channels_audited": 8,
     "drift_score": 100,
     "findings_count": 0,
@@ -135,15 +135,15 @@
   },
   "backup": {
     "latest": {
-      "timestamp_ist": "2026-12-19T22:01:05.333723+05:30",
-      "archive": "data/backups/empire_backup_20261219_220105.zip",
+      "timestamp_ist": "2026-12-20T16:31:05.307148+05:30",
+      "archive": "data/backups/empire_backup_20261220_163105.zip",
       "file_count": 35,
       "dry_run": false,
-      "manifest_hash": "b9c16a9bea13dc5afd931b9e54f01b60eb9690d2db014288ac6b8515a4766717"
+      "manifest_hash": "1cf21fa2321eff6a969294d46e3b9689c35d76114e5df59fa1ed88c75b4eb7dd"
     },
     "restore_verified": true,
     "verify_detail": {
-      "archive": "data/backups/empire_backup_20261219_220105.zip",
+      "archive": "data/backups/empire_backup_20261220_163105.zip",
       "verified_files": 35,
       "total_files": 35,
       "mismatches": []
