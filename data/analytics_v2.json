@@ -1,44 +1,44 @@
 {
-  "generated_utc": "2026-12-20T16:30:50Z",
+  "generated_utc": "2026-12-21T11:01:00Z",
   "window_days": 28,
   "channels": {
     "PanchamDocs": {
       "window_days": 28,
-      "start": "2026-11-22",
-      "end": "2026-12-19",
+      "start": "2026-11-23",
+      "end": "2026-12-20",
       "totals": {
-        "views": 2406,
-        "minutes_watched": 878,
-        "avg_duration_sec": 38.0,
-        "avg_view_pct": 71.0,
-        "likes": 90,
-        "comments": 21,
-        "shares": 2,
+        "views": 1455,
+        "minutes_watched": 694,
+        "avg_duration_sec": 50.0,
+        "avg_view_pct": 82.8,
+        "likes": 70,
+        "comments": 22,
+        "shares": 0,
         "subs_gained": 9,
         "subs_lost": 1
       },
       "traffic": {
-        "shorts_feed_pct": 91.3,
+        "shorts_feed_pct": 88.3,
         "top_sources": [
           {
             "source": "SHORTS",
-            "pct": 91.3
+            "pct": 88.3
           },
           {
             "source": "YT_SEARCH",
-            "pct": 5.7
+            "pct": 8.5
           },
           {
             "source": "EXT_URL",
-            "pct": 1.5
+            "pct": 1.2
           }
         ]
       },
       "verdict": {
         "status": "ok",
-        "eligible": 12,
+        "eligible": 10,
         "needed": 5,
-        "median_avp": 75.1,
+        "median_avp": 78.3,
         "winners": [
           {
             "video_id": "2hs0vQGwpwg",
@@ -67,49 +67,49 @@
             "subs_gained": 0
           },
           {
-            "video_id": "fjSI5nigKbM",
-            "title": "The $200 Doorbell That Costs $1,200 #Shorts",
-            "views": 918,
-            "avp": 44.7,
-            "avg_duration_sec": 19.0,
-            "subs_gained": 0
+            "video_id": "T_I-ewbpc6I",
+            "title": "STOP Falling For This genius_heists_escapes Trap! #Shorts",
+            "views": 50,
+            "avp": 52.8,
+            "avg_duration_sec": 32.0,
+            "subs_gained": 1
           },
           {
-            "video_id": "rMn0zVW8slM",
-            "title": "The $299 Bill That Will Bankrupt You #Shorts",
-            "views": 45,
-            "avp": 45.5,
-            "avg_duration_sec": 20.0,
-            "subs_gained": 0
+            "video_id": "IWKTU2ezrMg",
+            "title": "Hudson River Miracle: 3‑Minute Crash Defying Physics #Shorts",
+            "views": 109,
+            "avp": 54.7,
+            "avg_duration_sec": 41.0,
+            "subs_gained": 2
           }
         ]
       }
     },
     "DoggoLogic": {
       "window_days": 28,
-      "start": "2026-11-22",
-      "end": "2026-12-19",
+      "start": "2026-11-23",
+      "end": "2026-12-20",
       "totals": {
-        "views": 12041,
-        "minutes_watched": 1898,
+        "views": 12124,
+        "minutes_watched": 1906,
         "avg_duration_sec": 17.0,
-        "avg_view_pct": 37.6,
-        "likes": 195,
-        "comments": 28,
+        "avg_view_pct": 37.5,
+        "likes": 196,
+        "comments": 29,
         "shares": 1,
         "subs_gained": 16,
         "subs_lost": 4
       },
       "traffic": {
-        "shorts_feed_pct": 95.8,
+        "shorts_feed_pct": 95.7,
         "top_sources": [
           {
             "source": "SHORTS",
-            "pct": 95.8
+            "pct": 95.7
           },
           {
             "source": "YT_SEARCH",
-            "pct": 3.1
+            "pct": 3.3
           },
           {
             "source": "YT_OTHER_PAGE",
@@ -119,9 +119,9 @@
       },
       "verdict": {
         "status": "ok",
-        "eligible": 24,
+        "eligible": 25,
         "needed": 5,
-        "median_avp": 33.1,
+        "median_avp": 32.7,
         "winners": [
           {
             "video_id": "6Cs_C3q5W7c",
@@ -142,13 +142,21 @@
           {
             "video_id": "aChzsW0pGLQ",
             "title": "Choose Money or Friends? 🤔 #Shorts",
-            "views": 857,
+            "views": 859,
             "avp": 47.5,
             "avg_duration_sec": 23.0,
             "subs_gained": 1
           }
         ],
         "weak": [
+          {
+            "video_id": "7qVMWXM_Cvs",
+            "title": "When Pasta Burns & Zoom Calls Crash 😅 #Shorts",
+            "views": 40,
+            "avp": 18.8,
+            "avg_duration_sec": 10.0,
+            "subs_gained": 0
+          },
           {
             "video_id": "EbmwmYx-Sks",
             "title": "I Said No Fries, Then Ate Yours 😂 #Shorts",
@@ -162,18 +170,18 @@
     },
     "MidnightPOV": {
       "window_days": 28,
-      "start": "2026-11-22",
-      "end": "2026-12-19",
+      "start": "2026-11-23",
+      "end": "2026-12-20",
       "totals": {
-        "views": 5900,
-        "minutes_watched": 327,
+        "views": 5921,
+        "minutes_watched": 328,
         "avg_duration_sec": 8.0,
-        "avg_view_pct": 89.5,
+        "avg_view_pct": 89.4,
         "likes": 83,
-        "comments": 20,
+        "comments": 21,
         "shares": 1,
         "subs_gained": 3,
-        "subs_lost": 0
+        "subs_lost": 1
       },
       "traffic": {
         "shorts_feed_pct": 95.8,
@@ -184,7 +192,7 @@
           },
           {
             "source": "YT_OTHER_PAGE",
-            "pct": 2.1
+            "pct": 2.0
           },
           {
             "source": "YT_SEARCH",
@@ -245,15 +253,15 @@
     },
     "ThePancham": {
       "window_days": 28,
-      "start": "2026-11-22",
-      "end": "2026-12-19",
+      "start": "2026-11-23",
+      "end": "2026-12-20",
       "totals": {
-        "views": 3894,
-        "minutes_watched": 444,
+        "views": 3928,
+        "minutes_watched": 448,
         "avg_duration_sec": 19.0,
         "avg_view_pct": 42.2,
         "likes": 30,
-        "comments": 18,
+        "comments": 19,
         "shares": 2,
         "subs_gained": 8,
         "subs_lost": 2
@@ -277,9 +285,9 @@
       },
       "verdict": {
         "status": "ok",
-        "eligible": 14,
+        "eligible": 15,
         "needed": 5,
-        "median_avp": 40.9,
+        "median_avp": 41.0,
         "winners": [
           {
             "video_id": "fw2YRoLby7A",
@@ -311,25 +319,25 @@
     },
     "Inside & Beyond": {
       "window_days": 28,
-      "start": "2026-11-22",
-      "end": "2026-12-19",
+      "start": "2026-11-23",
+      "end": "2026-12-20",
       "totals": {
-        "views": 810,
-        "minutes_watched": 157,
+        "views": 835,
+        "minutes_watched": 160,
         "avg_duration_sec": 29.0,
-        "avg_view_pct": 56.5,
+        "avg_view_pct": 55.6,
         "likes": 20,
-        "comments": 19,
+        "comments": 20,
         "shares": 0,
         "subs_gained": 3,
         "subs_lost": 2
       },
       "traffic": {
-        "shorts_feed_pct": 96.2,
+        "shorts_feed_pct": 96.3,
         "top_sources": [
           {
             "source": "SHORTS",
-            "pct": 96.2
+            "pct": 96.3
           },
           {
             "source": "YT_SEARCH",
@@ -343,9 +351,9 @@
       },
       "verdict": {
         "status": "ok",
-        "eligible": 10,
+        "eligible": 11,
         "needed": 5,
-        "median_avp": 51.8,
+        "median_avp": 50.8,
         "winners": [
           {
             "video_id": "ZZWoaASDBOc",
@@ -361,6 +369,14 @@
             "views": 144,
             "avp": 66.5,
             "avg_duration_sec": 37.0,
+            "subs_gained": 0
+          },
+          {
+            "video_id": "102r2jA3rX4",
+            "title": "Impossible Deep‑Sea Wave 🌊 #Shorts",
+            "views": 62,
+            "avp": 63.5,
+            "avg_duration_sec": 31.0,
             "subs_gained": 0
           }
         ],
@@ -386,15 +402,15 @@
     },
     "FlickMind": {
       "window_days": 28,
-      "start": "2026-11-22",
-      "end": "2026-12-19",
+      "start": "2026-11-23",
+      "end": "2026-12-20",
       "totals": {
-        "views": 700,
+        "views": 701,
         "minutes_watched": 53,
         "avg_duration_sec": 20.0,
         "avg_view_pct": 45.2,
         "likes": 3,
-        "comments": 19,
+        "comments": 20,
         "shares": 0,
         "subs_gained": 1,
         "subs_lost": 1
@@ -469,8 +485,8 @@
     },
     "Roughly Smart": {
       "window_days": 28,
-      "start": "2026-11-22",
-      "end": "2026-12-19",
+      "start": "2026-11-23",
+      "end": "2026-12-20",
       "totals": {
         "views": 5,
         "minutes_watched": 0,
@@ -509,8 +525,8 @@
     },
     "BloxTwist": {
       "window_days": 28,
-      "start": "2026-11-22",
-      "end": "2026-12-19",
+      "start": "2026-11-23",
+      "end": "2026-12-20",
       "totals": {
         "views": 5,
         "minutes_watched": 1,

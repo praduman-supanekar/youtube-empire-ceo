@@ -1,6 +1,6 @@
 {
   "schema_version": "5.0.0-stage2",
-  "updated_utc": "2026-12-20T16:30:34Z",
+  "updated_utc": "2026-12-21T11:00:47Z",
   "channel": "DoggoLogic",
   "format": "shorts_comedy_banter",
   "voice_lock": "en-US-AnaNeural + en-US-GuyNeural",
@@ -11,18 +11,18 @@
   ],
   "stats": {
     "subs": 13,
-    "total_views": 12293,
-    "latest_views": 401,
-    "avg_views": 439.0,
+    "total_views": 13232,
+    "latest_views": 851,
+    "avg_views": 472.6,
     "sync_lag": false
   },
   "ypp_progress": {
     "subs_current": 13,
     "subs_target": 1000,
     "subs_pct": 1.3,
-    "views_current": 12293,
+    "views_current": 13232,
     "views_target": 10000000,
-    "views_pct": 0.123
+    "views_pct": 0.132
   },
   "winning_patterns": [],
   "failure_lessons": []

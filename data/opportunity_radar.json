@@ -1,33 +1,33 @@
 {
-  "updated_at": "2026-12-20T22:00:34.090476+05:30",
+  "updated_at": "2026-12-21T16:30:47.337547+05:30",
   "niches_mapped": 8,
-  "discovered_today_niche": "MidnightPOV",
+  "discovered_today_niche": "ThePancham",
   "live_api_used": true,
   "hottest_breakouts": [
     {
-      "channel": "FlickMind",
-      "top_multiplier": 86.02,
-      "title": "How to Get a Pet Tiger for Free in GTA 6"
+      "channel": "ThePancham",
+      "top_multiplier": 215.67,
+      "title": "10 Scariest TRUE Stories of 2026"
     },
     {
       "channel": "Roughly Smart",
-      "top_multiplier": 47.17,
+      "top_multiplier": 46.03,
       "title": "I Was So Nervous to do this..."
     },
     {
-      "channel": "DoggoLogic",
-      "top_multiplier": 35.57,
-      "title": "The Incredible Transformation Of A Shiba After 3 Months 😳 | Scholar De Hen"
-    },
-    {
-      "channel": "Inside & Beyond",
-      "top_multiplier": 33.32,
-      "title": "Are Rogue Waves Real?"
+      "channel": "FlickMind",
+      "top_multiplier": 43.91,
+      "title": "How to Get a Pet Tiger for Free in GTA 6"
     },
     {
       "channel": "BloxTwist",
-      "top_multiplier": 29.46,
+      "top_multiplier": 39.0,
       "title": "LANKYBOX Playing POPPY PLAYTIME CHAPTER 5!? (FULL GAMEPLAY!)"
+    },
+    {
+      "channel": "PanchamDocs",
+      "top_multiplier": 37.13,
+      "title": "The White Death Of The Winter War 😮"
     }
   ],
   "channel_opportunities": {
@@ -40,31 +40,31 @@
       ],
       "auto_discovered_count": 4,
       "videos_scanned": 40,
-      "outliers_found": 15,
+      "outliers_found": 17,
       "top_outliers": [
         {
-          "title": "Prisoners Turn Packaged Snacks Into Pizza 😮",
-          "views": 2506936,
-          "views_per_hour": 59689.0,
-          "outlier_multiplier": 25.13,
+          "title": "The White Death Of The Winter War 😮",
+          "views": 4424553,
+          "views_per_hour": 205793.2,
+          "outlier_multiplier": 37.13,
           "source_handle": "@ZackDFilms"
         },
         {
-          "title": "The Dead Readers Society 🧟 (fiction)",
-          "views": 2430874,
-          "views_per_hour": 97235.0,
-          "outlier_multiplier": 24.36,
+          "title": "How Tarantula Hairs Can Blind You 😵",
+          "views": 3320191,
+          "views_per_hour": 86238.7,
+          "outlier_multiplier": 27.86,
           "source_handle": "@ZackDFilms"
         },
         {
-          "title": "How the Cascadia Megaquake Will Change America Forever",
-          "views": 2261223,
-          "views_per_hour": 2614.4,
-          "outlier_multiplier": 22.66,
-          "source_handle": "@RealLifeLore"
+          "title": "What Happens When You Push A Long Pencil? 🤯",
+          "views": 3294636,
+          "views_per_hour": 219642.4,
+          "outlier_multiplier": 27.65,
+          "source_handle": "@ZackDFilms"
         }
       ],
-      "recommended_directive_angle": "Prisoners Turn Packaged Snacks Into Pizza 😮"
+      "recommended_directive_angle": "The White Death Of The Winter War 😮"
     },
     "DoggoLogic": {
       "niche_label": "Funny Dog Banter & Pet POV",
@@ -79,23 +79,23 @@
       "top_outliers": [
         {
           "title": "The Incredible Transformation Of A Shiba After 3 Months 😳 | Scholar De Hen",
-          "views": 4259993,
-          "views_per_hour": 21569.6,
-          "outlier_multiplier": 35.57,
+          "views": 4311475,
+          "views_per_hour": 19960.5,
+          "outlier_multiplier": 35.99,
           "source_handle": "UCoUZAByK_-hHkJIbl9eBBew"
         },
         {
           "title": "Lord Dogity",
-          "views": 1710709,
-          "views_per_hour": 1376.2,
-          "outlier_multiplier": 14.28,
+          "views": 1723243,
+          "views_per_hour": 1365.9,
+          "outlier_multiplier": 14.38,
           "source_handle": "@RapidLiquid"
         },
         {
           "title": "Todd on his way to heal everyone's broken heart ❤️‍🩹",
-          "views": 1527705,
-          "views_per_hour": 2353.9,
-          "outlier_multiplier": 12.76,
+          "views": 1537371,
+          "views_per_hour": 2303.2,
+          "outlier_multiplier": 12.83,
           "source_handle": "@TuckerBudzyn"
         }
       ],
@@ -114,23 +114,23 @@
       "top_outliers": [
         {
           "title": "cozy winter music ❄️ lofi beats to study / relax to",
-          "views": 473905,
-          "views_per_hour": 3291.0,
-          "outlier_multiplier": 21.34,
+          "views": 524848,
+          "views_per_hour": 3229.8,
+          "outlier_multiplier": 23.11,
           "source_handle": "@LofiGirl"
         },
         {
           "title": "Chillhop Sanctuary ❄️ [cozy beats / winter lofi mix]",
-          "views": 266354,
-          "views_per_hour": 277.3,
-          "outlier_multiplier": 11.99,
+          "views": 268034,
+          "views_per_hour": 273.8,
+          "outlier_multiplier": 11.8,
           "source_handle": "@ChillhopMusic"
         },
         {
           "title": "❄️ Chillhop Essentials · Winter 2026 [relaxing lofi beats / winter mix]",
-          "views": 200641,
-          "views_per_hour": 439.5,
-          "outlier_multiplier": 9.03,
+          "views": 203344,
+          "views_per_hour": 428.1,
+          "outlier_multiplier": 8.95,
           "source_handle": "@ChillhopMusic"
         }
       ],
@@ -143,29 +143,29 @@
         "@BeBusta",
         "@Chills"
       ],
-      "auto_discovered_count": 0,
-      "videos_scanned": 16,
-      "outliers_found": 4,
+      "auto_discovered_count": 4,
+      "videos_scanned": 40,
+      "outliers_found": 16,
       "top_outliers": [
         {
           "title": "10 Scariest TRUE Stories of 2026",
-          "views": 993312,
-          "views_per_hour": 3926.1,
-          "outlier_multiplier": 3.16,
-          "source_handle": "@MrNightmare"
-        },
-        {
-          "title": "4 Disturbing TRUE Scary Stories",
-          "views": 835686,
-          "views_per_hour": 2958.2,
-          "outlier_multiplier": 2.66,
+          "views": 1026810,
+          "views_per_hour": 3782.0,
+          "outlier_multiplier": 215.67,
           "source_handle": "@MrNightmare"
         },
         {
           "title": "4 Unjolly TRUE Christmas Horror Stories",
-          "views": 830920,
-          "views_per_hour": 5999.4,
-          "outlier_multiplier": 2.64,
+          "views": 882214,
+          "views_per_hour": 5619.2,
+          "outlier_multiplier": 185.3,
+          "source_handle": "@MrNightmare"
+        },
+        {
+          "title": "4 Disturbing TRUE Scary Stories",
+          "views": 855842,
+          "views_per_hour": 2843.3,
+          "outlier_multiplier": 179.76,
           "source_handle": "@MrNightmare"
         }
       ],
@@ -184,23 +184,23 @@
       "top_outliers": [
         {
           "title": "Are Rogue Waves Real?",
-          "views": 15471473,
-          "views_per_hour": 25678.8,
-          "outlier_multiplier": 33.32,
+          "views": 15625906,
+          "views_per_hour": 25162.5,
+          "outlier_multiplier": 33.5,
           "source_handle": "@Veritasium"
         },
         {
           "title": "This AI Company Has No Shame",
-          "views": 11352191,
-          "views_per_hour": 27722.1,
-          "outlier_multiplier": 24.45,
+          "views": 11431859,
+          "views_per_hour": 26710.0,
+          "outlier_multiplier": 24.51,
           "source_handle": "@Kurzgesagt"
         },
         {
           "title": "Stealth is so much weirder than I thought...",
-          "views": 10034946,
-          "views_per_hour": 32183.9,
-          "outlier_multiplier": 21.61,
+          "views": 10172900,
+          "views_per_hour": 30799.0,
+          "outlier_multiplier": 21.81,
           "source_handle": "@Veritasium"
         }
       ],
@@ -215,27 +215,27 @@
       ],
       "auto_discovered_count": 6,
       "videos_scanned": 40,
-      "outliers_found": 16,
+      "outliers_found": 12,
       "top_outliers": [
         {
           "title": "How to Get a Pet Tiger for Free in GTA 6",
-          "views": 873055,
-          "views_per_hour": 12934.1,
-          "outlier_multiplier": 86.02,
+          "views": 953273,
+          "views_per_hour": 11084.6,
+          "outlier_multiplier": 43.91,
           "source_handle": "UCUFuNAR0q6f6eKWyhC0gC7A"
         },
         {
           "title": "He Got Revenge On His Ex Girlfriend By Dating Her Step Mom",
-          "views": 494446,
-          "views_per_hour": 45.1,
-          "outlier_multiplier": 48.72,
+          "views": 494517,
+          "views_per_hour": 45.0,
+          "outlier_multiplier": 22.78,
           "source_handle": "@StoryRecapped"
         },
         {
           "title": "Actress Falls In Love W/ Her On Screen Dad But Gets Pregnant",
-          "views": 383181,
+          "views": 383526,
           "views_per_hour": 37.8,
-          "outlier_multiplier": 37.75,
+          "outlier_multiplier": 17.67,
           "source_handle": "@StoryRecapped"
         }
       ],
@@ -254,23 +254,23 @@
       "top_outliers": [
         {
           "title": "I Was So Nervous to do this...",
-          "views": 28432072,
-          "views_per_hour": 49207.5,
-          "outlier_multiplier": 47.17,
+          "views": 29416566,
+          "views_per_hour": 49331.8,
+          "outlier_multiplier": 46.03,
           "source_handle": "UCTf4yfhWYZWh2ZdOxFt42zQ"
         },
         {
           "title": "Banned and Controversial Foods",
-          "views": 10466171,
-          "views_per_hour": 435.4,
-          "outlier_multiplier": 17.36,
+          "views": 10468323,
+          "views_per_hour": 435.1,
+          "outlier_multiplier": 16.38,
           "source_handle": "@SamONellaAcademy"
         },
         {
           "title": "Pliny Explains it All: The Historia Naturalis Abridged (Books I-II)",
-          "views": 9565890,
-          "views_per_hour": 549.5,
-          "outlier_multiplier": 15.87,
+          "views": 9568011,
+          "views_per_hour": 549.0,
+          "outlier_multiplier": 14.97,
           "source_handle": "@SamONellaAcademy"
         }
       ],
@@ -285,27 +285,27 @@
       ],
       "auto_discovered_count": 4,
       "videos_scanned": 47,
-      "outliers_found": 17,
+      "outliers_found": 19,
       "top_outliers": [
         {
           "title": "LANKYBOX Playing POPPY PLAYTIME CHAPTER 5!? (FULL GAMEPLAY!)",
-          "views": 9338501,
-          "views_per_hour": 1284.3,
-          "outlier_multiplier": 29.46,
+          "views": 9374145,
+          "views_per_hour": 1285.9,
+          "outlier_multiplier": 39.0,
           "source_handle": "@LankyBox"
         },
         {
           "title": "LankyBox FORGOT TO STOP RECORDING in ESCAPE TSUNAMI FOR BRAINROTS!? (SHOCKING TRUTH REVEALED!)",
-          "views": 3346073,
-          "views_per_hour": 439.7,
-          "outlier_multiplier": 10.56,
+          "views": 3356339,
+          "views_per_hour": 440.0,
+          "outlier_multiplier": 13.96,
           "source_handle": "@LankyBox"
         },
         {
           "title": "UNBOXING 100 GIANT MYSTERY HEADS! (ROBLOX, LILO & STITCH, LANKYBOX, FNAF, & MORE!)",
-          "views": 2211473,
-          "views_per_hour": 294.6,
-          "outlier_multiplier": 6.98,
+          "views": 2218766,
+          "views_per_hour": 294.9,
+          "outlier_multiplier": 9.23,
           "source_handle": "@LankyBox"
         }
       ],
