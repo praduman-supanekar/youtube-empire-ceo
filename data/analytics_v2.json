@@ -1,36 +1,36 @@
 {
-  "generated_utc": "2026-12-21T16:30:46Z",
+  "generated_utc": "2026-12-22T11:00:58Z",
   "window_days": 28,
   "channels": {
     "PanchamDocs": {
       "window_days": 28,
-      "start": "2026-11-23",
-      "end": "2026-12-20",
+      "start": "2026-11-24",
+      "end": "2026-12-21",
       "totals": {
-        "views": 1455,
-        "minutes_watched": 694,
-        "avg_duration_sec": 50.0,
-        "avg_view_pct": 82.8,
-        "likes": 70,
+        "views": 1372,
+        "minutes_watched": 597,
+        "avg_duration_sec": 47.0,
+        "avg_view_pct": 77.2,
+        "likes": 59,
         "comments": 22,
         "shares": 0,
-        "subs_gained": 9,
+        "subs_gained": 6,
         "subs_lost": 1
       },
       "traffic": {
-        "shorts_feed_pct": 88.3,
+        "shorts_feed_pct": 88.8,
         "top_sources": [
           {
             "source": "SHORTS",
-            "pct": 88.3
+            "pct": 88.8
           },
           {
             "source": "YT_SEARCH",
-            "pct": 8.5
+            "pct": 8.8
           },
           {
             "source": "EXT_URL",
-            "pct": 1.2
+            "pct": 0.9
           }
         ]
       },
@@ -38,7 +38,7 @@
         "status": "ok",
         "eligible": 10,
         "needed": 5,
-        "median_avp": 78.3,
+        "median_avp": 77.8,
         "winners": [
           {
             "video_id": "2hs0vQGwpwg",
@@ -47,14 +47,6 @@
             "avp": 124.4,
             "avg_duration_sec": 78.0,
             "subs_gained": 1
-          },
-          {
-            "video_id": "E4fdIeblvuk",
-            "title": "72 Days Adrift: Andes Miracle Survival Story #Shorts",
-            "views": 408,
-            "avp": 111.1,
-            "avg_duration_sec": 67.0,
-            "subs_gained": 4
           }
         ],
         "weak": [
@@ -67,37 +59,29 @@
             "subs_gained": 0
           },
           {
-            "video_id": "T_I-ewbpc6I",
-            "title": "STOP Falling For This genius_heists_escapes Trap! #Shorts",
-            "views": 50,
-            "avp": 52.8,
-            "avg_duration_sec": 32.0,
-            "subs_gained": 1
-          },
-          {
-            "video_id": "IWKTU2ezrMg",
-            "title": "Hudson River Miracle: 3‑Minute Crash Defying Physics #Shorts",
-            "views": 109,
-            "avp": 54.7,
-            "avg_duration_sec": 41.0,
-            "subs_gained": 2
+            "video_id": "B8YzBnchlI0",
+            "title": "12 Hours Adrift: Tsunami Survivor's Miracle Escape #Shorts",
+            "views": 52,
+            "avp": 46.7,
+            "avg_duration_sec": 21.0,
+            "subs_gained": 0
           }
         ]
       }
     },
     "DoggoLogic": {
       "window_days": 28,
-      "start": "2026-11-23",
-      "end": "2026-12-20",
+      "start": "2026-11-24",
+      "end": "2026-12-21",
       "totals": {
-        "views": 12124,
-        "minutes_watched": 1906,
+        "views": 12364,
+        "minutes_watched": 1921,
         "avg_duration_sec": 17.0,
         "avg_view_pct": 37.5,
-        "likes": 196,
-        "comments": 29,
+        "likes": 206,
+        "comments": 30,
         "shares": 1,
-        "subs_gained": 16,
+        "subs_gained": 17,
         "subs_lost": 4
       },
       "traffic": {
@@ -119,7 +103,7 @@
       },
       "verdict": {
         "status": "ok",
-        "eligible": 25,
+        "eligible": 26,
         "needed": 5,
         "median_avp": 32.7,
         "winners": [
@@ -150,19 +134,19 @@
         ],
         "weak": [
           {
-            "video_id": "7qVMWXM_Cvs",
-            "title": "When Pasta Burns & Zoom Calls Crash 😅 #Shorts",
-            "views": 40,
-            "avp": 18.8,
-            "avg_duration_sec": 10.0,
-            "subs_gained": 0
-          },
-          {
             "video_id": "EbmwmYx-Sks",
             "title": "I Said No Fries, Then Ate Yours 😂 #Shorts",
             "views": 414,
             "avp": 22.3,
             "avg_duration_sec": 10.0,
+            "subs_gained": 0
+          },
+          {
+            "video_id": "7qVMWXM_Cvs",
+            "title": "When Pasta Burns & Zoom Calls Crash 😅 #Shorts",
+            "views": 41,
+            "avp": 22.5,
+            "avg_duration_sec": 12.0,
             "subs_gained": 0
           }
         ]
@@ -170,25 +154,25 @@
     },
     "MidnightPOV": {
       "window_days": 28,
-      "start": "2026-11-23",
-      "end": "2026-12-20",
+      "start": "2026-11-24",
+      "end": "2026-12-21",
       "totals": {
-        "views": 5921,
-        "minutes_watched": 328,
-        "avg_duration_sec": 8.0,
-        "avg_view_pct": 89.4,
-        "likes": 83,
-        "comments": 21,
+        "views": 6784,
+        "minutes_watched": 381,
+        "avg_duration_sec": 9.0,
+        "avg_view_pct": 90.0,
+        "likes": 95,
+        "comments": 22,
         "shares": 1,
         "subs_gained": 3,
         "subs_lost": 1
       },
       "traffic": {
-        "shorts_feed_pct": 95.8,
+        "shorts_feed_pct": 95.7,
         "top_sources": [
           {
             "source": "SHORTS",
-            "pct": 95.8
+            "pct": 95.7
           },
           {
             "source": "YT_OTHER_PAGE",
@@ -202,9 +186,9 @@
       },
       "verdict": {
         "status": "ok",
-        "eligible": 16,
+        "eligible": 17,
         "needed": 5,
-        "median_avp": 84.7,
+        "median_avp": 84.3,
         "winners": [
           {
             "video_id": "TyO5ZdbLk2w",
@@ -225,8 +209,8 @@
           {
             "video_id": "DtLM9JBjFx8",
             "title": "Cancel culture in your head 🌙 #Shorts",
-            "views": 800,
-            "avp": 107.5,
+            "views": 803,
+            "avp": 106.5,
             "avg_duration_sec": 10.0,
             "subs_gained": 0
           }
@@ -239,29 +223,21 @@
             "avp": 56.7,
             "avg_duration_sec": 5.0,
             "subs_gained": 0
-          },
-          {
-            "video_id": "1c196mUhLf4",
-            "title": "Empty train platform secret 👀 #Shorts",
-            "views": 114,
-            "avp": 57.8,
-            "avg_duration_sec": 5.0,
-            "subs_gained": 0
           }
         ]
       }
     },
     "ThePancham": {
       "window_days": 28,
-      "start": "2026-11-23",
-      "end": "2026-12-20",
+      "start": "2026-11-24",
+      "end": "2026-12-21",
       "totals": {
-        "views": 3928,
-        "minutes_watched": 448,
+        "views": 3975,
+        "minutes_watched": 451,
         "avg_duration_sec": 19.0,
-        "avg_view_pct": 42.2,
+        "avg_view_pct": 42.3,
         "likes": 30,
-        "comments": 19,
+        "comments": 20,
         "shares": 2,
         "subs_gained": 8,
         "subs_lost": 2
@@ -319,15 +295,15 @@
     },
     "Inside & Beyond": {
       "window_days": 28,
-      "start": "2026-11-23",
-      "end": "2026-12-20",
+      "start": "2026-11-24",
+      "end": "2026-12-21",
       "totals": {
-        "views": 835,
-        "minutes_watched": 160,
-        "avg_duration_sec": 29.0,
-        "avg_view_pct": 55.6,
+        "views": 883,
+        "minutes_watched": 172,
+        "avg_duration_sec": 28.0,
+        "avg_view_pct": 54.3,
         "likes": 20,
-        "comments": 20,
+        "comments": 21,
         "shares": 0,
         "subs_gained": 3,
         "subs_lost": 2
@@ -345,15 +321,15 @@
           },
           {
             "source": "YT_OTHER_PAGE",
-            "pct": 0.7
+            "pct": 0.8
           }
         ]
       },
       "verdict": {
         "status": "ok",
-        "eligible": 11,
+        "eligible": 12,
         "needed": 5,
-        "median_avp": 50.8,
+        "median_avp": 50.3,
         "winners": [
           {
             "video_id": "ZZWoaASDBOc",
@@ -402,29 +378,29 @@
     },
     "FlickMind": {
       "window_days": 28,
-      "start": "2026-11-23",
-      "end": "2026-12-20",
+      "start": "2026-11-24",
+      "end": "2026-12-21",
       "totals": {
-        "views": 701,
+        "views": 702,
         "minutes_watched": 53,
         "avg_duration_sec": 20.0,
         "avg_view_pct": 45.2,
         "likes": 3,
-        "comments": 20,
+        "comments": 21,
         "shares": 0,
         "subs_gained": 1,
         "subs_lost": 1
       },
       "traffic": {
-        "shorts_feed_pct": 94.7,
+        "shorts_feed_pct": 94.9,
         "top_sources": [
           {
             "source": "SHORTS",
-            "pct": 94.7
+            "pct": 94.9
           },
           {
             "source": "YT_SEARCH",
-            "pct": 3.3
+            "pct": 3.1
           },
           {
             "source": "NOTIFICATION",
@@ -485,8 +461,8 @@
     },
     "Roughly Smart": {
       "window_days": 28,
-      "start": "2026-11-23",
-      "end": "2026-12-20",
+      "start": "2026-11-24",
+      "end": "2026-12-21",
       "totals": {
         "views": 5,
         "minutes_watched": 0,
@@ -525,8 +501,8 @@
     },
     "BloxTwist": {
       "window_days": 28,
-      "start": "2026-11-23",
-      "end": "2026-12-20",
+      "start": "2026-11-24",
+      "end": "2026-12-21",
       "totals": {
         "views": 5,
         "minutes_watched": 1,
