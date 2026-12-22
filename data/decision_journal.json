@@ -2,19 +2,6 @@
   "schema_version": "5.0.0",
   "entries": [
     {
-      "decision_id": "dec_980d1adcc3",
-      "timestamp_utc": "2026-12-10T11:01:17Z",
-      "channel": "BloxTwist",
-      "trigger": "preflight_or_nightly_directives",
-      "problem": "Latest video verdict=NORMAL, slop=MEDIUM",
-      "chosen_action": "update_ceo_directives",
-      "permission_level": "LEVEL_2_CONTROLLED",
-      "confidence": 0.5,
-      "reason": "very small sample (<3 videos)",
-      "result": "Sync HTTP 404",
-      "dry_run": false
-    },
-    {
       "decision_id": "dec_4d119ee3bb",
       "timestamp_utc": "2026-12-10T16:31:02Z",
       "channel": "Roughly Smart",
@@ -1559,6 +1546,19 @@
       "confidence": 0.5,
       "reason": "very small sample (<3 videos)",
       "result": "Sync HTTP 404",
+      "dry_run": false
+    },
+    {
+      "decision_id": "dec_98ccf6a75b",
+      "timestamp_utc": "2026-12-22T16:31:15Z",
+      "channel": "Roughly Smart",
+      "trigger": "nightly_health",
+      "problem": "Run #50586225553 failed attempt 2",
+      "chosen_action": "escalate_to_owner",
+      "permission_level": "LEVEL_1_AUTONOMOUS",
+      "confidence": 0.92,
+      "reason": "Repeat failure — blind retry stopped",
+      "result": "Escalated",
       "dry_run": false
     }
   ],
