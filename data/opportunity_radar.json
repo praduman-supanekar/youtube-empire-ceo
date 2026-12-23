@@ -1,32 +1,32 @@
 {
-  "updated_at": "2026-12-23T16:30:37.665261+05:30",
+  "updated_at": "2026-12-23T22:00:37.735762+05:30",
   "niches_mapped": 8,
   "discovered_today_niche": "FlickMind",
   "live_api_used": true,
   "hottest_breakouts": [
     {
-      "channel": "FlickMind",
-      "top_multiplier": 160.5,
-      "title": "Avengers Doomsday HIDDEN SECRETS & CLUES You Missed! (Spoilers)"
-    },
-    {
-      "channel": "DoggoLogic",
-      "top_multiplier": 46.0,
-      "title": "The Incredible Transformation Of A Shiba After 3 Months 😳 | Scholar De Hen"
-    },
-    {
       "channel": "Roughly Smart",
-      "top_multiplier": 45.29,
+      "top_multiplier": 45.73,
       "title": "I Was So Nervous to do this..."
     },
     {
+      "channel": "DoggoLogic",
+      "top_multiplier": 45.04,
+      "title": "The Incredible Transformation Of A Shiba After 3 Months 😳 | Scholar De Hen"
+    },
+    {
+      "channel": "FlickMind",
+      "top_multiplier": 38.77,
+      "title": "😱What kind of interesting things happen when a top-tier assassin encounters a \"chosen one\"?"
+    },
+    {
       "channel": "PanchamDocs",
-      "top_multiplier": 37.5,
-      "title": "Why Santa Stopped Eating Cookies 🤔"
+      "top_multiplier": 36.78,
+      "title": "How FNAF Was Invented 🤔"
     },
     {
       "channel": "Inside & Beyond",
-      "top_multiplier": 33.82,
+      "top_multiplier": 33.85,
       "title": "Are Rogue Waves Real?"
     }
   ],
@@ -40,31 +40,31 @@
       ],
       "auto_discovered_count": 4,
       "videos_scanned": 40,
-      "outliers_found": 16,
+      "outliers_found": 15,
       "top_outliers": [
         {
-          "title": "Why Santa Stopped Eating Cookies 🤔",
-          "views": 6993948,
-          "views_per_hour": 172690.1,
-          "outlier_multiplier": 37.5,
-          "source_handle": "@ZackDFilms"
-        },
-        {
           "title": "How FNAF Was Invented 🤔",
-          "views": 6306571,
-          "views_per_hour": 293328.9,
-          "outlier_multiplier": 33.81,
+          "views": 6779825,
+          "views_per_hour": 251104.6,
+          "outlier_multiplier": 36.78,
           "source_handle": "@ZackDFilms"
         },
         {
           "title": "They Claimed They Cut Off Everest’s Peak 🤨",
-          "views": 2281976,
-          "views_per_hour": 59272.1,
-          "outlier_multiplier": 12.24,
+          "views": 2355934,
+          "views_per_hour": 53544.0,
+          "outlier_multiplier": 12.78,
           "source_handle": "@ZackDFilms"
+        },
+        {
+          "title": "How the Cascadia Megaquake Will Change America Forever",
+          "views": 2272568,
+          "views_per_hour": 2425.6,
+          "outlier_multiplier": 12.33,
+          "source_handle": "@RealLifeLore"
         }
       ],
-      "recommended_directive_angle": "Why Santa Stopped Eating Cookies 🤔"
+      "recommended_directive_angle": "How FNAF Was Invented 🤔"
     },
     "DoggoLogic": {
       "niche_label": "Funny Dog Banter & Pet POV",
@@ -79,23 +79,23 @@
       "top_outliers": [
         {
           "title": "The Incredible Transformation Of A Shiba After 3 Months 😳 | Scholar De Hen",
-          "views": 4540263,
-          "views_per_hour": 17198.0,
-          "outlier_multiplier": 46.0,
+          "views": 4576388,
+          "views_per_hour": 16981.0,
+          "outlier_multiplier": 45.04,
           "source_handle": "UCoUZAByK_-hHkJIbl9eBBew"
         },
         {
           "title": "Lord Dogity",
-          "views": 1744761,
-          "views_per_hour": 1332.3,
-          "outlier_multiplier": 17.68,
+          "views": 1747400,
+          "views_per_hour": 1328.7,
+          "outlier_multiplier": 17.2,
           "source_handle": "@RapidLiquid"
         },
         {
           "title": "Todd on his way to heal everyone's broken heart ❤️‍🩹",
-          "views": 1558152,
-          "views_per_hour": 2177.7,
-          "outlier_multiplier": 15.79,
+          "views": 1559548,
+          "views_per_hour": 2163.0,
+          "outlier_multiplier": 15.35,
           "source_handle": "@TuckerBudzyn"
         }
       ],
@@ -114,23 +114,23 @@
       "top_outliers": [
         {
           "title": "cozy winter music ❄️ lofi beats to study / relax to",
-          "views": 632362,
-          "views_per_hour": 3004.1,
-          "outlier_multiplier": 32.17,
+          "views": 642375,
+          "views_per_hour": 2974.0,
+          "outlier_multiplier": 30.43,
           "source_handle": "@LofiGirl"
         },
         {
           "title": "Chillhop Sanctuary ❄️ [cozy beats / winter lofi mix]",
-          "views": 271737,
-          "views_per_hour": 264.6,
-          "outlier_multiplier": 13.82,
+          "views": 272005,
+          "views_per_hour": 263.4,
+          "outlier_multiplier": 12.89,
           "source_handle": "@ChillhopMusic"
         },
         {
           "title": "❄️ Chillhop Essentials · Winter 2026 [relaxing lofi beats / winter mix]",
-          "views": 209957,
-          "views_per_hour": 401.4,
-          "outlier_multiplier": 10.68,
+          "views": 210531,
+          "views_per_hour": 398.4,
+          "outlier_multiplier": 9.97,
           "source_handle": "@ChillhopMusic"
         }
       ],
@@ -149,22 +149,22 @@
       "top_outliers": [
         {
           "title": "10 Scariest TRUE Stories of 2026",
-          "views": 1097851,
-          "views_per_hour": 3436.2,
+          "views": 1104897,
+          "views_per_hour": 3399.7,
           "outlier_multiplier": 3.19,
           "source_handle": "@MrNightmare"
         },
         {
           "title": "4 Unjolly TRUE Christmas Horror Stories",
-          "views": 976207,
-          "views_per_hour": 4762.0,
-          "outlier_multiplier": 2.83,
+          "views": 982833,
+          "views_per_hour": 4669.0,
+          "outlier_multiplier": 2.84,
           "source_handle": "@MrNightmare"
         },
         {
-          "title": "4 Disturbing TRUE Scary Stories",
-          "views": 905248,
-          "views_per_hour": 2593.8,
+          "title": "3 Disturbing TRUE Stranded Horror Stories",
+          "views": 909485,
+          "views_per_hour": 6566.7,
           "outlier_multiplier": 2.63,
           "source_handle": "@MrNightmare"
         }
@@ -184,23 +184,23 @@
       "top_outliers": [
         {
           "title": "Are Rogue Waves Real?",
-          "views": 15879716,
-          "views_per_hour": 23736.5,
-          "outlier_multiplier": 33.82,
+          "views": 15901235,
+          "views_per_hour": 23574.8,
+          "outlier_multiplier": 33.85,
           "source_handle": "@Veritasium"
         },
         {
           "title": "This AI Company Has No Shame",
-          "views": 11722823,
-          "views_per_hour": 24627.8,
-          "outlier_multiplier": 24.97,
+          "views": 11783131,
+          "views_per_hour": 24471.7,
+          "outlier_multiplier": 25.08,
           "source_handle": "@Kurzgesagt"
         },
         {
           "title": "Stealth is so much weirder than I thought...",
-          "views": 10427370,
-          "views_per_hour": 27563.8,
-          "outlier_multiplier": 22.21,
+          "views": 10452014,
+          "views_per_hour": 27233.0,
+          "outlier_multiplier": 22.25,
           "source_handle": "@Veritasium"
         }
       ],
@@ -213,33 +213,33 @@
         "@MovieRecaps",
         "@StoryRecapped"
       ],
-      "auto_discovered_count": 6,
-      "videos_scanned": 38,
-      "outliers_found": 14,
+      "auto_discovered_count": 2,
+      "videos_scanned": 32,
+      "outliers_found": 11,
       "top_outliers": [
         {
-          "title": "Avengers Doomsday HIDDEN SECRETS & CLUES You Missed! (Spoilers)",
-          "views": 4747179,
-          "views_per_hour": 36404.7,
-          "outlier_multiplier": 160.5,
-          "source_handle": "UCW7DuVxu-2o8TrnVJa0qu3Q"
+          "title": "😱What kind of interesting things happen when a top-tier assassin encounters a \"chosen one\"?",
+          "views": 3487790,
+          "views_per_hour": 11839.1,
+          "outlier_multiplier": 38.77,
+          "source_handle": "UCyQK0EzCwgd7t2-20mgsOmg"
         },
         {
-          "title": "Avengers Doomsday Ending Explained + Easter Eggs You Missed!",
-          "views": 3604851,
-          "views_per_hour": 23392.9,
-          "outlier_multiplier": 121.88,
-          "source_handle": "UCW7DuVxu-2o8TrnVJa0qu3Q"
+          "title": "😱Can the Police Rescue the Family Trapped Inside This Car?#shorts #shortvideo",
+          "views": 2728630,
+          "views_per_hour": 7475.7,
+          "outlier_multiplier": 30.33,
+          "source_handle": "UCyQK0EzCwgd7t2-20mgsOmg"
         },
         {
-          "title": "Avengers Doomsday DELETED SCENES & Secrets You Missed! (Spoilers)",
-          "views": 1318886,
-          "views_per_hour": 15682.4,
-          "outlier_multiplier": 44.59,
-          "source_handle": "UCW7DuVxu-2o8TrnVJa0qu3Q"
+          "title": "😂Aliens arrive on Earth piloting \"humanoid mechs\"—hilarious from start to finish.",
+          "views": 973989,
+          "views_per_hour": 3591.4,
+          "outlier_multiplier": 10.83,
+          "source_handle": "UCyQK0EzCwgd7t2-20mgsOmg"
         }
       ],
-      "recommended_directive_angle": "Avengers Doomsday HIDDEN SECRETS & CLUES You Missed! (Spoilers)"
+      "recommended_directive_angle": "😱What kind of interesting things happen when a top-tier assassin encounters a \"chosen one\"?"
     },
     "Roughly Smart": {
       "niche_label": "Long-Form Smart Animated Explainers",
@@ -254,23 +254,23 @@
       "top_outliers": [
         {
           "title": "I Was So Nervous to do this...",
-          "views": 31808565,
-          "views_per_hour": 49369.2,
-          "outlier_multiplier": 45.29,
+          "views": 32132528,
+          "views_per_hour": 49442.3,
+          "outlier_multiplier": 45.73,
           "source_handle": "UCTf4yfhWYZWh2ZdOxFt42zQ"
         },
         {
           "title": "Banned and Controversial Foods",
-          "views": 10472415,
-          "views_per_hour": 434.4,
-          "outlier_multiplier": 14.91,
+          "views": 10472728,
+          "views_per_hour": 434.3,
+          "outlier_multiplier": 14.9,
           "source_handle": "@SamONellaAcademy"
         },
         {
           "title": "Pliny Explains it All: The Historia Naturalis Abridged (Books I-II)",
-          "views": 9572639,
-          "views_per_hour": 547.8,
-          "outlier_multiplier": 13.63,
+          "views": 9573031,
+          "views_per_hour": 547.6,
+          "outlier_multiplier": 13.62,
           "source_handle": "@SamONellaAcademy"
         }
       ],
@@ -285,27 +285,27 @@
       ],
       "auto_discovered_count": 4,
       "videos_scanned": 47,
-      "outliers_found": 17,
+      "outliers_found": 16,
       "top_outliers": [
         {
           "title": "LANKYBOX Playing POPPY PLAYTIME CHAPTER 5!? (FULL GAMEPLAY!)",
-          "views": 9436711,
-          "views_per_hour": 1286.0,
-          "outlier_multiplier": 27.22,
+          "views": 9441426,
+          "views_per_hour": 1285.7,
+          "outlier_multiplier": 24.44,
           "source_handle": "@LankyBox"
         },
         {
           "title": "LankyBox FORGOT TO STOP RECORDING in ESCAPE TSUNAMI FOR BRAINROTS!? (SHOCKING TRUTH REVEALED!)",
-          "views": 3377447,
-          "views_per_hour": 440.0,
-          "outlier_multiplier": 9.74,
+          "views": 3378914,
+          "views_per_hour": 439.9,
+          "outlier_multiplier": 8.75,
           "source_handle": "@LankyBox"
         },
         {
           "title": "UNBOXING 100 GIANT MYSTERY HEADS! (ROBLOX, LILO & STITCH, LANKYBOX, FNAF, & MORE!)",
-          "views": 2234146,
-          "views_per_hour": 295.1,
-          "outlier_multiplier": 6.44,
+          "views": 2235594,
+          "views_per_hour": 295.0,
+          "outlier_multiplier": 5.79,
           "source_handle": "@LankyBox"
         }
       ],
