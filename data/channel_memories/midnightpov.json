@@ -1,6 +1,6 @@
 {
   "schema_version": "5.0.0-stage2",
-  "updated_utc": "2026-12-24T11:00:40Z",
+  "updated_utc": "2026-12-24T16:30:31Z",
   "channel": "MidnightPOV",
   "format": "shorts_music_only_pov",
   "voice_lock": "music_only",
@@ -11,18 +11,18 @@
   ],
   "stats": {
     "subs": 3,
-    "total_views": 8117,
-    "latest_views": 33,
-    "avg_views": 312.2,
+    "total_views": 8216,
+    "latest_views": 144,
+    "avg_views": 304.3,
     "sync_lag": false
   },
   "ypp_progress": {
     "subs_current": 3,
     "subs_target": 1000,
     "subs_pct": 0.3,
-    "views_current": 8117,
+    "views_current": 8216,
     "views_target": 10000000,
-    "views_pct": 0.081
+    "views_pct": 0.082
   },
   "winning_patterns": [
     "When Your Shadow Greets You… 🌙 #Shorts",

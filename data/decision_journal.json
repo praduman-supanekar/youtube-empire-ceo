@@ -2,32 +2,6 @@
   "schema_version": "5.0.0",
   "entries": [
     {
-      "decision_id": "dec_5e93ecfebc",
-      "timestamp_utc": "2026-12-12T11:01:02Z",
-      "channel": "BloxTwist",
-      "trigger": "preflight_or_nightly_directives",
-      "problem": "Latest video verdict=NORMAL, slop=MEDIUM",
-      "chosen_action": "update_ceo_directives",
-      "permission_level": "LEVEL_2_CONTROLLED",
-      "confidence": 0.5,
-      "reason": "very small sample (<3 videos)",
-      "result": "Sync HTTP 404",
-      "dry_run": false
-    },
-    {
-      "decision_id": "dec_c2292c3c33",
-      "timestamp_utc": "2026-12-12T16:30:51Z",
-      "channel": "Roughly Smart",
-      "trigger": "nightly_health",
-      "problem": "Run #48236490405 failed attempt 2",
-      "chosen_action": "escalate_to_owner",
-      "permission_level": "LEVEL_1_AUTONOMOUS",
-      "confidence": 0.92,
-      "reason": "Repeat failure — blind retry stopped",
-      "result": "Escalated",
-      "dry_run": false
-    },
-    {
       "decision_id": "dec_5a0759f2f0",
       "timestamp_utc": "2026-12-13T11:00:55Z",
       "channel": "DoggoLogic",
@@ -1559,6 +1533,32 @@
       "confidence": 0.5,
       "reason": "very small sample (<3 videos)",
       "result": "Sync HTTP 404",
+      "dry_run": false
+    },
+    {
+      "decision_id": "dec_cd07784591",
+      "timestamp_utc": "2026-12-24T16:31:01Z",
+      "channel": "DoggoLogic",
+      "trigger": "nightly_health",
+      "problem": "Run #51592636747 failed attempt 2",
+      "chosen_action": "escalate_to_owner",
+      "permission_level": "LEVEL_1_AUTONOMOUS",
+      "confidence": 0.92,
+      "reason": "Repeat failure — blind retry stopped",
+      "result": "Escalated",
+      "dry_run": false
+    },
+    {
+      "decision_id": "dec_ba4d95e687",
+      "timestamp_utc": "2026-12-24T16:31:01Z",
+      "channel": "Roughly Smart",
+      "trigger": "nightly_health",
+      "problem": "Run #51256767130 failed attempt 2",
+      "chosen_action": "escalate_to_owner",
+      "permission_level": "LEVEL_1_AUTONOMOUS",
+      "confidence": 0.92,
+      "reason": "Repeat failure — blind retry stopped",
+      "result": "Escalated",
       "dry_run": false
     }
   ],
