@@ -23,20 +23,52 @@
     ],
     "Roughly Smart": [
       {
-        "channel_id": "UCTf4yfhWYZWh2ZdOxFt42zQ",
-        "handle": "@aimrun",
-        "subs": 83700,
-        "sample_video_views": 4199017,
-        "breakout_ratio": 50.167,
-        "discovered_at": "2026-12-16T22:00:39.408561+05:30"
+        "channel_id": "UCDsrjnsxzuwsKI_ERBIEBzA",
+        "handle": "@technicallycanon",
+        "subs": 5580,
+        "sample_video_views": 7846718,
+        "breakout_ratio": 1406.222,
+        "discovered_at": "2026-12-24T16:30:40.914716+05:30"
       },
       {
-        "channel_id": "UCq1wdcNcTvdNDzkMfd7N3Yg",
-        "handle": "@soapyrenee",
-        "subs": 328000,
-        "sample_video_views": 2734714,
-        "breakout_ratio": 8.338,
-        "discovered_at": "2026-12-16T22:00:39.408545+05:30"
+        "channel_id": "UCswIv1cCxMN936yJiedymWw",
+        "handle": "@foundryatlas",
+        "subs": 8050,
+        "sample_video_views": 9823007,
+        "breakout_ratio": 1220.249,
+        "discovered_at": "2026-12-24T16:30:40.914738+05:30"
+      },
+      {
+        "channel_id": "UCrVXIcj6b6aOJxW9xPUZxww",
+        "handle": "@agentstrail",
+        "subs": 9370,
+        "sample_video_views": 7025995,
+        "breakout_ratio": 749.839,
+        "discovered_at": "2026-12-24T16:30:40.914768+05:30"
+      },
+      {
+        "channel_id": "UCsfwxuNsQfMqZbnNzh5Ub4A",
+        "handle": "@lorekonnect",
+        "subs": 6970,
+        "sample_video_views": 5120970,
+        "breakout_ratio": 734.716,
+        "discovered_at": "2026-12-24T16:30:40.914732+05:30"
+      },
+      {
+        "channel_id": "UCcJwjhl3CraewJpsLgQtytQ",
+        "handle": "@kahaniyonkapitara-e5t",
+        "subs": 21000,
+        "sample_video_views": 5899638,
+        "breakout_ratio": 280.935,
+        "discovered_at": "2026-12-24T16:30:40.914744+05:30"
+      },
+      {
+        "channel_id": "UCu4MldRSkH4FRwAsMKlksIw",
+        "handle": "@segmentzero",
+        "subs": 35200,
+        "sample_video_views": 4638562,
+        "breakout_ratio": 131.777,
+        "discovered_at": "2026-12-24T16:30:40.914758+05:30"
       }
     ],
     "BloxTwist": [
@@ -150,5 +182,5 @@
       }
     ]
   },
-  "updated_at": "2026-12-23T22:00:38.434477+05:30"
+  "updated_at": "2026-12-24T16:30:40.914775+05:30"
 }

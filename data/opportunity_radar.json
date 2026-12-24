@@ -1,33 +1,33 @@
 {
-  "updated_at": "2026-12-23T22:00:37.735762+05:30",
+  "updated_at": "2026-12-24T16:30:40.528940+05:30",
   "niches_mapped": 8,
-  "discovered_today_niche": "FlickMind",
+  "discovered_today_niche": "Roughly Smart",
   "live_api_used": true,
   "hottest_breakouts": [
     {
       "channel": "Roughly Smart",
-      "top_multiplier": 45.73,
-      "title": "I Was So Nervous to do this..."
+      "top_multiplier": 62.98,
+      "title": "Banned and Controversial Foods"
+    },
+    {
+      "channel": "PanchamDocs",
+      "top_multiplier": 41.98,
+      "title": "The Student With The Answers 😌 (fable)"
+    },
+    {
+      "channel": "MidnightPOV",
+      "top_multiplier": 41.5,
+      "title": "cozy winter music ❄️ lofi beats to study / relax to"
     },
     {
       "channel": "DoggoLogic",
-      "top_multiplier": 45.04,
+      "top_multiplier": 41.41,
       "title": "The Incredible Transformation Of A Shiba After 3 Months 😳 | Scholar De Hen"
     },
     {
       "channel": "FlickMind",
-      "top_multiplier": 38.77,
+      "top_multiplier": 39.02,
       "title": "😱What kind of interesting things happen when a top-tier assassin encounters a \"chosen one\"?"
-    },
-    {
-      "channel": "PanchamDocs",
-      "top_multiplier": 36.78,
-      "title": "How FNAF Was Invented 🤔"
-    },
-    {
-      "channel": "Inside & Beyond",
-      "top_multiplier": 33.85,
-      "title": "Are Rogue Waves Real?"
     }
   ],
   "channel_opportunities": {
@@ -40,31 +40,31 @@
       ],
       "auto_discovered_count": 4,
       "videos_scanned": 40,
-      "outliers_found": 15,
+      "outliers_found": 17,
       "top_outliers": [
         {
-          "title": "How FNAF Was Invented 🤔",
-          "views": 6779825,
-          "views_per_hour": 251104.6,
-          "outlier_multiplier": 36.78,
+          "title": "The Student With The Answers 😌 (fable)",
+          "views": 6628259,
+          "views_per_hour": 339910.7,
+          "outlier_multiplier": 41.98,
           "source_handle": "@ZackDFilms"
         },
         {
-          "title": "They Claimed They Cut Off Everest’s Peak 🤨",
-          "views": 2355934,
-          "views_per_hour": 53544.0,
-          "outlier_multiplier": 12.78,
+          "title": "Why Airplane Bathrooms Have Ashtrays 🤔",
+          "views": 6194819,
+          "views_per_hour": 495585.5,
+          "outlier_multiplier": 39.24,
           "source_handle": "@ZackDFilms"
         },
         {
-          "title": "How the Cascadia Megaquake Will Change America Forever",
-          "views": 2272568,
-          "views_per_hour": 2425.6,
-          "outlier_multiplier": 12.33,
-          "source_handle": "@RealLifeLore"
+          "title": "How The Fake Bounce Trick Works 😏",
+          "views": 4731832,
+          "views_per_hour": 220085.2,
+          "outlier_multiplier": 29.97,
+          "source_handle": "@ZackDFilms"
         }
       ],
-      "recommended_directive_angle": "How FNAF Was Invented 🤔"
+      "recommended_directive_angle": "The Student With The Answers 😌 (fable)"
     },
     "DoggoLogic": {
       "niche_label": "Funny Dog Banter & Pet POV",
@@ -79,23 +79,23 @@
       "top_outliers": [
         {
           "title": "The Incredible Transformation Of A Shiba After 3 Months 😳 | Scholar De Hen",
-          "views": 4576388,
-          "views_per_hour": 16981.0,
-          "outlier_multiplier": 45.04,
+          "views": 4673023,
+          "views_per_hour": 16225.8,
+          "outlier_multiplier": 41.41,
           "source_handle": "UCoUZAByK_-hHkJIbl9eBBew"
         },
         {
           "title": "Lord Dogity",
-          "views": 1747400,
-          "views_per_hour": 1328.7,
-          "outlier_multiplier": 17.2,
+          "views": 1758862,
+          "views_per_hour": 1318.9,
+          "outlier_multiplier": 15.59,
           "source_handle": "@RapidLiquid"
         },
         {
           "title": "Todd on his way to heal everyone's broken heart ❤️‍🩹",
-          "views": 1559548,
-          "views_per_hour": 2163.0,
-          "outlier_multiplier": 15.35,
+          "views": 1567643,
+          "views_per_hour": 2119.9,
+          "outlier_multiplier": 13.89,
           "source_handle": "@TuckerBudzyn"
         }
       ],
@@ -114,23 +114,23 @@
       "top_outliers": [
         {
           "title": "cozy winter music ❄️ lofi beats to study / relax to",
-          "views": 642375,
-          "views_per_hour": 2974.0,
-          "outlier_multiplier": 30.43,
+          "views": 676646,
+          "views_per_hour": 2885.5,
+          "outlier_multiplier": 41.5,
           "source_handle": "@LofiGirl"
         },
         {
           "title": "Chillhop Sanctuary ❄️ [cozy beats / winter lofi mix]",
-          "views": 272005,
-          "views_per_hour": 263.4,
-          "outlier_multiplier": 12.89,
+          "views": 273216,
+          "views_per_hour": 260.0,
+          "outlier_multiplier": 16.76,
           "source_handle": "@ChillhopMusic"
         },
         {
           "title": "❄️ Chillhop Essentials · Winter 2026 [relaxing lofi beats / winter mix]",
-          "views": 210531,
-          "views_per_hour": 398.4,
-          "outlier_multiplier": 9.97,
+          "views": 212999,
+          "views_per_hour": 389.4,
+          "outlier_multiplier": 13.06,
           "source_handle": "@ChillhopMusic"
         }
       ],
@@ -149,23 +149,23 @@
       "top_outliers": [
         {
           "title": "10 Scariest TRUE Stories of 2026",
-          "views": 1104897,
-          "views_per_hour": 3399.7,
-          "outlier_multiplier": 3.19,
+          "views": 1132888,
+          "views_per_hour": 3298.1,
+          "outlier_multiplier": 3.24,
           "source_handle": "@MrNightmare"
         },
         {
           "title": "4 Unjolly TRUE Christmas Horror Stories",
-          "views": 982833,
-          "views_per_hour": 4669.0,
-          "outlier_multiplier": 2.84,
+          "views": 1017448,
+          "views_per_hour": 4443.0,
+          "outlier_multiplier": 2.91,
           "source_handle": "@MrNightmare"
         },
         {
           "title": "3 Disturbing TRUE Stranded Horror Stories",
-          "views": 909485,
-          "views_per_hour": 6566.7,
-          "outlier_multiplier": 2.63,
+          "views": 974331,
+          "views_per_hour": 6205.9,
+          "outlier_multiplier": 2.78,
           "source_handle": "@MrNightmare"
         }
       ],
@@ -184,23 +184,23 @@
       "top_outliers": [
         {
           "title": "Are Rogue Waves Real?",
-          "views": 15901235,
-          "views_per_hour": 23574.8,
-          "outlier_multiplier": 33.85,
+          "views": 16005094,
+          "views_per_hour": 23095.4,
+          "outlier_multiplier": 33.99,
           "source_handle": "@Veritasium"
         },
         {
           "title": "This AI Company Has No Shame",
-          "views": 11783131,
-          "views_per_hour": 24471.7,
-          "outlier_multiplier": 25.08,
+          "views": 11968230,
+          "views_per_hour": 23936.5,
+          "outlier_multiplier": 25.42,
           "source_handle": "@Kurzgesagt"
         },
         {
           "title": "Stealth is so much weirder than I thought...",
-          "views": 10452014,
-          "views_per_hour": 27233.0,
-          "outlier_multiplier": 22.25,
+          "views": 10558793,
+          "views_per_hour": 26246.1,
+          "outlier_multiplier": 22.43,
           "source_handle": "@Veritasium"
         }
       ],
@@ -215,27 +215,27 @@
       ],
       "auto_discovered_count": 2,
       "videos_scanned": 32,
-      "outliers_found": 11,
+      "outliers_found": 10,
       "top_outliers": [
         {
           "title": "😱What kind of interesting things happen when a top-tier assassin encounters a \"chosen one\"?",
-          "views": 3487790,
-          "views_per_hour": 11839.1,
-          "outlier_multiplier": 38.77,
+          "views": 3511953,
+          "views_per_hour": 11216.7,
+          "outlier_multiplier": 39.02,
           "source_handle": "UCyQK0EzCwgd7t2-20mgsOmg"
         },
         {
           "title": "😱Can the Police Rescue the Family Trapped Inside This Car?#shorts #shortvideo",
-          "views": 2728630,
-          "views_per_hour": 7475.7,
-          "outlier_multiplier": 30.33,
+          "views": 2731981,
+          "views_per_hour": 7123.8,
+          "outlier_multiplier": 30.36,
           "source_handle": "UCyQK0EzCwgd7t2-20mgsOmg"
         },
         {
           "title": "😂Aliens arrive on Earth piloting \"humanoid mechs\"—hilarious from start to finish.",
-          "views": 973989,
-          "views_per_hour": 3591.4,
-          "outlier_multiplier": 10.83,
+          "views": 974024,
+          "views_per_hour": 3362.2,
+          "outlier_multiplier": 10.82,
           "source_handle": "UCyQK0EzCwgd7t2-20mgsOmg"
         }
       ],
@@ -248,33 +248,33 @@
         "@SamONellaAcademy",
         "@Brew"
       ],
-      "auto_discovered_count": 2,
-      "videos_scanned": 40,
-      "outliers_found": 12,
+      "auto_discovered_count": 6,
+      "videos_scanned": 48,
+      "outliers_found": 21,
       "top_outliers": [
         {
-          "title": "I Was So Nervous to do this...",
-          "views": 32132528,
-          "views_per_hour": 49442.3,
-          "outlier_multiplier": 45.73,
-          "source_handle": "UCTf4yfhWYZWh2ZdOxFt42zQ"
+          "title": "Banned and Controversial Foods",
+          "views": 10474663,
+          "views_per_hour": 434.1,
+          "outlier_multiplier": 62.98,
+          "source_handle": "@SamONellaAcademy"
         },
         {
-          "title": "Banned and Controversial Foods",
-          "views": 10472728,
-          "views_per_hour": 434.3,
-          "outlier_multiplier": 14.9,
-          "source_handle": "@SamONellaAcademy"
+          "title": "Why Did Soda Cans Need Two Holes?",
+          "views": 9823007,
+          "views_per_hour": 74416.7,
+          "outlier_multiplier": 59.06,
+          "source_handle": "UCswIv1cCxMN936yJiedymWw"
         },
         {
           "title": "Pliny Explains it All: The Historia Naturalis Abridged (Books I-II)",
-          "views": 9573031,
-          "views_per_hour": 547.6,
-          "outlier_multiplier": 13.62,
+          "views": 9575359,
+          "views_per_hour": 547.2,
+          "outlier_multiplier": 57.57,
           "source_handle": "@SamONellaAcademy"
         }
       ],
-      "recommended_directive_angle": "I Was So Nervous to do this..."
+      "recommended_directive_angle": "Banned and Controversial Foods"
     },
     "BloxTwist": {
       "niche_label": "Roblox Cinematic Drama & Twist Stories",
@@ -285,27 +285,27 @@
       ],
       "auto_discovered_count": 4,
       "videos_scanned": 47,
-      "outliers_found": 16,
+      "outliers_found": 18,
       "top_outliers": [
         {
           "title": "LANKYBOX Playing POPPY PLAYTIME CHAPTER 5!? (FULL GAMEPLAY!)",
-          "views": 9441426,
-          "views_per_hour": 1285.7,
-          "outlier_multiplier": 24.44,
+          "views": 9463486,
+          "views_per_hour": 1285.5,
+          "outlier_multiplier": 32.42,
           "source_handle": "@LankyBox"
         },
         {
           "title": "LankyBox FORGOT TO STOP RECORDING in ESCAPE TSUNAMI FOR BRAINROTS!? (SHOCKING TRUTH REVEALED!)",
-          "views": 3378914,
+          "views": 3386885,
           "views_per_hour": 439.9,
-          "outlier_multiplier": 8.75,
+          "outlier_multiplier": 11.6,
           "source_handle": "@LankyBox"
         },
         {
           "title": "UNBOXING 100 GIANT MYSTERY HEADS! (ROBLOX, LILO & STITCH, LANKYBOX, FNAF, & MORE!)",
-          "views": 2235594,
-          "views_per_hour": 295.0,
-          "outlier_multiplier": 5.79,
+          "views": 2241735,
+          "views_per_hour": 295.1,
+          "outlier_multiplier": 7.68,
           "source_handle": "@LankyBox"
         }
       ],
