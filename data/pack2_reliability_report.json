@@ -1,26 +1,19 @@
 {
   "health": {
-    "checked_at": "2026-12-25T16:30:35.198937+05:30",
+    "checked_at": "2026-12-25T22:00:48.150127+05:30",
     "health_score": 100,
     "status": "HEALTHY",
     "deductions": []
   },
   "publishing": {
-    "checked_at": "2026-12-25T16:30:35.189194+05:30",
+    "checked_at": "2026-12-25T22:00:48.140694+05:30",
     "total_channels": 8,
     "verified_count": 8,
     "failed_count": 0,
     "anomalies": [],
     "channels": [
       {
-        "channel": "DoggoLogic",
-        "status": "VERIFIED",
-        "privacy": "unknown",
-        "hours_since_upload": null,
-        "issues": []
-      },
-      {
-        "channel": "MidnightPOV",
+        "channel": "PanchamDocs",
         "status": "VERIFIED",
         "privacy": "unknown",
         "hours_since_upload": null,
@@ -34,7 +27,14 @@
         "issues": []
       },
       {
-        "channel": "PanchamDocs",
+        "channel": "DoggoLogic",
+        "status": "VERIFIED",
+        "privacy": "unknown",
+        "hours_since_upload": null,
+        "issues": []
+      },
+      {
+        "channel": "MidnightPOV",
         "status": "VERIFIED",
         "privacy": "unknown",
         "hours_since_upload": null,
@@ -71,7 +71,7 @@
     ]
   },
   "resource_cfo": {
-    "updated_at": "2026-12-25T16:30:35.189216+05:30",
+    "updated_at": "2026-12-25T22:00:48.140719+05:30",
     "budget_inr": 0,
     "strict_zero_cost": true,
     "overall_risk": "LOW",
@@ -126,7 +126,7 @@
     "throttle_recommendations": []
   },
   "repo_drift": {
-    "audited_at": "2026-12-25T16:30:35.189485+05:30",
+    "audited_at": "2026-12-25T22:00:48.141072+05:30",
     "channels_audited": 8,
     "drift_score": 100,
     "findings_count": 0,
@@ -135,15 +135,15 @@
   },
   "backup": {
     "latest": {
-      "timestamp_ist": "2026-12-25T16:30:35.189633+05:30",
-      "archive": "data/backups/empire_backup_20261225_163035.zip",
+      "timestamp_ist": "2026-12-25T22:00:48.141223+05:30",
+      "archive": "data/backups/empire_backup_20261225_220048.zip",
       "file_count": 35,
       "dry_run": false,
-      "manifest_hash": "d354292b9dceb2ab23806735a9c6cda5631da86cc5c06b4202249d484ff0f68d"
+      "manifest_hash": "178fc100ebf5df57f89252a102d5073a703540b21f801cddf7071e25bb196f77"
     },
     "restore_verified": true,
     "verify_detail": {
-      "archive": "data/backups/empire_backup_20261225_163035.zip",
+      "archive": "data/backups/empire_backup_20261225_220048.zip",
       "verified_files": 35,
       "total_files": 35,
       "mismatches": []

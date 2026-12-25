@@ -328,6 +328,13 @@
       "category": "nightly_momentum",
       "lesson": "Top momentum niche=DoggoLogic; winning DNA=direct_statement; board=SCALE_WINNING_NICHES_AT_ZERO_COST",
       "confidence": 0.8
+    },
+    {
+      "ts": "2026-12-25T22:01:02.487193+05:30",
+      "channel": "DoggoLogic",
+      "category": "nightly_momentum",
+      "lesson": "Top momentum niche=DoggoLogic; winning DNA=pov_relatable; board=SCALE_WINNING_NICHES_AT_ZERO_COST",
+      "confidence": 0.8
     }
   ]
 }
