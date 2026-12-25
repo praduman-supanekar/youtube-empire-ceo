@@ -1,32 +1,32 @@
 {
-  "generated_utc": "2026-12-24T16:30:49Z",
+  "generated_utc": "2026-12-25T11:00:52Z",
   "window_days": 28,
   "channels": {
     "PanchamDocs": {
       "window_days": 28,
-      "start": "2026-11-26",
-      "end": "2026-12-23",
+      "start": "2026-11-27",
+      "end": "2026-12-24",
       "totals": {
-        "views": 784,
-        "minutes_watched": 280,
+        "views": 763,
+        "minutes_watched": 270,
         "avg_duration_sec": 43.0,
-        "avg_view_pct": 74.8,
+        "avg_view_pct": 75.4,
         "likes": 26,
-        "comments": 24,
+        "comments": 25,
         "shares": 0,
         "subs_gained": 3,
         "subs_lost": 1
       },
       "traffic": {
-        "shorts_feed_pct": 86.1,
+        "shorts_feed_pct": 86.6,
         "top_sources": [
           {
             "source": "SHORTS",
-            "pct": 86.1
+            "pct": 86.6
           },
           {
             "source": "YT_SEARCH",
-            "pct": 11.4
+            "pct": 11.0
           },
           {
             "source": "YT_CHANNEL",
@@ -36,9 +36,9 @@
       },
       "verdict": {
         "status": "ok",
-        "eligible": 8,
+        "eligible": 9,
         "needed": 5,
-        "median_avp": 74.6,
+        "median_avp": 72.4,
         "winners": [
           {
             "video_id": "2hs0vQGwpwg",
@@ -47,6 +47,14 @@
             "avp": 124.4,
             "avg_duration_sec": 78.0,
             "subs_gained": 1
+          },
+          {
+            "video_id": "wLsT5OSy2VI",
+            "title": "STOP Falling For This historical_mysteries_treasures Trap! #Shorts",
+            "views": 34,
+            "avp": 92.6,
+            "avg_duration_sec": 62.0,
+            "subs_gained": 0
           }
         ],
         "weak": [
@@ -71,29 +79,29 @@
     },
     "DoggoLogic": {
       "window_days": 28,
-      "start": "2026-11-26",
-      "end": "2026-12-23",
+      "start": "2026-11-27",
+      "end": "2026-12-24",
       "totals": {
-        "views": 11134,
-        "minutes_watched": 1718,
+        "views": 10924,
+        "minutes_watched": 1709,
         "avg_duration_sec": 17.0,
-        "avg_view_pct": 36.5,
-        "likes": 204,
-        "comments": 29,
+        "avg_view_pct": 36.8,
+        "likes": 200,
+        "comments": 30,
         "shares": 2,
-        "subs_gained": 17,
+        "subs_gained": 16,
         "subs_lost": 4
       },
       "traffic": {
-        "shorts_feed_pct": 95.6,
+        "shorts_feed_pct": 95.2,
         "top_sources": [
           {
             "source": "SHORTS",
-            "pct": 95.6
+            "pct": 95.2
           },
           {
             "source": "YT_SEARCH",
-            "pct": 3.4
+            "pct": 3.9
           },
           {
             "source": "YT_OTHER_PAGE",
@@ -103,9 +111,9 @@
       },
       "verdict": {
         "status": "ok",
-        "eligible": 26,
+        "eligible": 25,
         "needed": 5,
-        "median_avp": 32.5,
+        "median_avp": 32.7,
         "winners": [
           {
             "video_id": "6Cs_C3q5W7c",
@@ -116,20 +124,20 @@
             "subs_gained": 2
           },
           {
+            "video_id": "IAQZka5k3Oo",
+            "title": "Sunrise Alarm or Skip Gym? 😂 #Shorts",
+            "views": 1003,
+            "avp": 48.4,
+            "avg_duration_sec": 16.0,
+            "subs_gained": 0
+          },
+          {
             "video_id": "aChzsW0pGLQ",
             "title": "Choose Money or Friends? 🤔 #Shorts",
-            "views": 859,
+            "views": 860,
             "avp": 47.5,
             "avg_duration_sec": 23.0,
             "subs_gained": 1
-          },
-          {
-            "video_id": "vJwnMnVwFFc",
-            "title": "Shotgun or Snooze? 🤔 #Shorts",
-            "views": 248,
-            "avp": 47.2,
-            "avg_duration_sec": 16.0,
-            "subs_gained": 0
           }
         ],
         "weak": [
@@ -154,25 +162,25 @@
     },
     "MidnightPOV": {
       "window_days": 28,
-      "start": "2026-11-26",
-      "end": "2026-12-23",
+      "start": "2026-11-27",
+      "end": "2026-12-24",
       "totals": {
-        "views": 7174,
-        "minutes_watched": 398,
+        "views": 8085,
+        "minutes_watched": 456,
         "avg_duration_sec": 8.0,
-        "avg_view_pct": 89.1,
-        "likes": 99,
-        "comments": 24,
+        "avg_view_pct": 86.4,
+        "likes": 106,
+        "comments": 25,
         "shares": 1,
         "subs_gained": 4,
         "subs_lost": 1
       },
       "traffic": {
-        "shorts_feed_pct": 95.7,
+        "shorts_feed_pct": 95.8,
         "top_sources": [
           {
             "source": "SHORTS",
-            "pct": 95.7
+            "pct": 95.8
           },
           {
             "source": "YT_OTHER_PAGE",
@@ -186,9 +194,9 @@
       },
       "verdict": {
         "status": "ok",
-        "eligible": 19,
+        "eligible": 20,
         "needed": 5,
-        "median_avp": 82.8,
+        "median_avp": 82.0,
         "winners": [
           {
             "video_id": "TyO5ZdbLk2w",
@@ -229,29 +237,29 @@
     },
     "ThePancham": {
       "window_days": 28,
-      "start": "2026-11-26",
-      "end": "2026-12-23",
+      "start": "2026-11-27",
+      "end": "2026-12-24",
       "totals": {
-        "views": 4019,
+        "views": 4024,
         "minutes_watched": 457,
         "avg_duration_sec": 19.0,
-        "avg_view_pct": 42.3,
+        "avg_view_pct": 42.2,
         "likes": 32,
-        "comments": 22,
+        "comments": 23,
         "shares": 2,
         "subs_gained": 8,
         "subs_lost": 2
       },
       "traffic": {
-        "shorts_feed_pct": 95.3,
+        "shorts_feed_pct": 95.2,
         "top_sources": [
           {
             "source": "SHORTS",
-            "pct": 95.3
+            "pct": 95.2
           },
           {
             "source": "YT_SEARCH",
-            "pct": 4.5
+            "pct": 4.6
           },
           {
             "source": "YT_CHANNEL",
@@ -284,7 +292,7 @@
           {
             "video_id": "tl5c2gPb9kA",
             "title": "Why Does the Motel Clerk’s Rule 3 Keep Guests Awake? 🕯️ #Shorts",
-            "views": 81,
+            "views": 82,
             "avp": 66.7,
             "avg_duration_sec": 27.0,
             "subs_gained": 0
@@ -295,29 +303,29 @@
     },
     "Inside & Beyond": {
       "window_days": 28,
-      "start": "2026-11-26",
-      "end": "2026-12-23",
+      "start": "2026-11-27",
+      "end": "2026-12-24",
       "totals": {
-        "views": 1056,
-        "minutes_watched": 206,
+        "views": 1117,
+        "minutes_watched": 215,
         "avg_duration_sec": 27.0,
-        "avg_view_pct": 53.3,
+        "avg_view_pct": 53.1,
         "likes": 26,
-        "comments": 23,
+        "comments": 24,
         "shares": 0,
         "subs_gained": 4,
         "subs_lost": 2
       },
       "traffic": {
-        "shorts_feed_pct": 96.0,
+        "shorts_feed_pct": 96.1,
         "top_sources": [
           {
             "source": "SHORTS",
-            "pct": 96.0
+            "pct": 96.1
           },
           {
             "source": "YT_SEARCH",
-            "pct": 2.3
+            "pct": 2.5
           },
           {
             "source": "YT_OTHER_PAGE",
@@ -327,9 +335,9 @@
       },
       "verdict": {
         "status": "ok",
-        "eligible": 14,
+        "eligible": 15,
         "needed": 5,
-        "median_avp": 50.3,
+        "median_avp": 50.8,
         "winners": [
           {
             "video_id": "ZZWoaASDBOc",
@@ -378,29 +386,29 @@
     },
     "FlickMind": {
       "window_days": 28,
-      "start": "2026-11-26",
-      "end": "2026-12-23",
+      "start": "2026-11-27",
+      "end": "2026-12-24",
       "totals": {
-        "views": 702,
+        "views": 703,
         "minutes_watched": 53,
         "avg_duration_sec": 20.0,
-        "avg_view_pct": 45.2,
+        "avg_view_pct": 44.9,
         "likes": 3,
-        "comments": 23,
+        "comments": 24,
         "shares": 0,
         "subs_gained": 1,
         "subs_lost": 1
       },
       "traffic": {
-        "shorts_feed_pct": 95.2,
+        "shorts_feed_pct": 95.3,
         "top_sources": [
           {
             "source": "SHORTS",
-            "pct": 95.2
+            "pct": 95.3
           },
           {
             "source": "YT_SEARCH",
-            "pct": 2.8
+            "pct": 2.6
           },
           {
             "source": "NOTIFICATION",
@@ -461,8 +469,8 @@
     },
     "Roughly Smart": {
       "window_days": 28,
-      "start": "2026-11-26",
-      "end": "2026-12-23",
+      "start": "2026-11-27",
+      "end": "2026-12-24",
       "totals": {
         "views": 5,
         "minutes_watched": 0,
@@ -501,8 +509,8 @@
     },
     "BloxTwist": {
       "window_days": 28,
-      "start": "2026-11-26",
-      "end": "2026-12-23",
+      "start": "2026-11-27",
+      "end": "2026-12-24",
       "totals": {
         "views": 5,
         "minutes_watched": 1,
