@@ -67,36 +67,52 @@
     ],
     "PanchamDocs": [
       {
-        "channel_id": "UCJu3YgmpGgoc8tnrFG-d7IA",
-        "handle": "@thegtascientist",
+        "channel_id": "UCBVE0J8mua4MsjxPqrfAVsQ",
+        "handle": "@zylvee-s4g",
+        "subs": 7480,
+        "sample_video_views": 7379453,
+        "breakout_ratio": 986.558,
+        "discovered_at": "2026-12-26T16:30:33.766363+05:30"
+      },
+      {
+        "channel_id": "UCLPShh_f73oTwsiMZehv1DQ",
+        "handle": "@hiooo-i2p",
+        "subs": 38300,
+        "sample_video_views": 25992293,
+        "breakout_ratio": 678.65,
+        "discovered_at": "2026-12-26T16:30:33.766390+05:30"
+      },
+      {
+        "channel_id": "UCJwJkZytqh5TEYwV5WMTCHQ",
+        "handle": "@bcgilabs",
+        "subs": 10100,
+        "sample_video_views": 5192582,
+        "breakout_ratio": 514.117,
+        "discovered_at": "2026-12-26T16:30:33.766375+05:30"
+      },
+      {
+        "channel_id": "UCMtUARzewVgSDDFJUclq63A",
+        "handle": "@vinayexplainsyt",
+        "subs": 65600,
+        "sample_video_views": 7422488,
+        "breakout_ratio": 113.148,
+        "discovered_at": "2026-12-26T16:30:33.766385+05:30"
+      },
+      {
+        "channel_id": "UCKhu7TUXbTMYueSWCCMZ0ug",
+        "handle": "@오늘도울참실패-0521",
+        "subs": 67200,
+        "sample_video_views": 7286392,
+        "breakout_ratio": 108.428,
+        "discovered_at": "2026-12-26T16:30:33.766356+05:30"
+      },
+      {
+        "channel_id": "UChtLPkrvU6y7JA7KVp7gi9g",
+        "handle": "@wshortzzzz",
         "subs": 131000,
-        "sample_video_views": 8067547,
-        "breakout_ratio": 61.584,
-        "discovered_at": "2026-12-18T22:00:37.339209+05:30"
-      },
-      {
-        "channel_id": "UCXXTUwUV-q33jD_oGg5roNQ",
-        "handle": "@evaderfps",
-        "subs": 462000,
-        "sample_video_views": 14960007,
-        "breakout_ratio": 32.381,
-        "discovered_at": "2026-12-18T22:00:37.339198+05:30"
-      },
-      {
-        "channel_id": "UC59jWhPazXYi8Ny4vake45A",
-        "handle": "@gta5empire",
-        "subs": 401000,
-        "sample_video_views": 8838525,
-        "breakout_ratio": 22.041,
-        "discovered_at": "2026-12-18T22:00:37.339182+05:30"
-      },
-      {
-        "channel_id": "UCFUfZ1yCAG36_HXlJ8kSNFg",
-        "handle": "@dancersgt",
-        "subs": 391000,
-        "sample_video_views": 6475039,
-        "breakout_ratio": 16.56,
-        "discovered_at": "2026-12-18T22:00:37.339203+05:30"
+        "sample_video_views": 11666483,
+        "breakout_ratio": 89.057,
+        "discovered_at": "2026-12-26T16:30:33.766369+05:30"
       }
     ],
     "DoggoLogic": [
@@ -142,5 +158,5 @@
       }
     ]
   },
-  "updated_at": "2026-12-25T22:00:48.662994+05:30"
+  "updated_at": "2026-12-26T16:30:33.766399+05:30"
 }

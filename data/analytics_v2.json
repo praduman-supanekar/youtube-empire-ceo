@@ -1,18 +1,18 @@
 {
-  "generated_utc": "2026-12-25T16:31:02Z",
+  "generated_utc": "2026-12-26T11:00:46Z",
   "window_days": 28,
   "channels": {
     "PanchamDocs": {
       "window_days": 28,
-      "start": "2026-11-27",
-      "end": "2026-12-24",
+      "start": "2026-11-28",
+      "end": "2026-12-25",
       "totals": {
-        "views": 763,
-        "minutes_watched": 270,
+        "views": 722,
+        "minutes_watched": 249,
         "avg_duration_sec": 43.0,
-        "avg_view_pct": 75.4,
-        "likes": 26,
-        "comments": 25,
+        "avg_view_pct": 75.2,
+        "likes": 23,
+        "comments": 26,
         "shares": 0,
         "subs_gained": 3,
         "subs_lost": 1
@@ -26,11 +26,11 @@
           },
           {
             "source": "YT_SEARCH",
-            "pct": 11.0
+            "pct": 11.9
           },
           {
-            "source": "YT_CHANNEL",
-            "pct": 0.8
+            "source": "YT_OTHER_PAGE",
+            "pct": 0.7
           }
         ]
       },
@@ -38,7 +38,7 @@
         "status": "ok",
         "eligible": 9,
         "needed": 5,
-        "median_avp": 72.4,
+        "median_avp": 59.2,
         "winners": [
           {
             "video_id": "2hs0vQGwpwg",
@@ -49,11 +49,19 @@
             "subs_gained": 1
           },
           {
-            "video_id": "wLsT5OSy2VI",
-            "title": "STOP Falling For This historical_mysteries_treasures Trap! #Shorts",
-            "views": 34,
-            "avp": 92.6,
-            "avg_duration_sec": 62.0,
+            "video_id": "KclbDGWFCbg",
+            "title": "STOP Falling For This real_survival_miracles Trap! #Shorts",
+            "views": 36,
+            "avp": 79.9,
+            "avg_duration_sec": 51.0,
+            "subs_gained": 0
+          },
+          {
+            "video_id": "k9wstqlul1k",
+            "title": "Amber Room Mystery: Nazi Loot Vanishes in 1945 #Shorts",
+            "views": 152,
+            "avp": 76.8,
+            "avg_duration_sec": 37.0,
             "subs_gained": 0
           }
         ],
@@ -65,53 +73,45 @@
             "avp": 34.1,
             "avg_duration_sec": 16.0,
             "subs_gained": 0
-          },
-          {
-            "video_id": "B8YzBnchlI0",
-            "title": "12 Hours Adrift: Tsunami Survivor's Miracle Escape #Shorts",
-            "views": 57,
-            "avp": 42.9,
-            "avg_duration_sec": 20.0,
-            "subs_gained": 0
           }
         ]
       }
     },
     "DoggoLogic": {
       "window_days": 28,
-      "start": "2026-11-27",
-      "end": "2026-12-24",
+      "start": "2026-11-28",
+      "end": "2026-12-25",
       "totals": {
-        "views": 10924,
-        "minutes_watched": 1709,
+        "views": 10936,
+        "minutes_watched": 1706,
         "avg_duration_sec": 17.0,
         "avg_view_pct": 36.8,
-        "likes": 200,
-        "comments": 30,
+        "likes": 190,
+        "comments": 29,
         "shares": 2,
         "subs_gained": 16,
         "subs_lost": 4
       },
       "traffic": {
-        "shorts_feed_pct": 95.2,
+        "shorts_feed_pct": 95.0,
         "top_sources": [
           {
             "source": "SHORTS",
-            "pct": 95.2
+            "pct": 95.0
           },
           {
             "source": "YT_SEARCH",
-            "pct": 3.9
+            "pct": 4.1
           },
           {
             "source": "YT_OTHER_PAGE",
-            "pct": 0.8
+            "pct": 0.7
           }
         ]
       },
       "verdict": {
         "status": "ok",
-        "eligible": 25,
+        "eligible": 26,
         "needed": 5,
         "median_avp": 32.7,
         "winners": [
@@ -127,7 +127,7 @@
             "video_id": "IAQZka5k3Oo",
             "title": "Sunrise Alarm or Skip Gym? 😂 #Shorts",
             "views": 1003,
-            "avp": 48.4,
+            "avp": 48.5,
             "avg_duration_sec": 16.0,
             "subs_gained": 0
           },
@@ -162,25 +162,25 @@
     },
     "MidnightPOV": {
       "window_days": 28,
-      "start": "2026-11-27",
-      "end": "2026-12-24",
+      "start": "2026-11-28",
+      "end": "2026-12-25",
       "totals": {
-        "views": 8085,
-        "minutes_watched": 456,
+        "views": 8075,
+        "minutes_watched": 457,
         "avg_duration_sec": 8.0,
-        "avg_view_pct": 86.4,
-        "likes": 106,
-        "comments": 25,
+        "avg_view_pct": 86.0,
+        "likes": 105,
+        "comments": 26,
         "shares": 1,
         "subs_gained": 4,
         "subs_lost": 1
       },
       "traffic": {
-        "shorts_feed_pct": 95.8,
+        "shorts_feed_pct": 95.7,
         "top_sources": [
           {
             "source": "SHORTS",
-            "pct": 95.8
+            "pct": 95.7
           },
           {
             "source": "YT_OTHER_PAGE",
@@ -188,7 +188,7 @@
           },
           {
             "source": "YT_SEARCH",
-            "pct": 1.6
+            "pct": 1.8
           }
         ]
       },
@@ -198,14 +198,6 @@
         "needed": 5,
         "median_avp": 82.0,
         "winners": [
-          {
-            "video_id": "TyO5ZdbLk2w",
-            "title": "When 2 AM Secrets Light Up the Dark 🌙 #Shorts",
-            "views": 154,
-            "avp": 163.7,
-            "avg_duration_sec": 16.0,
-            "subs_gained": 0
-          },
           {
             "video_id": "5axbll6_WNk",
             "title": "When the night hears your heart 💫 #Shorts",
@@ -217,8 +209,16 @@
           {
             "video_id": "DtLM9JBjFx8",
             "title": "Cancel culture in your head 🌙 #Shorts",
-            "views": 803,
+            "views": 804,
             "avp": 106.5,
+            "avg_duration_sec": 10.0,
+            "subs_gained": 0
+          },
+          {
+            "video_id": "I8KecTJWhAk",
+            "title": "Who’s watching me? 🌧️ #Shorts",
+            "views": 449,
+            "avp": 104.1,
             "avg_duration_sec": 10.0,
             "subs_gained": 0
           }
@@ -237,15 +237,15 @@
     },
     "ThePancham": {
       "window_days": 28,
-      "start": "2026-11-27",
-      "end": "2026-12-24",
+      "start": "2026-11-28",
+      "end": "2026-12-25",
       "totals": {
-        "views": 4024,
-        "minutes_watched": 457,
+        "views": 4025,
+        "minutes_watched": 458,
         "avg_duration_sec": 19.0,
-        "avg_view_pct": 42.2,
+        "avg_view_pct": 42.3,
         "likes": 32,
-        "comments": 23,
+        "comments": 24,
         "shares": 2,
         "subs_gained": 8,
         "subs_lost": 2
@@ -303,15 +303,15 @@
     },
     "Inside & Beyond": {
       "window_days": 28,
-      "start": "2026-11-27",
-      "end": "2026-12-24",
+      "start": "2026-11-28",
+      "end": "2026-12-25",
       "totals": {
-        "views": 1117,
+        "views": 1118,
         "minutes_watched": 215,
         "avg_duration_sec": 27.0,
         "avg_view_pct": 53.1,
         "likes": 26,
-        "comments": 24,
+        "comments": 25,
         "shares": 0,
         "subs_gained": 4,
         "subs_lost": 2
@@ -386,15 +386,15 @@
     },
     "FlickMind": {
       "window_days": 28,
-      "start": "2026-11-27",
-      "end": "2026-12-24",
+      "start": "2026-11-28",
+      "end": "2026-12-25",
       "totals": {
-        "views": 703,
+        "views": 704,
         "minutes_watched": 53,
         "avg_duration_sec": 20.0,
         "avg_view_pct": 44.9,
         "likes": 3,
-        "comments": 24,
+        "comments": 25,
         "shares": 0,
         "subs_gained": 1,
         "subs_lost": 1
@@ -469,8 +469,8 @@
     },
     "Roughly Smart": {
       "window_days": 28,
-      "start": "2026-11-27",
-      "end": "2026-12-24",
+      "start": "2026-11-28",
+      "end": "2026-12-25",
       "totals": {
         "views": 5,
         "minutes_watched": 0,
@@ -509,8 +509,8 @@
     },
     "BloxTwist": {
       "window_days": 28,
-      "start": "2026-11-27",
-      "end": "2026-12-24",
+      "start": "2026-11-28",
+      "end": "2026-12-25",
       "totals": {
         "views": 5,
         "minutes_watched": 1,
