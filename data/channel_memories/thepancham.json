@@ -1,6 +1,6 @@
 {
   "schema_version": "5.0.0-stage2",
-  "updated_utc": "2026-12-26T11:00:33Z",
+  "updated_utc": "2026-12-26T16:31:17Z",
   "channel": "ThePancham",
   "format": "shorts_psychological_horror",
   "voice_lock": "en-US-ChristopherNeural",
@@ -12,8 +12,8 @@
   "stats": {
     "subs": 6,
     "total_views": 4030,
-    "latest_views": 3,
-    "avg_views": 155.0,
+    "latest_views": 1,
+    "avg_views": 149.3,
     "sync_lag": false
   },
   "ypp_progress": {
