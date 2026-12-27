@@ -1,41 +1,6 @@
 {
   "snapshots": [
     {
-      "timestamp_ist": "2026-11-29T00:15:05.187928+05:30",
-      "channels": {
-        "PanchamDocs": {
-          "subs": 6,
-          "total_views": 587,
-          "video_count": 9
-        },
-        "DoggoLogic": {
-          "subs": 1,
-          "total_views": 2980,
-          "video_count": 6
-        },
-        "MidnightPOV": {
-          "subs": 1,
-          "total_views": 155,
-          "video_count": 2
-        },
-        "ThePancham": {
-          "subs": 1,
-          "total_views": 0,
-          "video_count": 1
-        },
-        "Inside & Beyond": {
-          "subs": 1,
-          "total_views": 0,
-          "video_count": 1
-        },
-        "FlickMind": {
-          "subs": 6,
-          "total_views": 2,
-          "video_count": 1
-        }
-      }
-    },
-    {
       "timestamp_ist": "2026-11-29T00:21:52.136310+05:30",
       "channels": {
         "PanchamDocs": {
@@ -2165,6 +2130,43 @@
         "FlickMind": {
           "subs": 6,
           "total_views": 711
+        },
+        "Roughly Smart": {
+          "subs": 0,
+          "total_views": 5
+        },
+        "BloxTwist": {
+          "subs": 0,
+          "total_views": 0
+        }
+      }
+    },
+    {
+      "timestamp_ist": "2026-12-27T16:30:25.062154+05:30",
+      "channels": {
+        "DoggoLogic": {
+          "subs": 16,
+          "total_views": 14922
+        },
+        "MidnightPOV": {
+          "subs": 3,
+          "total_views": 8874
+        },
+        "Inside & Beyond": {
+          "subs": 3,
+          "total_views": 1194
+        },
+        "ThePancham": {
+          "subs": 6,
+          "total_views": 4033
+        },
+        "PanchamDocs": {
+          "subs": 8,
+          "total_views": 923
+        },
+        "FlickMind": {
+          "subs": 6,
+          "total_views": 712
         },
         "Roughly Smart": {
           "subs": 0,
