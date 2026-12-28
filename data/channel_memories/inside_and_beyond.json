@@ -1,6 +1,6 @@
 {
   "schema_version": "5.0.0-stage2",
-  "updated_utc": "2026-12-28T11:00:39Z",
+  "updated_utc": "2026-12-28T16:30:33Z",
   "channel": "Inside & Beyond",
   "format": "shorts_3d_science",
   "voice_lock": "en-US-EricNeural",
@@ -11,16 +11,16 @@
   ],
   "stats": {
     "subs": 3,
-    "total_views": 1201,
-    "latest_views": 5,
-    "avg_views": 41.4,
+    "total_views": 1202,
+    "latest_views": 1,
+    "avg_views": 40.1,
     "sync_lag": false
   },
   "ypp_progress": {
     "subs_current": 3,
     "subs_target": 1000,
     "subs_pct": 0.3,
-    "views_current": 1201,
+    "views_current": 1202,
     "views_target": 10000000,
     "views_pct": 0.012
   },
