@@ -1,7 +1,40 @@
 {
   "niches": {
     "MidnightPOV": [],
-    "ThePancham": [],
+    "ThePancham": [
+      {
+        "channel_id": "UCbWOifsAnI9bQDBC9bzjKPg",
+        "handle": "@nosheenscarystories999",
+        "subs": 7490,
+        "sample_video_views": 3388,
+        "breakout_ratio": 0.452,
+        "discovered_at": "2026-12-29T16:30:57.089148+05:30"
+      },
+      {
+        "channel_id": "UCAYAGs3m-JaLJPyUM4dfHuA",
+        "handle": "@horrorstories9999-w7b",
+        "subs": 28500,
+        "sample_video_views": 4934,
+        "breakout_ratio": 0.173,
+        "discovered_at": "2026-12-29T16:30:57.089140+05:30"
+      },
+      {
+        "channel_id": "UCQbKk4fa3B23YDmVXjv-j4w",
+        "handle": "@horrorno2",
+        "subs": 126000,
+        "sample_video_views": 15286,
+        "breakout_ratio": 0.121,
+        "discovered_at": "2026-12-29T16:30:57.089124+05:30"
+      },
+      {
+        "channel_id": "UC4H0Ig_-z5EkDDk3MEHFDbg",
+        "handle": "@고라니율",
+        "subs": 329000,
+        "sample_video_views": 19306,
+        "breakout_ratio": 0.059,
+        "discovered_at": "2026-12-29T16:30:57.089154+05:30"
+      }
+    ],
     "Inside & Beyond": [],
     "FlickMind": [
       {
@@ -150,5 +183,5 @@
       }
     ]
   },
-  "updated_at": "2026-12-28T22:00:34.360879+05:30"
+  "updated_at": "2026-12-29T16:30:57.089161+05:30"
 }

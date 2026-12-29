@@ -1,32 +1,32 @@
 {
-  "updated_at": "2026-12-28T22:00:33.946784+05:30",
+  "updated_at": "2026-12-29T16:30:56.546273+05:30",
   "niches_mapped": 8,
-  "discovered_today_niche": "MidnightPOV",
+  "discovered_today_niche": "ThePancham",
   "live_api_used": true,
   "hottest_breakouts": [
     {
       "channel": "DoggoLogic",
-      "top_multiplier": 86.53,
+      "top_multiplier": 86.45,
       "title": "The Incredible Transformation Of A Shiba After 3 Months 😳 | Scholar De Hen"
     },
     {
+      "channel": "ThePancham",
+      "top_multiplier": 71.36,
+      "title": "10 Scariest TRUE Stories of 2026"
+    },
+    {
       "channel": "BloxTwist",
-      "top_multiplier": 41.73,
+      "top_multiplier": 59.95,
       "title": "LANKYBOX Playing POPPY PLAYTIME CHAPTER 5!? (FULL GAMEPLAY!)"
     },
     {
       "channel": "MidnightPOV",
-      "top_multiplier": 34.75,
+      "top_multiplier": 42.45,
       "title": "cozy winter music ❄️ lofi beats to study / relax to"
     },
     {
-      "channel": "Inside & Beyond",
-      "top_multiplier": 34.74,
-      "title": "Are Rogue Waves Real?"
-    },
-    {
       "channel": "FlickMind",
-      "top_multiplier": 33.35,
+      "top_multiplier": 39.42,
       "title": "😱What kind of interesting things happen when a top-tier assassin encounters a \"chosen one\"?"
     }
   ],
@@ -44,23 +44,23 @@
       "top_outliers": [
         {
           "title": "How Does a Helicopter Fly | 3D Eye",
-          "views": 17709689,
-          "views_per_hour": 231499.2,
-          "outlier_multiplier": 20.92,
+          "views": 18293235,
+          "views_per_hour": 192560.4,
+          "outlier_multiplier": 20.6,
           "source_handle": "UC77PEgjHoZkdfpxcR3_k89Q"
         },
         {
           "title": "How to Build a Nuclear Bunker | 3D Animation",
-          "views": 9287720,
-          "views_per_hour": 39981.6,
-          "outlier_multiplier": 10.97,
+          "views": 9346441,
+          "views_per_hour": 37266.5,
+          "outlier_multiplier": 10.53,
           "source_handle": "UC77PEgjHoZkdfpxcR3_k89Q"
         },
         {
           "title": "How Dams Are Built | 3D Eye",
-          "views": 6676580,
-          "views_per_hour": 185460.6,
-          "outlier_multiplier": 7.89,
+          "views": 7507368,
+          "views_per_hour": 137749.9,
+          "outlier_multiplier": 8.46,
           "source_handle": "UC77PEgjHoZkdfpxcR3_k89Q"
         }
       ],
@@ -79,23 +79,23 @@
       "top_outliers": [
         {
           "title": "The Incredible Transformation Of A Shiba After 3 Months 😳 | Scholar De Hen",
-          "views": 4944947,
-          "views_per_hour": 12695.6,
-          "outlier_multiplier": 86.53,
+          "views": 4973399,
+          "views_per_hour": 12189.7,
+          "outlier_multiplier": 86.45,
           "source_handle": "UCoUZAByK_-hHkJIbl9eBBew"
         },
         {
           "title": "Todd on his way to heal everyone's broken heart ❤️‍🩹",
-          "views": 1604336,
-          "views_per_hour": 1907.7,
-          "outlier_multiplier": 28.08,
+          "views": 1610561,
+          "views_per_hour": 1873.8,
+          "outlier_multiplier": 28.0,
           "source_handle": "@TuckerBudzyn"
         },
         {
           "title": "Cách 1 Thủ Lĩnh Thiết Lập Trật Tự Trong Đàn 😳 |  Thánh Nói Nhiều",
-          "views": 1441991,
-          "views_per_hour": 7034.1,
-          "outlier_multiplier": 25.23,
+          "views": 1457119,
+          "views_per_hour": 6519.5,
+          "outlier_multiplier": 25.33,
           "source_handle": "UCbOwC2LdkwqTahY_3A63M4A"
         }
       ],
@@ -110,27 +110,27 @@
       ],
       "auto_discovered_count": 0,
       "videos_scanned": 24,
-      "outliers_found": 8,
+      "outliers_found": 9,
       "top_outliers": [
         {
           "title": "cozy winter music ❄️ lofi beats to study / relax to",
-          "views": 852421,
-          "views_per_hour": 2537.0,
-          "outlier_multiplier": 34.75,
+          "views": 897390,
+          "views_per_hour": 2531.4,
+          "outlier_multiplier": 42.45,
           "source_handle": "@LofiGirl"
         },
         {
           "title": "Chillhop Sanctuary ❄️ [cozy beats / winter lofi mix]",
-          "views": 279229,
-          "views_per_hour": 242.3,
-          "outlier_multiplier": 11.38,
+          "views": 280761,
+          "views_per_hour": 239.8,
+          "outlier_multiplier": 13.28,
           "source_handle": "@ChillhopMusic"
         },
         {
           "title": "❄️ Chillhop Essentials · Winter 2026 [relaxing lofi beats / winter mix]",
-          "views": 224495,
-          "views_per_hour": 346.2,
-          "outlier_multiplier": 9.15,
+          "views": 226729,
+          "views_per_hour": 339.9,
+          "outlier_multiplier": 10.72,
           "source_handle": "@ChillhopMusic"
         }
       ],
@@ -143,29 +143,29 @@
         "@BeBusta",
         "@Chills"
       ],
-      "auto_discovered_count": 0,
-      "videos_scanned": 16,
-      "outliers_found": 4,
+      "auto_discovered_count": 4,
+      "videos_scanned": 40,
+      "outliers_found": 9,
       "top_outliers": [
         {
           "title": "10 Scariest TRUE Stories of 2026",
-          "views": 1270867,
-          "views_per_hour": 2855.9,
-          "outlier_multiplier": 3.61,
+          "views": 1298417,
+          "views_per_hour": 2801.3,
+          "outlier_multiplier": 71.36,
           "source_handle": "@MrNightmare"
         },
         {
           "title": "4 Unjolly TRUE Christmas Horror Stories",
-          "views": 1147479,
-          "views_per_hour": 3471.9,
-          "outlier_multiplier": 3.26,
+          "views": 1160444,
+          "views_per_hour": 3325.1,
+          "outlier_multiplier": 63.78,
           "source_handle": "@MrNightmare"
         },
         {
           "title": "3 Disturbing TRUE Stranded Horror Stories",
-          "views": 1129763,
-          "views_per_hour": 4370.5,
-          "outlier_multiplier": 3.21,
+          "views": 1151901,
+          "views_per_hour": 4158.5,
+          "outlier_multiplier": 63.31,
           "source_handle": "@MrNightmare"
         }
       ],
@@ -184,23 +184,23 @@
       "top_outliers": [
         {
           "title": "Are Rogue Waves Real?",
-          "views": 16543319,
-          "views_per_hour": 20822.3,
-          "outlier_multiplier": 34.74,
+          "views": 16617179,
+          "views_per_hour": 20439.3,
+          "outlier_multiplier": 34.83,
           "source_handle": "@Veritasium"
         },
         {
           "title": "This AI Company Has No Shame",
-          "views": 12907306,
-          "views_per_hour": 21458.5,
-          "outlier_multiplier": 27.11,
+          "views": 13009750,
+          "views_per_hour": 20983.5,
+          "outlier_multiplier": 27.27,
           "source_handle": "@Kurzgesagt"
         },
         {
           "title": "Stealth is so much weirder than I thought...",
-          "views": 11149263,
-          "views_per_hour": 22130.3,
-          "outlier_multiplier": 23.41,
+          "views": 11243063,
+          "views_per_hour": 21526.1,
+          "outlier_multiplier": 23.56,
           "source_handle": "@Veritasium"
         }
       ],
@@ -215,27 +215,27 @@
       ],
       "auto_discovered_count": 2,
       "videos_scanned": 32,
-      "outliers_found": 11,
+      "outliers_found": 12,
       "top_outliers": [
         {
           "title": "😱What kind of interesting things happen when a top-tier assassin encounters a \"chosen one\"?",
-          "views": 3557093,
-          "views_per_hour": 8579.6,
-          "outlier_multiplier": 33.35,
+          "views": 3558479,
+          "views_per_hour": 8216.3,
+          "outlier_multiplier": 39.42,
           "source_handle": "UCyQK0EzCwgd7t2-20mgsOmg"
         },
         {
           "title": "😱Can the Police Rescue the Family Trapped Inside This Car?#shorts #shortvideo",
-          "views": 2737067,
-          "views_per_hour": 5643.4,
-          "outlier_multiplier": 25.66,
+          "views": 2737203,
+          "views_per_hour": 5436.4,
+          "outlier_multiplier": 30.32,
           "source_handle": "UCyQK0EzCwgd7t2-20mgsOmg"
         },
         {
           "title": "😂Aliens arrive on Earth piloting \"humanoid mechs\"—hilarious from start to finish.",
-          "views": 974367,
-          "views_per_hour": 2490.7,
-          "outlier_multiplier": 9.14,
+          "views": 974396,
+          "views_per_hour": 2378.3,
+          "outlier_multiplier": 10.79,
           "source_handle": "UCyQK0EzCwgd7t2-20mgsOmg"
         }
       ],
@@ -254,23 +254,23 @@
       "top_outliers": [
         {
           "title": "Banned and Controversial Foods",
-          "views": 10486567,
-          "views_per_hour": 432.8,
-          "outlier_multiplier": 14.69,
+          "views": 10488936,
+          "views_per_hour": 432.5,
+          "outlier_multiplier": 14.13,
           "source_handle": "@SamONellaAcademy"
         },
         {
           "title": "Pliny Explains it All: The Historia Naturalis Abridged (Books I-II)",
-          "views": 9587276,
-          "views_per_hour": 544.7,
-          "outlier_multiplier": 13.43,
+          "views": 9589332,
+          "views_per_hour": 544.3,
+          "outlier_multiplier": 12.92,
           "source_handle": "@SamONellaAcademy"
         },
         {
           "title": "ALL I want for christmas is… 🥹❄️ #coupletrend #obsession #wishlistinspo #blueeyes",
-          "views": 7164716,
-          "views_per_hour": 79608.0,
-          "outlier_multiplier": 10.03,
+          "views": 7296316,
+          "views_per_hour": 67247.2,
+          "outlier_multiplier": 9.83,
           "source_handle": "UCq1wdcNcTvdNDzkMfd7N3Yg"
         }
       ],
@@ -289,23 +289,23 @@
       "top_outliers": [
         {
           "title": "LANKYBOX Playing POPPY PLAYTIME CHAPTER 5!? (FULL GAMEPLAY!)",
-          "views": 9572130,
-          "views_per_hour": 1282.5,
-          "outlier_multiplier": 41.73,
+          "views": 9596348,
+          "views_per_hour": 1282.6,
+          "outlier_multiplier": 59.95,
           "source_handle": "@LankyBox"
         },
         {
           "title": "LankyBox FORGOT TO STOP RECORDING in ESCAPE TSUNAMI FOR BRAINROTS!? (SHOCKING TRUTH REVEALED!)",
-          "views": 3418606,
-          "views_per_hour": 438.2,
-          "outlier_multiplier": 14.9,
+          "views": 3425672,
+          "views_per_hour": 438.1,
+          "outlier_multiplier": 21.4,
           "source_handle": "@LankyBox"
         },
         {
           "title": "UNBOXING 100 GIANT MYSTERY HEADS! (ROBLOX, LILO & STITCH, LANKYBOX, FNAF, & MORE!)",
-          "views": 2264722,
-          "views_per_hour": 294.2,
-          "outlier_multiplier": 9.87,
+          "views": 2269499,
+          "views_per_hour": 294.1,
+          "outlier_multiplier": 14.18,
           "source_handle": "@LankyBox"
         }
       ],

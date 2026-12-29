@@ -1,32 +1,32 @@
 {
-  "generated_utc": "2026-12-28T16:31:04Z",
+  "generated_utc": "2026-12-29T11:01:15Z",
   "window_days": 28,
   "channels": {
     "PanchamDocs": {
       "window_days": 28,
-      "start": "2026-11-30",
-      "end": "2026-12-27",
+      "start": "2026-12-01",
+      "end": "2026-12-28",
       "totals": {
-        "views": 601,
-        "minutes_watched": 192,
-        "avg_duration_sec": 42.0,
-        "avg_view_pct": 81.1,
-        "likes": 13,
+        "views": 582,
+        "minutes_watched": 179,
+        "avg_duration_sec": 40.0,
+        "avg_view_pct": 79.3,
+        "likes": 10,
         "comments": 26,
         "shares": 0,
         "subs_gained": 1,
         "subs_lost": 0
       },
       "traffic": {
-        "shorts_feed_pct": 85.2,
+        "shorts_feed_pct": 84.9,
         "top_sources": [
           {
             "source": "SHORTS",
-            "pct": 85.2
+            "pct": 84.9
           },
           {
             "source": "YT_SEARCH",
-            "pct": 13.5
+            "pct": 13.7
           },
           {
             "source": "SUBSCRIBER",
@@ -38,7 +38,7 @@
         "status": "ok",
         "eligible": 7,
         "needed": 5,
-        "median_avp": 72.4,
+        "median_avp": 69.7,
         "winners": [
           {
             "video_id": "2hs0vQGwpwg",
@@ -71,14 +71,14 @@
     },
     "DoggoLogic": {
       "window_days": 28,
-      "start": "2026-11-30",
-      "end": "2026-12-27",
+      "start": "2026-12-01",
+      "end": "2026-12-28",
       "totals": {
-        "views": 11522,
-        "minutes_watched": 1763,
+        "views": 11706,
+        "minutes_watched": 1792,
         "avg_duration_sec": 17.0,
         "avg_view_pct": 37.5,
-        "likes": 207,
+        "likes": 209,
         "comments": 29,
         "shares": 2,
         "subs_gained": 20,
@@ -111,7 +111,7 @@
             "video_id": "TR0s4hp1uQI",
             "title": "Ride, Latte, Cactus? 😏 #Shorts",
             "views": 737,
-            "avp": 61.7,
+            "avp": 61.6,
             "avg_duration_sec": 16.0,
             "subs_gained": 3
           },
@@ -136,7 +136,7 @@
           {
             "video_id": "EbmwmYx-Sks",
             "title": "I Said No Fries, Then Ate Yours 😂 #Shorts",
-            "views": 415,
+            "views": 417,
             "avp": 22.3,
             "avg_duration_sec": 10.0,
             "subs_gained": 0
@@ -154,13 +154,13 @@
     },
     "MidnightPOV": {
       "window_days": 28,
-      "start": "2026-11-30",
-      "end": "2026-12-27",
+      "start": "2026-12-01",
+      "end": "2026-12-28",
       "totals": {
-        "views": 7690,
-        "minutes_watched": 419,
+        "views": 7642,
+        "minutes_watched": 416,
         "avg_duration_sec": 8.0,
-        "avg_view_pct": 83.6,
+        "avg_view_pct": 83.2,
         "likes": 96,
         "comments": 27,
         "shares": 1,
@@ -168,18 +168,18 @@
         "subs_lost": 1
       },
       "traffic": {
-        "shorts_feed_pct": 95.6,
+        "shorts_feed_pct": 95.5,
         "top_sources": [
           {
             "source": "SHORTS",
-            "pct": 95.6
-          },
-          {
-            "source": "YT_OTHER_PAGE",
-            "pct": 2.0
+            "pct": 95.5
           },
           {
             "source": "YT_SEARCH",
+            "pct": 2.0
+          },
+          {
+            "source": "YT_OTHER_PAGE",
             "pct": 2.0
           }
         ]
@@ -188,16 +188,8 @@
         "status": "ok",
         "eligible": 21,
         "needed": 5,
-        "median_avp": 81.2,
+        "median_avp": 75.9,
         "winners": [
-          {
-            "video_id": "5axbll6_WNk",
-            "title": "When the night hears your heart 💫 #Shorts",
-            "views": 139,
-            "avp": 107.9,
-            "avg_duration_sec": 10.0,
-            "subs_gained": 0
-          },
           {
             "video_id": "DtLM9JBjFx8",
             "title": "Cancel culture in your head 🌙 #Shorts",
@@ -213,34 +205,33 @@
             "avp": 104.1,
             "avg_duration_sec": 10.0,
             "subs_gained": 0
-          }
-        ],
-        "weak": [
+          },
           {
-            "video_id": "QxseI0EnTdA",
-            "title": "Bank Balance Horror Twist 🌙 #Shorts",
-            "views": 116,
-            "avp": 56.7,
-            "avg_duration_sec": 5.0,
+            "video_id": "FL2riymsD4k",
+            "title": "Sunset Ride & the Memory That Fades 🌇 #Shorts",
+            "views": 150,
+            "avp": 100.4,
+            "avg_duration_sec": 10.0,
             "subs_gained": 0
           }
-        ]
+        ],
+        "weak": []
       }
     },
     "ThePancham": {
       "window_days": 28,
-      "start": "2026-11-30",
-      "end": "2026-12-27",
+      "start": "2026-12-01",
+      "end": "2026-12-28",
       "totals": {
-        "views": 3117,
-        "minutes_watched": 324,
-        "avg_duration_sec": 19.0,
-        "avg_view_pct": 44.1,
-        "likes": 26,
+        "views": 3048,
+        "minutes_watched": 311,
+        "avg_duration_sec": 18.0,
+        "avg_view_pct": 43.7,
+        "likes": 25,
         "comments": 25,
-        "shares": 1,
-        "subs_gained": 7,
-        "subs_lost": 2
+        "shares": 0,
+        "subs_gained": 6,
+        "subs_lost": 1
       },
       "traffic": {
         "shorts_feed_pct": 95.5,
@@ -268,9 +259,9 @@
           {
             "video_id": "fw2YRoLby7A",
             "title": "Midnight Doorbell Alert Shows Something Inside 👻 #Shorts",
-            "views": 210,
-            "avp": 89.5,
-            "avg_duration_sec": 42.0,
+            "views": 151,
+            "avp": 109.6,
+            "avg_duration_sec": 51.0,
             "subs_gained": 0
           },
           {
@@ -295,29 +286,29 @@
     },
     "Inside & Beyond": {
       "window_days": 28,
-      "start": "2026-11-30",
-      "end": "2026-12-27",
+      "start": "2026-12-01",
+      "end": "2026-12-28",
       "totals": {
-        "views": 1139,
-        "minutes_watched": 214,
+        "views": 1104,
+        "minutes_watched": 206,
         "avg_duration_sec": 27.0,
-        "avg_view_pct": 53.0,
-        "likes": 24,
+        "avg_view_pct": 52.7,
+        "likes": 22,
         "comments": 26,
         "shares": 0,
-        "subs_gained": 3,
-        "subs_lost": 1
+        "subs_gained": 1,
+        "subs_lost": 0
       },
       "traffic": {
-        "shorts_feed_pct": 95.4,
+        "shorts_feed_pct": 95.0,
         "top_sources": [
           {
             "source": "SHORTS",
-            "pct": 95.4
+            "pct": 95.0
           },
           {
             "source": "YT_SEARCH",
-            "pct": 3.0
+            "pct": 3.4
           },
           {
             "source": "YT_OTHER_PAGE",
@@ -327,18 +318,10 @@
       },
       "verdict": {
         "status": "ok",
-        "eligible": 15,
+        "eligible": 14,
         "needed": 5,
-        "median_avp": 50.8,
+        "median_avp": 49.6,
         "winners": [
-          {
-            "video_id": "ZZWoaASDBOc",
-            "title": "Can a squid see in total darkness? 🦑 #Shorts",
-            "views": 64,
-            "avp": 70.4,
-            "avg_duration_sec": 31.0,
-            "subs_gained": 2
-          },
           {
             "video_id": "Occfl9dEODI",
             "title": "What If You Touched a Neutron Star for a Second? 🌟 #Shorts",
@@ -353,6 +336,14 @@
             "views": 62,
             "avp": 63.5,
             "avg_duration_sec": 31.0,
+            "subs_gained": 0
+          },
+          {
+            "video_id": "0RtpSjwW11k",
+            "title": "Why Does Water Flow Downward Under Ice? 🌊 #Shorts",
+            "views": 54,
+            "avp": 63.0,
+            "avg_duration_sec": 36.0,
             "subs_gained": 0
           }
         ],
@@ -378,13 +369,13 @@
     },
     "FlickMind": {
       "window_days": 28,
-      "start": "2026-11-30",
-      "end": "2026-12-27",
+      "start": "2026-12-01",
+      "end": "2026-12-28",
       "totals": {
-        "views": 692,
+        "views": 677,
         "minutes_watched": 51,
         "avg_duration_sec": 20.0,
-        "avg_view_pct": 44.7,
+        "avg_view_pct": 45.5,
         "likes": 3,
         "comments": 26,
         "shares": 0,
@@ -392,19 +383,19 @@
         "subs_lost": 1
       },
       "traffic": {
-        "shorts_feed_pct": 94.8,
+        "shorts_feed_pct": 95.1,
         "top_sources": [
           {
             "source": "SHORTS",
-            "pct": 94.8
+            "pct": 95.1
           },
           {
             "source": "YT_SEARCH",
-            "pct": 3.0
+            "pct": 3.1
           },
           {
             "source": "NOTIFICATION",
-            "pct": 1.3
+            "pct": 1.2
           }
         ]
       },
@@ -461,8 +452,8 @@
     },
     "Roughly Smart": {
       "window_days": 28,
-      "start": "2026-11-30",
-      "end": "2026-12-27",
+      "start": "2026-12-01",
+      "end": "2026-12-28",
       "totals": {
         "views": 5,
         "minutes_watched": 0,
@@ -501,8 +492,8 @@
     },
     "BloxTwist": {
       "window_days": 28,
-      "start": "2026-11-30",
-      "end": "2026-12-27",
+      "start": "2026-12-01",
+      "end": "2026-12-28",
       "totals": {
         "views": 5,
         "minutes_watched": 1,
