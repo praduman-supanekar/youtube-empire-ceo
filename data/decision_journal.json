@@ -2,19 +2,6 @@
   "schema_version": "5.0.0",
   "entries": [
     {
-      "decision_id": "dec_67fc0d69b1",
-      "timestamp_utc": "2026-12-18T11:01:25Z",
-      "channel": "MidnightPOV",
-      "trigger": "preflight_or_nightly_directives",
-      "problem": "Latest video verdict=NORMAL, slop=LOW",
-      "chosen_action": "update_ceo_directives",
-      "permission_level": "LEVEL_2_CONTROLLED",
-      "confidence": 0.9,
-      "reason": "20 videos baseline",
-      "result": "Directives + AntiSlop synced (NORMAL, slop=LOW, bans=1)",
-      "dry_run": false
-    },
-    {
       "decision_id": "dec_f6033c745d",
       "timestamp_utc": "2026-12-18T11:01:27Z",
       "channel": "DoggoLogic",
@@ -1559,6 +1546,19 @@
       "confidence": 0.5,
       "reason": "very small sample (<3 videos)",
       "result": "Sync HTTP 404",
+      "dry_run": false
+    },
+    {
+      "decision_id": "dec_1580fd17d2",
+      "timestamp_utc": "2026-12-29T16:31:26Z",
+      "channel": "Roughly Smart",
+      "trigger": "nightly_health",
+      "problem": "Run #52063031127 failed attempt 2",
+      "chosen_action": "escalate_to_owner",
+      "permission_level": "LEVEL_1_AUTONOMOUS",
+      "confidence": 0.92,
+      "reason": "Repeat failure — blind retry stopped",
+      "result": "Escalated",
       "dry_run": false
     }
   ],
