@@ -2,56 +2,7 @@
   "niches": {
     "MidnightPOV": [],
     "ThePancham": [],
-    "Inside & Beyond": [
-      {
-        "channel_id": "UCAgicwXJeE7KwRXYR0CBDWg",
-        "handle": "@infinitelearning2006",
-        "subs": 2480,
-        "sample_video_views": 1224575,
-        "breakout_ratio": 493.78,
-        "discovered_at": "2026-12-30T16:30:57.950498+05:30"
-      },
-      {
-        "channel_id": "UCd9VqpZLaFAtW-7TT5QwKMg",
-        "handle": "@neonbouncehq",
-        "subs": 40200,
-        "sample_video_views": 16952716,
-        "breakout_ratio": 421.709,
-        "discovered_at": "2026-12-30T16:30:57.950511+05:30"
-      },
-      {
-        "channel_id": "UC2UPStk47kvhBn8P7Q5BaAg",
-        "handle": "@paloaltonetworks",
-        "subs": 48800,
-        "sample_video_views": 13140146,
-        "breakout_ratio": 269.265,
-        "discovered_at": "2026-12-30T16:30:57.950522+05:30"
-      },
-      {
-        "channel_id": "UCmcfJKG53HvPqv3AQIVnobQ",
-        "handle": "@sothatswhy-f3q",
-        "subs": 22900,
-        "sample_video_views": 2866625,
-        "breakout_ratio": 125.18,
-        "discovered_at": "2026-12-30T16:30:57.950489+05:30"
-      },
-      {
-        "channel_id": "UCTrvbch3SNNC2Lwf09ABckg",
-        "handle": "@rohithexplains",
-        "subs": 23400,
-        "sample_video_views": 1582445,
-        "breakout_ratio": 67.626,
-        "discovered_at": "2026-12-30T16:30:57.950505+05:30"
-      },
-      {
-        "channel_id": "UCRPpw238VzIoP3Hh5LsSCnQ",
-        "handle": "@quantumgirlvivi",
-        "subs": 305000,
-        "sample_video_views": 1181365,
-        "breakout_ratio": 3.873,
-        "discovered_at": "2026-12-30T16:30:57.950471+05:30"
-      }
-    ],
+    "Inside & Beyond": [],
     "FlickMind": [
       {
         "channel_id": "UCyQK0EzCwgd7t2-20mgsOmg",
@@ -199,5 +150,5 @@
       }
     ]
   },
-  "updated_at": "2026-12-30T16:30:57.950531+05:30"
+  "updated_at": "2026-12-30T22:00:37.309340+05:30"
 }
