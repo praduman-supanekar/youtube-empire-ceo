@@ -1,7 +1,7 @@
 {
   "ai_board": {
-    "convened_at": "2026-12-29T22:01:12.567669+05:30",
-    "resolution": "ROTATE_FATIGUED_CHANNELS_AND_SCALE_WINNERS",
+    "convened_at": "2026-12-30T16:31:13.507073+05:30",
+    "resolution": "SCALE_WINNING_NICHES_AT_ZERO_COST",
     "seats_count": 5,
     "votes": [
       {
@@ -21,8 +21,8 @@
       },
       {
         "seat": "Audience_Psychologist",
-        "vote": "ROTATE_CREATIVE",
-        "reason": "High-fatigue channels: 1"
+        "vote": "KEEP_WINNING_DNA",
+        "reason": "High-fatigue channels: 0"
       },
       {
         "seat": "Operations_Chief",
@@ -32,35 +32,35 @@
     ]
   },
   "opportunity_radar": {
-    "updated_at": "2026-12-29T22:01:00.051891+05:30",
+    "updated_at": "2026-12-30T16:30:57.364695+05:30",
     "niches_mapped": 8,
-    "discovered_today_niche": "ThePancham",
+    "discovered_today_niche": "Inside & Beyond",
     "live_api_used": true,
     "hottest_breakouts": [
       {
         "channel": "DoggoLogic",
-        "top_multiplier": 86.48,
+        "top_multiplier": 80.54,
         "title": "The Incredible Transformation Of A Shiba After 3 Months 😳 | Scholar De Hen"
       },
       {
+        "channel": "Inside & Beyond",
+        "top_multiplier": 68.24,
+        "title": "Are Rogue Waves Real?"
+      },
+      {
         "channel": "BloxTwist",
-        "top_multiplier": 52.23,
+        "top_multiplier": 47.35,
         "title": "LANKYBOX Playing POPPY PLAYTIME CHAPTER 5!? (FULL GAMEPLAY!)"
       },
       {
-        "channel": "FlickMind",
-        "top_multiplier": 44.18,
-        "title": "😱What kind of interesting things happen when a top-tier assassin encounters a \"chosen one\"?"
-      },
-      {
         "channel": "MidnightPOV",
-        "top_multiplier": 42.51,
+        "top_multiplier": 40.43,
         "title": "cozy winter music ❄️ lofi beats to study / relax to"
       },
       {
-        "channel": "Inside & Beyond",
-        "top_multiplier": 34.84,
-        "title": "Are Rogue Waves Real?"
+        "channel": "FlickMind",
+        "top_multiplier": 39.4,
+        "title": "😱What kind of interesting things happen when a top-tier assassin encounters a \"chosen one\"?"
       }
     ],
     "channel_opportunities": {
@@ -73,27 +73,27 @@
         ],
         "auto_discovered_count": 5,
         "videos_scanned": 40,
-        "outliers_found": 7,
+        "outliers_found": 5,
         "top_outliers": [
           {
             "title": "How Does a Helicopter Fly | 3D Eye",
-            "views": 18499453,
-            "views_per_hour": 184074.2,
-            "outlier_multiplier": 25.5,
+            "views": 18772209,
+            "views_per_hour": 157749.7,
+            "outlier_multiplier": 19.44,
             "source_handle": "UC77PEgjHoZkdfpxcR3_k89Q"
           },
           {
             "title": "How Dams Are Built | 3D Eye",
-            "views": 7677072,
-            "views_per_hour": 127951.2,
-            "outlier_multiplier": 10.58,
+            "views": 7912998,
+            "views_per_hour": 100802.5,
+            "outlier_multiplier": 8.2,
             "source_handle": "UC77PEgjHoZkdfpxcR3_k89Q"
           },
           {
             "title": "Why He Cheered For Every Graduate ☺️",
-            "views": 6040354,
-            "views_per_hour": 241614.2,
-            "outlier_multiplier": 8.32,
+            "views": 7737447,
+            "views_per_hour": 177872.3,
+            "outlier_multiplier": 8.01,
             "source_handle": "@ZackDFilms"
           }
         ],
@@ -112,23 +112,23 @@
         "top_outliers": [
           {
             "title": "The Incredible Transformation Of A Shiba After 3 Months 😳 | Scholar De Hen",
-            "views": 4989798,
-            "views_per_hour": 12067.2,
-            "outlier_multiplier": 86.48,
+            "views": 5025110,
+            "views_per_hour": 11632.2,
+            "outlier_multiplier": 80.54,
             "source_handle": "UCoUZAByK_-hHkJIbl9eBBew"
           },
           {
             "title": "Todd on his way to heal everyone's broken heart ❤️‍🩹",
-            "views": 1612020,
-            "views_per_hour": 1863.6,
-            "outlier_multiplier": 27.94,
+            "views": 1616275,
+            "views_per_hour": 1829.4,
+            "outlier_multiplier": 25.9,
             "source_handle": "@TuckerBudzyn"
           },
           {
             "title": "Cách 1 Thủ Lĩnh Thiết Lập Trật Tự Trong Đàn 😳 |  Thánh Nói Nhiều",
-            "views": 1463711,
-            "views_per_hour": 6391.8,
-            "outlier_multiplier": 25.37,
+            "views": 1472933,
+            "views_per_hour": 5951.2,
+            "outlier_multiplier": 23.61,
             "source_handle": "UCbOwC2LdkwqTahY_3A63M4A"
           }
         ],
@@ -143,27 +143,27 @@
         ],
         "auto_discovered_count": 0,
         "videos_scanned": 24,
-        "outliers_found": 9,
+        "outliers_found": 8,
         "top_outliers": [
           {
             "title": "cozy winter music ❄️ lofi beats to study / relax to",
-            "views": 908088,
-            "views_per_hour": 2522.5,
-            "outlier_multiplier": 42.51,
+            "views": 949047,
+            "views_per_hour": 2507.4,
+            "outlier_multiplier": 40.43,
             "source_handle": "@LofiGirl"
           },
           {
             "title": "Chillhop Sanctuary ❄️ [cozy beats / winter lofi mix]",
-            "views": 281046,
-            "views_per_hour": 238.9,
-            "outlier_multiplier": 13.16,
+            "views": 282626,
+            "views_per_hour": 236.5,
+            "outlier_multiplier": 12.04,
             "source_handle": "@ChillhopMusic"
           },
           {
             "title": "❄️ Chillhop Essentials · Winter 2026 [relaxing lofi beats / winter mix]",
-            "views": 227264,
-            "views_per_hour": 337.9,
-            "outlier_multiplier": 10.64,
+            "views": 229547,
+            "views_per_hour": 332.2,
+            "outlier_multiplier": 9.78,
             "source_handle": "@ChillhopMusic"
           }
         ],
@@ -182,23 +182,23 @@
         "top_outliers": [
           {
             "title": "10 Scariest TRUE Stories of 2026",
-            "views": 1304441,
-            "views_per_hour": 2781.3,
-            "outlier_multiplier": 8.64,
-            "source_handle": "@MrNightmare"
-          },
-          {
-            "title": "4 Unjolly TRUE Christmas Horror Stories",
-            "views": 1163002,
-            "views_per_hour": 3280.7,
-            "outlier_multiplier": 7.7,
+            "views": 1327880,
+            "views_per_hour": 2723.9,
+            "outlier_multiplier": 5.87,
             "source_handle": "@MrNightmare"
           },
           {
             "title": "3 Disturbing TRUE Stranded Horror Stories",
-            "views": 1156596,
-            "views_per_hour": 4094.1,
-            "outlier_multiplier": 7.66,
+            "views": 1176198,
+            "views_per_hour": 3907.6,
+            "outlier_multiplier": 5.2,
+            "source_handle": "@MrNightmare"
+          },
+          {
+            "title": "4 Unjolly TRUE Christmas Horror Stories",
+            "views": 1174190,
+            "views_per_hour": 3148.0,
+            "outlier_multiplier": 5.19,
             "source_handle": "@MrNightmare"
           }
         ],
@@ -211,30 +211,30 @@
           "@Veritasium",
           "@Ridddle"
         ],
-        "auto_discovered_count": 0,
-        "videos_scanned": 24,
-        "outliers_found": 6,
+        "auto_discovered_count": 6,
+        "videos_scanned": 48,
+        "outliers_found": 15,
         "top_outliers": [
           {
             "title": "Are Rogue Waves Real?",
-            "views": 16633591,
-            "views_per_hour": 20322.0,
-            "outlier_multiplier": 34.84,
+            "views": 16700561,
+            "views_per_hour": 19952.9,
+            "outlier_multiplier": 68.24,
             "source_handle": "@Veritasium"
+          },
+          {
+            "title": "The Future of Encryption and Quantum Security",
+            "views": 13143415,
+            "views_per_hour": 47655.6,
+            "outlier_multiplier": 53.7,
+            "source_handle": "UC2UPStk47kvhBn8P7Q5BaAg"
           },
           {
             "title": "This AI Company Has No Shame",
-            "views": 13043269,
-            "views_per_hour": 20852.5,
-            "outlier_multiplier": 27.32,
+            "views": 13120571,
+            "views_per_hour": 20373.6,
+            "outlier_multiplier": 53.61,
             "source_handle": "@Kurzgesagt"
-          },
-          {
-            "title": "Stealth is so much weirder than I thought...",
-            "views": 11264639,
-            "views_per_hour": 21342.6,
-            "outlier_multiplier": 23.59,
-            "source_handle": "@Veritasium"
           }
         ],
         "recommended_directive_angle": "Are Rogue Waves Real?"
@@ -252,23 +252,23 @@
         "top_outliers": [
           {
             "title": "😱What kind of interesting things happen when a top-tier assassin encounters a \"chosen one\"?",
-            "views": 3558794,
-            "views_per_hour": 8114.0,
-            "outlier_multiplier": 44.18,
+            "views": 3559255,
+            "views_per_hour": 7786.6,
+            "outlier_multiplier": 39.4,
             "source_handle": "UCyQK0EzCwgd7t2-20mgsOmg"
           },
           {
             "title": "😱Can the Police Rescue the Family Trapped Inside This Car?#shorts #shortvideo",
-            "views": 2737229,
-            "views_per_hour": 5377.7,
-            "outlier_multiplier": 33.98,
+            "views": 2737380,
+            "views_per_hour": 5189.3,
+            "outlier_multiplier": 30.3,
             "source_handle": "UCyQK0EzCwgd7t2-20mgsOmg"
           },
           {
             "title": "😂Aliens arrive on Earth piloting \"humanoid mechs\"—hilarious from start to finish.",
-            "views": 974403,
-            "views_per_hour": 2346.8,
-            "outlier_multiplier": 12.1,
+            "views": 974438,
+            "views_per_hour": 2246.8,
+            "outlier_multiplier": 10.79,
             "source_handle": "UCyQK0EzCwgd7t2-20mgsOmg"
           }
         ],
@@ -287,23 +287,23 @@
         "top_outliers": [
           {
             "title": "Banned and Controversial Foods",
-            "views": 10489350,
-            "views_per_hour": 432.5,
-            "outlier_multiplier": 12.48,
+            "views": 10491743,
+            "views_per_hour": 432.2,
+            "outlier_multiplier": 12.13,
             "source_handle": "@SamONellaAcademy"
           },
           {
             "title": "Pliny Explains it All: The Historia Naturalis Abridged (Books I-II)",
-            "views": 9589650,
-            "views_per_hour": 544.1,
-            "outlier_multiplier": 11.41,
+            "views": 9591593,
+            "views_per_hour": 543.6,
+            "outlier_multiplier": 11.09,
             "source_handle": "@SamONellaAcademy"
           },
           {
             "title": "ALL I want for christmas is… 🥹❄️ #coupletrend #obsession #wishlistinspo #blueeyes",
-            "views": 7330428,
-            "views_per_hour": 64302.0,
-            "outlier_multiplier": 8.72,
+            "views": 7470522,
+            "views_per_hour": 56381.3,
+            "outlier_multiplier": 8.63,
             "source_handle": "UCq1wdcNcTvdNDzkMfd7N3Yg"
           }
         ],
@@ -318,27 +318,27 @@
         ],
         "auto_discovered_count": 3,
         "videos_scanned": 48,
-        "outliers_found": 16,
+        "outliers_found": 17,
         "top_outliers": [
           {
             "title": "LANKYBOX Playing POPPY PLAYTIME CHAPTER 5!? (FULL GAMEPLAY!)",
-            "views": 9601607,
-            "views_per_hour": 1282.4,
-            "outlier_multiplier": 52.23,
+            "views": 9624034,
+            "views_per_hour": 1282.2,
+            "outlier_multiplier": 47.35,
             "source_handle": "@LankyBox"
           },
           {
             "title": "LankyBox FORGOT TO STOP RECORDING in ESCAPE TSUNAMI FOR BRAINROTS!? (SHOCKING TRUTH REVEALED!)",
-            "views": 3426843,
-            "views_per_hour": 437.9,
-            "outlier_multiplier": 18.64,
+            "views": 3434389,
+            "views_per_hour": 437.8,
+            "outlier_multiplier": 16.9,
             "source_handle": "@LankyBox"
           },
           {
             "title": "UNBOXING 100 GIANT MYSTERY HEADS! (ROBLOX, LILO & STITCH, LANKYBOX, FNAF, & MORE!)",
-            "views": 2270377,
+            "views": 2275772,
             "views_per_hour": 294.0,
-            "outlier_multiplier": 12.35,
+            "outlier_multiplier": 11.2,
             "source_handle": "@LankyBox"
           }
         ],
@@ -351,24 +351,35 @@
     "archetype_ranking": [
       {
         "archetype": "direct_statement",
-        "avg_views": 8.4,
+        "avg_views": 17.2,
         "samples": 5
       },
       {
         "archetype": "curiosity_gap",
-        "avg_views": 0.0,
+        "avg_views": 10.0,
         "samples": 3
       },
       {
         "archetype": "fear_suspense",
-        "avg_views": 0.0,
+        "avg_views": 10.0,
         "samples": 3
       }
     ],
     "channels": {
+      "DoggoLogic": {
+        "title": "I’ll Share My Wi‑Fi… Then Watch 😈 #Shorts",
+        "views": 40,
+        "archetypes": [
+          "direct_statement"
+        ],
+        "word_count": 8,
+        "has_question": false,
+        "has_number": false,
+        "concise_hook": true
+      },
       "MidnightPOV": {
         "title": "When Your Shadow Becomes Your Best Friend 🌌 #Sho",
-        "views": 20,
+        "views": 39,
         "archetypes": [
           "direct_statement"
         ],
@@ -377,15 +388,28 @@
         "has_number": false,
         "concise_hook": true
       },
-      "DoggoLogic": {
-        "title": "I’ll Share My Wi‑Fi… Then Watch 😈 #Shorts",
-        "views": 16,
+      "Inside & Beyond": {
+        "title": "What Happens On a Tidally Locked Planet’s Dark S",
+        "views": 25,
         "archetypes": [
-          "direct_statement"
+          "curiosity_gap",
+          "fear_suspense"
+        ],
+        "word_count": 9,
+        "has_question": false,
+        "has_number": false,
+        "concise_hook": true
+      },
+      "ThePancham": {
+        "title": "Why the Night‑Shift Nurse’s Rule 3 Haunts Every",
+        "views": 6,
+        "archetypes": [
+          "curiosity_gap",
+          "fear_suspense"
         ],
         "word_count": 8,
         "has_question": false,
-        "has_number": false,
+        "has_number": true,
         "concise_hook": true
       },
       "PanchamDocs": {
@@ -399,33 +423,9 @@
         "has_number": true,
         "concise_hook": true
       },
-      "Inside & Beyond": {
-        "title": "What Happens On a Tidally Locked Planet’s Dark S",
-        "views": 1,
-        "archetypes": [
-          "curiosity_gap",
-          "fear_suspense"
-        ],
-        "word_count": 9,
-        "has_question": false,
-        "has_number": false,
-        "concise_hook": true
-      },
-      "ThePancham": {
-        "title": "Why the Night‑Shift Nurse’s Rule 3 Haunts Every",
-        "views": 0,
-        "archetypes": [
-          "curiosity_gap",
-          "fear_suspense"
-        ],
-        "word_count": 8,
-        "has_question": false,
-        "has_number": true,
-        "concise_hook": true
-      },
       "FlickMind": {
         "title": "The Wrong Ticket Stub Uncovers the Killer 🚂 #Sho",
-        "views": 0,
+        "views": 1,
         "archetypes": [
           "direct_statement"
         ],
@@ -461,21 +461,15 @@
   },
   "audience_psychology": {
     "channel_psychology": {
-      "MidnightPOV": {
-        "primary_driver": "nostalgia_mood",
-        "retention_lever": "ambient loop + emotional caption sync",
-        "engagement_index_pct": 0.0,
-        "resonance": "NEEDS_STRONGER_HOOK"
-      },
       "DoggoLogic": {
         "primary_driver": "humor_empathy",
         "retention_lever": "relatable pet inner monologue + punchline",
         "engagement_index_pct": 0.0,
         "resonance": "NEEDS_STRONGER_HOOK"
       },
-      "PanchamDocs": {
-        "primary_driver": "curiosity_awe",
-        "retention_lever": "3s visual payoff + rapid escalation",
+      "MidnightPOV": {
+        "primary_driver": "nostalgia_mood",
+        "retention_lever": "ambient loop + emotional caption sync",
         "engagement_index_pct": 0.0,
         "resonance": "NEEDS_STRONGER_HOOK"
       },
@@ -488,6 +482,12 @@
       "ThePancham": {
         "primary_driver": "suspense_fear",
         "retention_lever": "unresolved tension until final 3 seconds",
+        "engagement_index_pct": 0.0,
+        "resonance": "NEEDS_STRONGER_HOOK"
+      },
+      "PanchamDocs": {
+        "primary_driver": "curiosity_awe",
+        "retention_lever": "3s visual payoff + rapid escalation",
         "engagement_index_pct": 0.0,
         "resonance": "NEEDS_STRONGER_HOOK"
       },
@@ -512,40 +512,38 @@
     }
   },
   "fatigue_predictor": {
-    "high_risk_count": 1,
-    "alerts": [
-      "PanchamDocs: audience fatigue risk HIGH (2 consecutive drops)"
-    ],
+    "high_risk_count": 0,
+    "alerts": [],
     "channels": {
-      "MidnightPOV": {
-        "fatigue_risk": "LOW",
-        "decay_streak": 0,
-        "recommended_action": "Keep current winning format"
-      },
       "DoggoLogic": {
-        "fatigue_risk": "LOW",
-        "decay_streak": 0,
-        "recommended_action": "Keep current winning format"
+        "fatigue_risk": "MEDIUM",
+        "decay_streak": 1,
+        "recommended_action": "Test fresh sub-topic angle next upload"
       },
-      "PanchamDocs": {
-        "fatigue_risk": "HIGH",
-        "decay_streak": 2,
-        "recommended_action": "Rotate hook archetype & visual layout immediately"
+      "MidnightPOV": {
+        "fatigue_risk": "MEDIUM",
+        "decay_streak": 1,
+        "recommended_action": "Test fresh sub-topic angle next upload"
       },
       "Inside & Beyond": {
-        "fatigue_risk": "LOW",
-        "decay_streak": 0,
-        "recommended_action": "Keep current winning format"
+        "fatigue_risk": "MEDIUM",
+        "decay_streak": 1,
+        "recommended_action": "Test fresh sub-topic angle next upload"
       },
       "ThePancham": {
+        "fatigue_risk": "MEDIUM",
+        "decay_streak": 1,
+        "recommended_action": "Test fresh sub-topic angle next upload"
+      },
+      "PanchamDocs": {
         "fatigue_risk": "LOW",
         "decay_streak": 0,
         "recommended_action": "Keep current winning format"
       },
       "FlickMind": {
-        "fatigue_risk": "LOW",
-        "decay_streak": 0,
-        "recommended_action": "Keep current winning format"
+        "fatigue_risk": "MEDIUM",
+        "decay_streak": 1,
+        "recommended_action": "Test fresh sub-topic angle next upload"
       },
       "Roughly Smart": {
         "fatigue_risk": "LOW",
@@ -560,25 +558,25 @@
     }
   },
   "video_autopsy": {
-    "empire_avg_latest_views": 8.6,
+    "empire_avg_latest_views": 16.7,
     "winners_count": 0,
-    "underperformers_count": 8,
+    "underperformers_count": 6,
     "autopsies": [
       {
-        "channel": "MidnightPOV",
+        "channel": "Inside & Beyond",
         "verdict": "UNDERPERFORMER",
-        "views": 20,
+        "views": 25,
         "diagnosis": "weak_3s_hook_or_low_topic_demand",
         "fix": "Apply high-outlier topic from Opportunity Radar + punchier 3s opening",
-        "title": "When Your Shadow Becomes Your Best Friend 🌌 #Sho"
+        "title": "What Happens On a Tidally Locked Planet’s Dark S"
       },
       {
-        "channel": "DoggoLogic",
+        "channel": "ThePancham",
         "verdict": "UNDERPERFORMER",
-        "views": 16,
+        "views": 6,
         "diagnosis": "weak_3s_hook_or_low_topic_demand",
         "fix": "Apply high-outlier topic from Opportunity Radar + punchier 3s opening",
-        "title": "I’ll Share My Wi‑Fi… Then Watch 😈 #Shorts"
+        "title": "Why the Night‑Shift Nurse’s Rule 3 Haunts Every"
       },
       {
         "channel": "PanchamDocs",
@@ -589,25 +587,9 @@
         "title": "1912 Voynich Cipher: Experts Stumped in 5 Sec #S"
       },
       {
-        "channel": "Inside & Beyond",
-        "verdict": "UNDERPERFORMER",
-        "views": 1,
-        "diagnosis": "weak_3s_hook_or_low_topic_demand",
-        "fix": "Apply high-outlier topic from Opportunity Radar + punchier 3s opening",
-        "title": "What Happens On a Tidally Locked Planet’s Dark S"
-      },
-      {
-        "channel": "ThePancham",
-        "verdict": "UNDERPERFORMER",
-        "views": 0,
-        "diagnosis": "weak_3s_hook_or_low_topic_demand",
-        "fix": "Apply high-outlier topic from Opportunity Radar + punchier 3s opening",
-        "title": "Why the Night‑Shift Nurse’s Rule 3 Haunts Every"
-      },
-      {
         "channel": "FlickMind",
         "verdict": "UNDERPERFORMER",
-        "views": 0,
+        "views": 1,
         "diagnosis": "weak_3s_hook_or_low_topic_demand",
         "fix": "Apply high-outlier topic from Opportunity Radar + punchier 3s opening",
         "title": "The Wrong Ticket Stub Uncovers the Killer 🚂 #Sho"
@@ -639,57 +621,57 @@
     "niche_ranking": [
       {
         "channel": "DoggoLogic",
-        "subs": 17,
-        "total_views": 15713,
-        "latest_views": 16,
-        "ypp_sub_progress_pct": 1.7,
-        "ypp_view_progress_pct": 0.157,
-        "momentum_score": 1050.2
+        "subs": 18,
+        "total_views": 15944,
+        "latest_views": 40,
+        "ypp_sub_progress_pct": 1.8,
+        "ypp_view_progress_pct": 0.159,
+        "momentum_score": 1091.2
       },
       {
         "channel": "MidnightPOV",
         "subs": 4,
-        "total_views": 9120,
-        "latest_views": 20,
+        "total_views": 9161,
+        "latest_views": 39,
         "ypp_sub_progress_pct": 0.4,
-        "ypp_view_progress_pct": 0.091,
-        "momentum_score": 528.0
+        "ypp_view_progress_pct": 0.092,
+        "momentum_score": 541.5
       },
       {
         "channel": "ThePancham",
         "subs": 6,
-        "total_views": 4043,
-        "latest_views": 0,
+        "total_views": 4051,
+        "latest_views": 6,
         "ypp_sub_progress_pct": 0.6,
-        "ypp_view_progress_pct": 0.04,
-        "momentum_score": 292.1
+        "ypp_view_progress_pct": 0.041,
+        "momentum_score": 296.1
       },
       {
         "channel": "PanchamDocs",
         "subs": 9,
-        "total_views": 923,
+        "total_views": 914,
         "latest_views": 2,
         "ypp_sub_progress_pct": 0.9,
         "ypp_view_progress_pct": 0.009,
-        "momentum_score": 182.4
+        "momentum_score": 181.9
       },
       {
         "channel": "FlickMind",
         "subs": 6,
-        "total_views": 716,
-        "latest_views": 0,
+        "total_views": 717,
+        "latest_views": 1,
         "ypp_sub_progress_pct": 0.6,
         "ypp_view_progress_pct": 0.007,
-        "momentum_score": 125.8
+        "momentum_score": 126.5
       },
       {
         "channel": "Inside & Beyond",
         "subs": 3,
-        "total_views": 1217,
-        "latest_views": 1,
+        "total_views": 1237,
+        "latest_views": 25,
         "ypp_sub_progress_pct": 0.3,
         "ypp_view_progress_pct": 0.012,
-        "momentum_score": 106.5
+        "momentum_score": 121.8
       },
       {
         "channel": "Roughly Smart",
@@ -725,11 +707,11 @@
       },
       {
         "action": "rotate_hook_dna_and_layout",
-        "expected_uplift_pct": 10.0,
+        "expected_uplift_pct": 25.0,
         "risk_score": 0.25,
         "cost_inr": 0,
-        "projected_views": 55.0,
-        "utility_score": 5.0
+        "projected_views": 62.5,
+        "utility_score": 20.0
       },
       {
         "action": "keep_current_cadence",
@@ -756,38 +738,24 @@
     "ypp_unlocked_count": 0,
     "channels": [
       {
+        "channel": "DoggoLogic",
+        "format": "daily_shorts",
+        "ypp_unlocked": false,
+        "subs_remaining_for_ypp": 982,
+        "illustrative_rpm_usd_range": [
+          0.04,
+          0.12
+        ],
+        "estimated_current_usd_range": [
+          0.0,
+          0.0
+        ]
+      },
+      {
         "channel": "MidnightPOV",
         "format": "daily_shorts",
         "ypp_unlocked": false,
         "subs_remaining_for_ypp": 996,
-        "illustrative_rpm_usd_range": [
-          0.04,
-          0.12
-        ],
-        "estimated_current_usd_range": [
-          0.0,
-          0.0
-        ]
-      },
-      {
-        "channel": "DoggoLogic",
-        "format": "daily_shorts",
-        "ypp_unlocked": false,
-        "subs_remaining_for_ypp": 983,
-        "illustrative_rpm_usd_range": [
-          0.04,
-          0.12
-        ],
-        "estimated_current_usd_range": [
-          0.0,
-          0.0
-        ]
-      },
-      {
-        "channel": "PanchamDocs",
-        "format": "daily_shorts",
-        "ypp_unlocked": false,
-        "subs_remaining_for_ypp": 991,
         "illustrative_rpm_usd_range": [
           0.04,
           0.12
@@ -816,6 +784,20 @@
         "format": "daily_shorts",
         "ypp_unlocked": false,
         "subs_remaining_for_ypp": 994,
+        "illustrative_rpm_usd_range": [
+          0.04,
+          0.12
+        ],
+        "estimated_current_usd_range": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "channel": "PanchamDocs",
+        "format": "daily_shorts",
+        "ypp_unlocked": false,
+        "subs_remaining_for_ypp": 991,
         "illustrative_rpm_usd_range": [
           0.04,
           0.12

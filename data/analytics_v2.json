@@ -1,32 +1,32 @@
 {
-  "generated_utc": "2026-12-29T16:31:12Z",
+  "generated_utc": "2026-12-30T11:01:13Z",
   "window_days": 28,
   "channels": {
     "PanchamDocs": {
       "window_days": 28,
-      "start": "2026-12-01",
-      "end": "2026-12-28",
+      "start": "2026-12-02",
+      "end": "2026-12-29",
       "totals": {
-        "views": 582,
-        "minutes_watched": 179,
+        "views": 581,
+        "minutes_watched": 178,
         "avg_duration_sec": 40.0,
-        "avg_view_pct": 79.3,
+        "avg_view_pct": 80.1,
         "likes": 10,
         "comments": 26,
         "shares": 0,
-        "subs_gained": 1,
+        "subs_gained": 2,
         "subs_lost": 0
       },
       "traffic": {
-        "shorts_feed_pct": 84.9,
+        "shorts_feed_pct": 85.2,
         "top_sources": [
           {
             "source": "SHORTS",
-            "pct": 84.9
+            "pct": 85.2
           },
           {
             "source": "YT_SEARCH",
-            "pct": 13.7
+            "pct": 13.4
           },
           {
             "source": "SUBSCRIBER",
@@ -71,17 +71,17 @@
     },
     "DoggoLogic": {
       "window_days": 28,
-      "start": "2026-12-01",
-      "end": "2026-12-28",
+      "start": "2026-12-02",
+      "end": "2026-12-29",
       "totals": {
-        "views": 11706,
-        "minutes_watched": 1792,
+        "views": 11822,
+        "minutes_watched": 1795,
         "avg_duration_sec": 17.0,
         "avg_view_pct": 37.5,
-        "likes": 209,
+        "likes": 208,
         "comments": 29,
         "shares": 2,
-        "subs_gained": 20,
+        "subs_gained": 19,
         "subs_lost": 5
       },
       "traffic": {
@@ -103,32 +103,32 @@
       },
       "verdict": {
         "status": "ok",
-        "eligible": 26,
+        "eligible": 27,
         "needed": 5,
         "median_avp": 32.7,
         "winners": [
           {
+            "video_id": "6Cs_C3q5W7c",
+            "title": "Choose: Money or Pizza? 🍕💸 #Shorts",
+            "views": 94,
+            "avp": 73.5,
+            "avg_duration_sec": 41.0,
+            "subs_gained": 1
+          },
+          {
             "video_id": "TR0s4hp1uQI",
             "title": "Ride, Latte, Cactus? 😏 #Shorts",
-            "views": 737,
+            "views": 739,
             "avp": 61.6,
             "avg_duration_sec": 16.0,
             "subs_gained": 3
           },
           {
-            "video_id": "6Cs_C3q5W7c",
-            "title": "Choose: Money or Pizza? 🍕💸 #Shorts",
-            "views": 282,
-            "avp": 59.9,
-            "avg_duration_sec": 34.0,
-            "subs_gained": 2
-          },
-          {
-            "video_id": "IAQZka5k3Oo",
-            "title": "Sunrise Alarm or Skip Gym? 😂 #Shorts",
-            "views": 1003,
-            "avp": 48.5,
-            "avg_duration_sec": 16.0,
+            "video_id": "H9lXfOcFl18",
+            "title": "Pizza‑Hungry Roast Battle 🍕🤪 #Shorts",
+            "views": 294,
+            "avp": 51.5,
+            "avg_duration_sec": 13.0,
             "subs_gained": 0
           }
         ],
@@ -136,8 +136,8 @@
           {
             "video_id": "EbmwmYx-Sks",
             "title": "I Said No Fries, Then Ate Yours 😂 #Shorts",
-            "views": 417,
-            "avp": 22.3,
+            "views": 418,
+            "avp": 22.2,
             "avg_duration_sec": 10.0,
             "subs_gained": 0
           },
@@ -154,32 +154,32 @@
     },
     "MidnightPOV": {
       "window_days": 28,
-      "start": "2026-12-01",
-      "end": "2026-12-28",
+      "start": "2026-12-02",
+      "end": "2026-12-29",
       "totals": {
         "views": 7642,
-        "minutes_watched": 416,
+        "minutes_watched": 417,
         "avg_duration_sec": 8.0,
-        "avg_view_pct": 83.2,
-        "likes": 96,
+        "avg_view_pct": 83.3,
+        "likes": 92,
         "comments": 27,
         "shares": 1,
         "subs_gained": 3,
         "subs_lost": 1
       },
       "traffic": {
-        "shorts_feed_pct": 95.5,
+        "shorts_feed_pct": 95.4,
         "top_sources": [
           {
             "source": "SHORTS",
-            "pct": 95.5
-          },
-          {
-            "source": "YT_SEARCH",
-            "pct": 2.0
+            "pct": 95.4
           },
           {
             "source": "YT_OTHER_PAGE",
+            "pct": 2.1
+          },
+          {
+            "source": "YT_SEARCH",
             "pct": 2.0
           }
         ]
@@ -220,17 +220,17 @@
     },
     "ThePancham": {
       "window_days": 28,
-      "start": "2026-12-01",
-      "end": "2026-12-28",
+      "start": "2026-12-02",
+      "end": "2026-12-29",
       "totals": {
-        "views": 3048,
-        "minutes_watched": 311,
+        "views": 2909,
+        "minutes_watched": 300,
         "avg_duration_sec": 18.0,
-        "avg_view_pct": 43.7,
-        "likes": 25,
+        "avg_view_pct": 43.5,
+        "likes": 23,
         "comments": 25,
         "shares": 0,
-        "subs_gained": 6,
+        "subs_gained": 5,
         "subs_lost": 1
       },
       "traffic": {
@@ -259,9 +259,9 @@
           {
             "video_id": "fw2YRoLby7A",
             "title": "Midnight Doorbell Alert Shows Something Inside 👻 #Shorts",
-            "views": 151,
-            "avp": 109.6,
-            "avg_duration_sec": 51.0,
+            "views": 148,
+            "avp": 112.4,
+            "avg_duration_sec": 52.0,
             "subs_gained": 0
           },
           {
@@ -286,41 +286,41 @@
     },
     "Inside & Beyond": {
       "window_days": 28,
-      "start": "2026-12-01",
-      "end": "2026-12-28",
+      "start": "2026-12-02",
+      "end": "2026-12-29",
       "totals": {
-        "views": 1104,
-        "minutes_watched": 206,
+        "views": 1025,
+        "minutes_watched": 198,
         "avg_duration_sec": 27.0,
-        "avg_view_pct": 52.7,
-        "likes": 22,
+        "avg_view_pct": 52.6,
+        "likes": 20,
         "comments": 26,
         "shares": 0,
         "subs_gained": 1,
         "subs_lost": 0
       },
       "traffic": {
-        "shorts_feed_pct": 95.0,
+        "shorts_feed_pct": 94.7,
         "top_sources": [
           {
             "source": "SHORTS",
-            "pct": 95.0
+            "pct": 94.7
           },
           {
             "source": "YT_SEARCH",
-            "pct": 3.4
+            "pct": 3.5
           },
           {
             "source": "YT_OTHER_PAGE",
-            "pct": 1.0
+            "pct": 1.1
           }
         ]
       },
       "verdict": {
         "status": "ok",
-        "eligible": 14,
+        "eligible": 13,
         "needed": 5,
-        "median_avp": 49.6,
+        "median_avp": 48.4,
         "winners": [
           {
             "video_id": "Occfl9dEODI",
@@ -355,27 +355,19 @@
             "avp": 18.6,
             "avg_duration_sec": 9.0,
             "subs_gained": 0
-          },
-          {
-            "video_id": "b5X1zUDsjgo",
-            "title": "What If a Tungsten Rod Hit Earth at Orbital Speed? 🚀 #Shorts",
-            "views": 31,
-            "avp": 33.9,
-            "avg_duration_sec": 19.0,
-            "subs_gained": 0
           }
         ]
       }
     },
     "FlickMind": {
       "window_days": 28,
-      "start": "2026-12-01",
-      "end": "2026-12-28",
+      "start": "2026-12-02",
+      "end": "2026-12-29",
       "totals": {
-        "views": 677,
-        "minutes_watched": 51,
-        "avg_duration_sec": 20.0,
-        "avg_view_pct": 45.5,
+        "views": 634,
+        "minutes_watched": 49,
+        "avg_duration_sec": 21.0,
+        "avg_view_pct": 48.5,
         "likes": 3,
         "comments": 26,
         "shares": 0,
@@ -383,27 +375,27 @@
         "subs_lost": 1
       },
       "traffic": {
-        "shorts_feed_pct": 95.1,
+        "shorts_feed_pct": 95.0,
         "top_sources": [
           {
             "source": "SHORTS",
-            "pct": 95.1
+            "pct": 95.0
           },
           {
             "source": "YT_SEARCH",
-            "pct": 3.1
+            "pct": 3.2
           },
           {
             "source": "NOTIFICATION",
-            "pct": 1.2
+            "pct": 1.1
           }
         ]
       },
       "verdict": {
         "status": "ok",
-        "eligible": 12,
+        "eligible": 11,
         "needed": 5,
-        "median_avp": 35.0,
+        "median_avp": 36.1,
         "winners": [
           {
             "video_id": "On3gt3d5SNY",
@@ -440,10 +432,18 @@
             "subs_gained": 0
           },
           {
-            "video_id": "C9p0cvQ7Ong",
-            "title": "One Question, One Clue Saves Him 🧩 #Shorts",
+            "video_id": "-uL5Qj1eHjQ",
+            "title": "Revenge on the Rooftop: Dating Her Step‑Mom 😈 #Shorts",
             "views": 66,
-            "avp": 21.1,
+            "avp": 24.6,
+            "avg_duration_sec": 12.0,
+            "subs_gained": 0
+          },
+          {
+            "video_id": "Q-NxymDGZ2k",
+            "title": "One Observation Saves Him 😱 #Shorts",
+            "views": 34,
+            "avp": 25.2,
             "avg_duration_sec": 10.0,
             "subs_gained": 0
           }
@@ -452,8 +452,8 @@
     },
     "Roughly Smart": {
       "window_days": 28,
-      "start": "2026-12-01",
-      "end": "2026-12-28",
+      "start": "2026-12-02",
+      "end": "2026-12-29",
       "totals": {
         "views": 5,
         "minutes_watched": 0,
@@ -492,31 +492,22 @@
     },
     "BloxTwist": {
       "window_days": 28,
-      "start": "2026-12-01",
-      "end": "2026-12-28",
+      "start": "2026-12-02",
+      "end": "2026-12-29",
       "totals": {
-        "views": 5,
-        "minutes_watched": 1,
-        "avg_duration_sec": 23.0,
-        "avg_view_pct": 37.2,
+        "views": 0,
+        "minutes_watched": 0,
+        "avg_duration_sec": 0.0,
+        "avg_view_pct": 0.0,
         "likes": 0,
-        "comments": 2,
+        "comments": 0,
         "shares": 0,
         "subs_gained": 0,
         "subs_lost": 0
       },
       "traffic": {
         "shorts_feed_pct": 0.0,
-        "top_sources": [
-          {
-            "source": "EXT_URL",
-            "pct": 80.0
-          },
-          {
-            "source": "NO_LINK_OTHER",
-            "pct": 20.0
-          }
-        ]
+        "top_sources": []
       },
       "verdict": {
         "status": "insufficient_data",
