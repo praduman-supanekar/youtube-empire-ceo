@@ -5,20 +5,52 @@
     "Inside & Beyond": [],
     "FlickMind": [
       {
-        "channel_id": "UCyQK0EzCwgd7t2-20mgsOmg",
-        "handle": "@movieecho-g6h",
-        "subs": 15300,
-        "sample_video_views": 2096350,
-        "breakout_ratio": 137.016,
-        "discovered_at": "2026-12-23T22:00:38.434469+05:30"
+        "channel_id": "UCKxuUF0lC6cgzO7DzTlfxkw",
+        "handle": "@plotrush-w3r",
+        "subs": 1890,
+        "sample_video_views": 2387868,
+        "breakout_ratio": 1263.422,
+        "discovered_at": "2026-12-31T16:31:00.764108+05:30"
       },
       {
-        "channel_id": "UCxj5RtRsgoz3IACA-re422w",
-        "handle": "@acstrechos",
-        "subs": 297000,
-        "sample_video_views": 2655377,
-        "breakout_ratio": 8.941,
-        "discovered_at": "2026-12-23T22:00:38.434452+05:30"
+        "channel_id": "UCjaZVSGVU6pt2q_p9T6t5Xg",
+        "handle": "@tamilmovieexplain-v8r",
+        "subs": 5340,
+        "sample_video_views": 2208152,
+        "breakout_ratio": 413.512,
+        "discovered_at": "2026-12-31T16:31:00.764076+05:30"
+      },
+      {
+        "channel_id": "UCW7DuVxu-2o8TrnVJa0qu3Q",
+        "handle": "@battleworldcentral",
+        "subs": 13200,
+        "sample_video_views": 4150196,
+        "breakout_ratio": 314.409,
+        "discovered_at": "2026-12-31T16:31:00.764113+05:30"
+      },
+      {
+        "channel_id": "UCZ2FjYtbkMT1UsLiVuQUM8A",
+        "handle": "@spideyparkeryt",
+        "subs": 128000,
+        "sample_video_views": 3703891,
+        "breakout_ratio": 28.937,
+        "discovered_at": "2026-12-31T16:31:00.764092+05:30"
+      },
+      {
+        "channel_id": "UChvNwa7erT2erDYA1DQF0WA",
+        "handle": "@moviem-tk9ri",
+        "subs": 119000,
+        "sample_video_views": 1983031,
+        "breakout_ratio": 16.664,
+        "discovered_at": "2026-12-31T16:31:00.764103+05:30"
+      },
+      {
+        "channel_id": "UCKiuMPQnwUMTFkQR6t-SGtQ",
+        "handle": "@absolutaditya",
+        "subs": 166000,
+        "sample_video_views": 2484531,
+        "breakout_ratio": 14.967,
+        "discovered_at": "2026-12-31T16:31:00.764117+05:30"
       }
     ],
     "Roughly Smart": [
@@ -150,5 +182,5 @@
       }
     ]
   },
-  "updated_at": "2026-12-30T22:00:37.309340+05:30"
+  "updated_at": "2026-12-31T16:31:00.764124+05:30"
 }

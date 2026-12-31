@@ -1,16 +1,16 @@
 {
-  "generated_utc": "2026-12-30T16:30:50Z",
+  "generated_utc": "2026-12-31T11:01:12Z",
   "window_days": 28,
   "channels": {
     "PanchamDocs": {
       "window_days": 28,
-      "start": "2026-12-02",
-      "end": "2026-12-29",
+      "start": "2026-12-03",
+      "end": "2026-12-30",
       "totals": {
         "views": 581,
-        "minutes_watched": 178,
+        "minutes_watched": 179,
         "avg_duration_sec": 40.0,
-        "avg_view_pct": 80.1,
+        "avg_view_pct": 80.3,
         "likes": 10,
         "comments": 26,
         "shares": 0,
@@ -18,15 +18,15 @@
         "subs_lost": 0
       },
       "traffic": {
-        "shorts_feed_pct": 85.2,
+        "shorts_feed_pct": 85.0,
         "top_sources": [
           {
             "source": "SHORTS",
-            "pct": 85.2
+            "pct": 85.0
           },
           {
             "source": "YT_SEARCH",
-            "pct": 13.4
+            "pct": 13.6
           },
           {
             "source": "SUBSCRIBER",
@@ -71,33 +71,33 @@
     },
     "DoggoLogic": {
       "window_days": 28,
-      "start": "2026-12-02",
-      "end": "2026-12-29",
+      "start": "2026-12-03",
+      "end": "2026-12-30",
       "totals": {
-        "views": 11822,
-        "minutes_watched": 1795,
+        "views": 11594,
+        "minutes_watched": 1711,
         "avg_duration_sec": 17.0,
-        "avg_view_pct": 37.5,
-        "likes": 208,
-        "comments": 29,
+        "avg_view_pct": 37.0,
+        "likes": 217,
+        "comments": 28,
         "shares": 2,
-        "subs_gained": 19,
-        "subs_lost": 5
+        "subs_gained": 16,
+        "subs_lost": 4
       },
       "traffic": {
-        "shorts_feed_pct": 95.0,
+        "shorts_feed_pct": 94.8,
         "top_sources": [
           {
             "source": "SHORTS",
-            "pct": 95.0
+            "pct": 94.8
           },
           {
             "source": "YT_SEARCH",
-            "pct": 4.1
+            "pct": 4.2
           },
           {
             "source": "YT_OTHER_PAGE",
-            "pct": 0.7
+            "pct": 0.8
           }
         ]
       },
@@ -108,14 +108,6 @@
         "median_avp": 32.7,
         "winners": [
           {
-            "video_id": "6Cs_C3q5W7c",
-            "title": "Choose: Money or Pizza? 🍕💸 #Shorts",
-            "views": 94,
-            "avp": 73.5,
-            "avg_duration_sec": 41.0,
-            "subs_gained": 1
-          },
-          {
             "video_id": "TR0s4hp1uQI",
             "title": "Ride, Latte, Cactus? 😏 #Shorts",
             "views": 739,
@@ -124,12 +116,20 @@
             "subs_gained": 3
           },
           {
-            "video_id": "H9lXfOcFl18",
-            "title": "Pizza‑Hungry Roast Battle 🍕🤪 #Shorts",
-            "views": 294,
-            "avp": 51.5,
-            "avg_duration_sec": 13.0,
+            "video_id": "IAQZka5k3Oo",
+            "title": "Sunrise Alarm or Skip Gym? 😂 #Shorts",
+            "views": 1003,
+            "avp": 48.5,
+            "avg_duration_sec": 16.0,
             "subs_gained": 0
+          },
+          {
+            "video_id": "m9JLel_owoo",
+            "title": "Money vs Friends? Choose Fast! 😂 #Shorts",
+            "views": 278,
+            "avp": 47.8,
+            "avg_duration_sec": 19.0,
+            "subs_gained": 2
           }
         ],
         "weak": [
@@ -154,33 +154,33 @@
     },
     "MidnightPOV": {
       "window_days": 28,
-      "start": "2026-12-02",
-      "end": "2026-12-29",
+      "start": "2026-12-03",
+      "end": "2026-12-30",
       "totals": {
-        "views": 7642,
-        "minutes_watched": 417,
+        "views": 7462,
+        "minutes_watched": 405,
         "avg_duration_sec": 8.0,
-        "avg_view_pct": 83.3,
-        "likes": 92,
+        "avg_view_pct": 83.5,
+        "likes": 87,
         "comments": 27,
         "shares": 1,
-        "subs_gained": 3,
+        "subs_gained": 4,
         "subs_lost": 1
       },
       "traffic": {
-        "shorts_feed_pct": 95.4,
+        "shorts_feed_pct": 95.6,
         "top_sources": [
           {
             "source": "SHORTS",
-            "pct": 95.4
-          },
-          {
-            "source": "YT_OTHER_PAGE",
-            "pct": 2.1
+            "pct": 95.6
           },
           {
             "source": "YT_SEARCH",
             "pct": 2.0
+          },
+          {
+            "source": "YT_OTHER_PAGE",
+            "pct": 1.9
           }
         ]
       },
@@ -188,7 +188,7 @@
         "status": "ok",
         "eligible": 21,
         "needed": 5,
-        "median_avp": 75.9,
+        "median_avp": 74.8,
         "winners": [
           {
             "video_id": "DtLM9JBjFx8",
@@ -220,50 +220,42 @@
     },
     "ThePancham": {
       "window_days": 28,
-      "start": "2026-12-02",
-      "end": "2026-12-29",
+      "start": "2026-12-03",
+      "end": "2026-12-30",
       "totals": {
-        "views": 2909,
-        "minutes_watched": 300,
-        "avg_duration_sec": 18.0,
-        "avg_view_pct": 43.5,
-        "likes": 23,
+        "views": 1615,
+        "minutes_watched": 165,
+        "avg_duration_sec": 19.0,
+        "avg_view_pct": 42.5,
+        "likes": 18,
         "comments": 25,
         "shares": 0,
         "subs_gained": 5,
         "subs_lost": 1
       },
       "traffic": {
-        "shorts_feed_pct": 95.5,
+        "shorts_feed_pct": 95.4,
         "top_sources": [
           {
             "source": "SHORTS",
-            "pct": 95.5
+            "pct": 95.4
           },
           {
             "source": "YT_SEARCH",
-            "pct": 4.2
+            "pct": 4.3
           },
           {
-            "source": "YT_CHANNEL",
+            "source": "YT_OTHER_PAGE",
             "pct": 0.1
           }
         ]
       },
       "verdict": {
         "status": "ok",
-        "eligible": 14,
+        "eligible": 12,
         "needed": 5,
-        "median_avp": 41.0,
+        "median_avp": 40.9,
         "winners": [
-          {
-            "video_id": "fw2YRoLby7A",
-            "title": "Midnight Doorbell Alert Shows Something Inside 👻 #Shorts",
-            "views": 148,
-            "avp": 112.4,
-            "avg_duration_sec": 52.0,
-            "subs_gained": 0
-          },
           {
             "video_id": "RCsk0X0pXHY",
             "title": "The 3‑Second Voicemail That Won't Stop Playing 😨 #Shorts",
@@ -281,34 +273,43 @@
             "subs_gained": 0
           }
         ],
-        "weak": []
+        "weak": [
+          {
+            "video_id": "j_P97BvQKU4",
+            "title": "Midnight Doorbell Glitch Reveals Hidden Listener 📡 #Shorts",
+            "views": 140,
+            "avp": 28.4,
+            "avg_duration_sec": 12.0,
+            "subs_gained": 0
+          }
+        ]
       }
     },
     "Inside & Beyond": {
       "window_days": 28,
-      "start": "2026-12-02",
-      "end": "2026-12-29",
+      "start": "2026-12-03",
+      "end": "2026-12-30",
       "totals": {
-        "views": 1025,
-        "minutes_watched": 198,
+        "views": 1016,
+        "minutes_watched": 197,
         "avg_duration_sec": 27.0,
         "avg_view_pct": 52.6,
-        "likes": 20,
+        "likes": 19,
         "comments": 26,
         "shares": 0,
         "subs_gained": 1,
         "subs_lost": 0
       },
       "traffic": {
-        "shorts_feed_pct": 94.7,
+        "shorts_feed_pct": 94.5,
         "top_sources": [
           {
             "source": "SHORTS",
-            "pct": 94.7
+            "pct": 94.5
           },
           {
             "source": "YT_SEARCH",
-            "pct": 3.5
+            "pct": 3.7
           },
           {
             "source": "YT_OTHER_PAGE",
@@ -361,13 +362,13 @@
     },
     "FlickMind": {
       "window_days": 28,
-      "start": "2026-12-02",
-      "end": "2026-12-29",
+      "start": "2026-12-03",
+      "end": "2026-12-30",
       "totals": {
-        "views": 634,
-        "minutes_watched": 49,
-        "avg_duration_sec": 21.0,
-        "avg_view_pct": 48.5,
+        "views": 594,
+        "minutes_watched": 46,
+        "avg_duration_sec": 22.0,
+        "avg_view_pct": 50.2,
         "likes": 3,
         "comments": 26,
         "shares": 0,
@@ -375,27 +376,27 @@
         "subs_lost": 1
       },
       "traffic": {
-        "shorts_feed_pct": 95.0,
+        "shorts_feed_pct": 94.4,
         "top_sources": [
           {
             "source": "SHORTS",
-            "pct": 95.0
+            "pct": 94.4
           },
           {
             "source": "YT_SEARCH",
-            "pct": 3.2
+            "pct": 3.5
           },
           {
             "source": "NOTIFICATION",
-            "pct": 1.1
+            "pct": 1.2
           }
         ]
       },
       "verdict": {
         "status": "ok",
-        "eligible": 11,
+        "eligible": 10,
         "needed": 5,
-        "median_avp": 36.1,
+        "median_avp": 35.0,
         "winners": [
           {
             "video_id": "On3gt3d5SNY",
@@ -430,37 +431,21 @@
             "avp": 19.7,
             "avg_duration_sec": 8.0,
             "subs_gained": 0
-          },
-          {
-            "video_id": "-uL5Qj1eHjQ",
-            "title": "Revenge on the Rooftop: Dating Her Step‑Mom 😈 #Shorts",
-            "views": 66,
-            "avp": 24.6,
-            "avg_duration_sec": 12.0,
-            "subs_gained": 0
-          },
-          {
-            "video_id": "Q-NxymDGZ2k",
-            "title": "One Observation Saves Him 😱 #Shorts",
-            "views": 34,
-            "avp": 25.2,
-            "avg_duration_sec": 10.0,
-            "subs_gained": 0
           }
         ]
       }
     },
     "Roughly Smart": {
       "window_days": 28,
-      "start": "2026-12-02",
-      "end": "2026-12-29",
+      "start": "2026-12-03",
+      "end": "2026-12-30",
       "totals": {
-        "views": 5,
+        "views": 4,
         "minutes_watched": 0,
-        "avg_duration_sec": 41.0,
-        "avg_view_pct": 14.8,
+        "avg_duration_sec": 0.0,
+        "avg_view_pct": 0.0,
         "likes": 0,
-        "comments": 2,
+        "comments": 1,
         "shares": 0,
         "subs_gained": 0,
         "subs_lost": 0
@@ -470,11 +455,7 @@
         "top_sources": [
           {
             "source": "YT_SEARCH",
-            "pct": 80.0
-          },
-          {
-            "source": "EXT_URL",
-            "pct": 20.0
+            "pct": 100.0
           },
           {
             "source": "NO_LINK_OTHER",
@@ -492,8 +473,8 @@
     },
     "BloxTwist": {
       "window_days": 28,
-      "start": "2026-12-02",
-      "end": "2026-12-29",
+      "start": "2026-12-03",
+      "end": "2026-12-30",
       "totals": {
         "views": 0,
         "minutes_watched": 0,
