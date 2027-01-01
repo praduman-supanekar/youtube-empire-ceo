@@ -1768,6 +1768,67 @@
           "shorts_feed_pct": 0.0
         }
       }
+    },
+    {
+      "date_utc": "2027-01-01",
+      "channels": {
+        "PanchamDocs": {
+          "views": 547,
+          "avg_view_pct": 75.9,
+          "avg_duration_sec": 38.0,
+          "subs_gained": 1,
+          "shorts_feed_pct": 84.3
+        },
+        "DoggoLogic": {
+          "views": 11102,
+          "avg_view_pct": 36.1,
+          "avg_duration_sec": 16.0,
+          "subs_gained": 16,
+          "shorts_feed_pct": 94.9
+        },
+        "MidnightPOV": {
+          "views": 7051,
+          "avg_view_pct": 82.3,
+          "avg_duration_sec": 8.0,
+          "subs_gained": 4,
+          "shorts_feed_pct": 95.6
+        },
+        "ThePancham": {
+          "views": 1392,
+          "avg_view_pct": 43.4,
+          "avg_duration_sec": 20.0,
+          "subs_gained": 4,
+          "shorts_feed_pct": 95.8
+        },
+        "Inside & Beyond": {
+          "views": 1024,
+          "avg_view_pct": 51.5,
+          "avg_duration_sec": 26.0,
+          "subs_gained": 1,
+          "shorts_feed_pct": 94.5
+        },
+        "FlickMind": {
+          "views": 547,
+          "avg_view_pct": 51.2,
+          "avg_duration_sec": 23.0,
+          "subs_gained": 1,
+          "shorts_feed_pct": 94.0
+        },
+        "Roughly Smart": {
+          "views": 4,
+          "avg_view_pct": 0.0,
+          "avg_duration_sec": 0.0,
+          "subs_gained": 0,
+          "shorts_feed_pct": 0.0
+        },
+        "BloxTwist": {
+          "views": 0,
+          "avg_view_pct": 0.0,
+          "avg_duration_sec": 0.0,
+          "subs_gained": 0,
+          "shorts_feed_pct": 0.0
+        }
+      }
     }
   ]
 }

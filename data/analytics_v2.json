@@ -1,32 +1,32 @@
 {
-  "generated_utc": "2026-12-31T16:31:15Z",
+  "generated_utc": "2027-01-01T11:00:45Z",
   "window_days": 28,
   "channels": {
     "PanchamDocs": {
       "window_days": 28,
-      "start": "2026-12-03",
-      "end": "2026-12-30",
+      "start": "2026-12-04",
+      "end": "2026-12-31",
       "totals": {
-        "views": 581,
-        "minutes_watched": 179,
-        "avg_duration_sec": 40.0,
-        "avg_view_pct": 80.3,
-        "likes": 10,
+        "views": 547,
+        "minutes_watched": 157,
+        "avg_duration_sec": 38.0,
+        "avg_view_pct": 75.9,
+        "likes": 8,
         "comments": 26,
         "shares": 0,
-        "subs_gained": 2,
+        "subs_gained": 1,
         "subs_lost": 0
       },
       "traffic": {
-        "shorts_feed_pct": 85.0,
+        "shorts_feed_pct": 84.3,
         "top_sources": [
           {
             "source": "SHORTS",
-            "pct": 85.0
+            "pct": 84.3
           },
           {
             "source": "YT_SEARCH",
-            "pct": 13.6
+            "pct": 14.3
           },
           {
             "source": "SUBSCRIBER",
@@ -36,19 +36,10 @@
       },
       "verdict": {
         "status": "ok",
-        "eligible": 7,
+        "eligible": 6,
         "needed": 5,
-        "median_avp": 69.7,
-        "winners": [
-          {
-            "video_id": "2hs0vQGwpwg",
-            "title": "The 1‑mm Bolt That Sank the 737 Max ✈️ #Shorts",
-            "views": 37,
-            "avp": 124.4,
-            "avg_duration_sec": 78.0,
-            "subs_gained": 1
-          }
-        ],
+        "median_avp": 64.5,
+        "winners": [],
         "weak": [
           {
             "video_id": "Kmwpzk18xX4",
@@ -61,7 +52,7 @@
           {
             "video_id": "B8YzBnchlI0",
             "title": "How a 12‑Hour Drift Saved a Tsunami Survivor's Life #Shorts",
-            "views": 57,
+            "views": 58,
             "avp": 42.9,
             "avg_duration_sec": 20.0,
             "subs_gained": 0
@@ -71,29 +62,29 @@
     },
     "DoggoLogic": {
       "window_days": 28,
-      "start": "2026-12-03",
-      "end": "2026-12-30",
+      "start": "2026-12-04",
+      "end": "2026-12-31",
       "totals": {
-        "views": 11594,
-        "minutes_watched": 1711,
-        "avg_duration_sec": 17.0,
-        "avg_view_pct": 37.0,
-        "likes": 217,
-        "comments": 28,
+        "views": 11102,
+        "minutes_watched": 1586,
+        "avg_duration_sec": 16.0,
+        "avg_view_pct": 36.1,
+        "likes": 207,
+        "comments": 27,
         "shares": 2,
         "subs_gained": 16,
         "subs_lost": 4
       },
       "traffic": {
-        "shorts_feed_pct": 94.8,
+        "shorts_feed_pct": 94.9,
         "top_sources": [
           {
             "source": "SHORTS",
-            "pct": 94.8
+            "pct": 94.9
           },
           {
             "source": "YT_SEARCH",
-            "pct": 4.2
+            "pct": 4.1
           },
           {
             "source": "YT_OTHER_PAGE",
@@ -103,9 +94,9 @@
       },
       "verdict": {
         "status": "ok",
-        "eligible": 27,
+        "eligible": 28,
         "needed": 5,
-        "median_avp": 32.7,
+        "median_avp": 33.9,
         "winners": [
           {
             "video_id": "TR0s4hp1uQI",
@@ -116,28 +107,28 @@
             "subs_gained": 3
           },
           {
+            "video_id": "m9JLel_owoo",
+            "title": "Money vs Friends? Choose Fast! 😂 #Shorts",
+            "views": 192,
+            "avp": 49.0,
+            "avg_duration_sec": 20.0,
+            "subs_gained": 2
+          },
+          {
             "video_id": "IAQZka5k3Oo",
             "title": "Sunrise Alarm or Skip Gym? 😂 #Shorts",
             "views": 1003,
             "avp": 48.5,
             "avg_duration_sec": 16.0,
             "subs_gained": 0
-          },
-          {
-            "video_id": "m9JLel_owoo",
-            "title": "Money vs Friends? Choose Fast! 😂 #Shorts",
-            "views": 278,
-            "avp": 47.8,
-            "avg_duration_sec": 19.0,
-            "subs_gained": 2
           }
         ],
         "weak": [
           {
             "video_id": "EbmwmYx-Sks",
             "title": "I Said No Fries, Then Ate Yours 😂 #Shorts",
-            "views": 418,
-            "avp": 22.2,
+            "views": 419,
+            "avp": 22.3,
             "avg_duration_sec": 10.0,
             "subs_gained": 0
           },
@@ -154,14 +145,14 @@
     },
     "MidnightPOV": {
       "window_days": 28,
-      "start": "2026-12-03",
-      "end": "2026-12-30",
+      "start": "2026-12-04",
+      "end": "2026-12-31",
       "totals": {
-        "views": 7462,
-        "minutes_watched": 405,
+        "views": 7051,
+        "minutes_watched": 378,
         "avg_duration_sec": 8.0,
-        "avg_view_pct": 83.5,
-        "likes": 87,
+        "avg_view_pct": 82.3,
+        "likes": 82,
         "comments": 27,
         "shares": 1,
         "subs_gained": 4,
@@ -176,7 +167,7 @@
           },
           {
             "source": "YT_SEARCH",
-            "pct": 2.0
+            "pct": 2.1
           },
           {
             "source": "YT_OTHER_PAGE",
@@ -199,19 +190,19 @@
             "subs_gained": 0
           },
           {
-            "video_id": "I8KecTJWhAk",
-            "title": "Who’s watching me? 🌧️ #Shorts",
-            "views": 449,
-            "avp": 104.1,
-            "avg_duration_sec": 10.0,
-            "subs_gained": 0
-          },
-          {
             "video_id": "FL2riymsD4k",
             "title": "Sunset Ride & the Memory That Fades 🌇 #Shorts",
             "views": 150,
             "avp": 100.4,
             "avg_duration_sec": 10.0,
+            "subs_gained": 0
+          },
+          {
+            "video_id": "OKG7lwqqxAI",
+            "title": "Who’s really walking with me? 🌨️ #Shorts",
+            "views": 463,
+            "avp": 98.2,
+            "avg_duration_sec": 9.0,
             "subs_gained": 0
           }
         ],
@@ -220,29 +211,29 @@
     },
     "ThePancham": {
       "window_days": 28,
-      "start": "2026-12-03",
-      "end": "2026-12-30",
+      "start": "2026-12-04",
+      "end": "2026-12-31",
       "totals": {
-        "views": 1615,
-        "minutes_watched": 165,
-        "avg_duration_sec": 19.0,
-        "avg_view_pct": 42.5,
-        "likes": 18,
+        "views": 1392,
+        "minutes_watched": 145,
+        "avg_duration_sec": 20.0,
+        "avg_view_pct": 43.4,
+        "likes": 13,
         "comments": 25,
         "shares": 0,
-        "subs_gained": 5,
+        "subs_gained": 4,
         "subs_lost": 1
       },
       "traffic": {
-        "shorts_feed_pct": 95.4,
+        "shorts_feed_pct": 95.8,
         "top_sources": [
           {
             "source": "SHORTS",
-            "pct": 95.4
+            "pct": 95.8
           },
           {
             "source": "YT_SEARCH",
-            "pct": 4.3
+            "pct": 4.0
           },
           {
             "source": "YT_OTHER_PAGE",
@@ -252,7 +243,7 @@
       },
       "verdict": {
         "status": "ok",
-        "eligible": 12,
+        "eligible": 10,
         "needed": 5,
         "median_avp": 40.9,
         "winners": [
@@ -273,28 +264,19 @@
             "subs_gained": 0
           }
         ],
-        "weak": [
-          {
-            "video_id": "j_P97BvQKU4",
-            "title": "Midnight Doorbell Glitch Reveals Hidden Listener 📡 #Shorts",
-            "views": 140,
-            "avp": 28.4,
-            "avg_duration_sec": 12.0,
-            "subs_gained": 0
-          }
-        ]
+        "weak": []
       }
     },
     "Inside & Beyond": {
       "window_days": 28,
-      "start": "2026-12-03",
-      "end": "2026-12-30",
+      "start": "2026-12-04",
+      "end": "2026-12-31",
       "totals": {
-        "views": 1016,
-        "minutes_watched": 197,
-        "avg_duration_sec": 27.0,
-        "avg_view_pct": 52.6,
-        "likes": 19,
+        "views": 1024,
+        "minutes_watched": 192,
+        "avg_duration_sec": 26.0,
+        "avg_view_pct": 51.5,
+        "likes": 17,
         "comments": 26,
         "shares": 0,
         "subs_gained": 1,
@@ -362,41 +344,41 @@
     },
     "FlickMind": {
       "window_days": 28,
-      "start": "2026-12-03",
-      "end": "2026-12-30",
+      "start": "2026-12-04",
+      "end": "2026-12-31",
       "totals": {
-        "views": 594,
-        "minutes_watched": 46,
-        "avg_duration_sec": 22.0,
-        "avg_view_pct": 50.2,
-        "likes": 3,
+        "views": 547,
+        "minutes_watched": 44,
+        "avg_duration_sec": 23.0,
+        "avg_view_pct": 51.2,
+        "likes": 2,
         "comments": 26,
         "shares": 0,
         "subs_gained": 1,
         "subs_lost": 1
       },
       "traffic": {
-        "shorts_feed_pct": 94.4,
+        "shorts_feed_pct": 94.0,
         "top_sources": [
           {
             "source": "SHORTS",
-            "pct": 94.4
+            "pct": 94.0
           },
           {
             "source": "YT_SEARCH",
-            "pct": 3.5
+            "pct": 3.8
           },
           {
             "source": "NOTIFICATION",
-            "pct": 1.2
+            "pct": 1.3
           }
         ]
       },
       "verdict": {
         "status": "ok",
-        "eligible": 10,
+        "eligible": 9,
         "needed": 5,
-        "median_avp": 35.0,
+        "median_avp": 36.1,
         "winners": [
           {
             "video_id": "On3gt3d5SNY",
@@ -431,14 +413,22 @@
             "avp": 19.7,
             "avg_duration_sec": 8.0,
             "subs_gained": 0
+          },
+          {
+            "video_id": "-uL5Qj1eHjQ",
+            "title": "Revenge on the Rooftop: Dating Her Step‑Mom 😈 #Shorts",
+            "views": 66,
+            "avp": 24.6,
+            "avg_duration_sec": 12.0,
+            "subs_gained": 0
           }
         ]
       }
     },
     "Roughly Smart": {
       "window_days": 28,
-      "start": "2026-12-03",
-      "end": "2026-12-30",
+      "start": "2026-12-04",
+      "end": "2026-12-31",
       "totals": {
         "views": 4,
         "minutes_watched": 0,
@@ -473,8 +463,8 @@
     },
     "BloxTwist": {
       "window_days": 28,
-      "start": "2026-12-03",
-      "end": "2026-12-30",
+      "start": "2026-12-04",
+      "end": "2026-12-31",
       "totals": {
         "views": 0,
         "minutes_watched": 0,
