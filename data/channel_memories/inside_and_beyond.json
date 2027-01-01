@@ -1,6 +1,6 @@
 {
   "schema_version": "5.0.0-stage2",
-  "updated_utc": "2027-01-01T11:00:33Z",
+  "updated_utc": "2027-01-01T16:30:47Z",
   "channel": "Inside & Beyond",
   "format": "shorts_3d_science",
   "voice_lock": "en-US-EricNeural",
@@ -12,8 +12,8 @@
   "stats": {
     "subs": 3,
     "total_views": 1252,
-    "latest_views": 2,
-    "avg_views": 37.9,
+    "latest_views": 19,
+    "avg_views": 36.8,
     "sync_lag": false
   },
   "ypp_progress": {

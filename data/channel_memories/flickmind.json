@@ -1,6 +1,6 @@
 {
   "schema_version": "5.0.0-stage2",
-  "updated_utc": "2027-01-01T11:00:33Z",
+  "updated_utc": "2027-01-01T16:30:47Z",
   "channel": "FlickMind",
   "format": "shorts_thriller_recap",
   "voice_lock": "en-US-SteffanNeural",
@@ -12,8 +12,8 @@
   "stats": {
     "subs": 6,
     "total_views": 721,
-    "latest_views": 2,
-    "avg_views": 21.8,
+    "latest_views": 1,
+    "avg_views": 21.2,
     "sync_lag": false
   },
   "ypp_progress": {
