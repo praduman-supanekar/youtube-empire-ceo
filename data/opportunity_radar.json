@@ -1,33 +1,33 @@
 {
-  "updated_at": "2027-01-01T22:00:47.664757+05:30",
+  "updated_at": "2027-01-02T16:30:31.311999+05:30",
   "niches_mapped": 8,
-  "discovered_today_niche": "DoggoLogic",
+  "discovered_today_niche": "MidnightPOV",
   "live_api_used": true,
   "hottest_breakouts": [
     {
-      "channel": "DoggoLogic",
-      "top_multiplier": 54.51,
-      "title": "Always mind games with the meds #dogshorts #dogs #funnydogs"
+      "channel": "MidnightPOV",
+      "top_multiplier": 138.9,
+      "title": "pov: you’re my new toy and i’m making you talk #asmr"
     },
     {
       "channel": "BloxTwist",
-      "top_multiplier": 50.24,
+      "top_multiplier": 64.36,
       "title": "LANKYBOX Playing POPPY PLAYTIME CHAPTER 5!? (FULL GAMEPLAY!)"
     },
     {
-      "channel": "MidnightPOV",
-      "top_multiplier": 44.09,
-      "title": "cozy winter music ❄️ lofi beats to study / relax to"
+      "channel": "DoggoLogic",
+      "top_multiplier": 55.65,
+      "title": "Always mind games with the meds #dogshorts #dogs #funnydogs"
     },
     {
       "channel": "Inside & Beyond",
-      "top_multiplier": 34.91,
+      "top_multiplier": 34.9,
       "title": "Are Rogue Waves Real?"
     },
     {
-      "channel": "PanchamDocs",
-      "top_multiplier": 19.64,
-      "title": "How Does a Helicopter Fly | 3D Eye"
+      "channel": "Roughly Smart",
+      "top_multiplier": 11.82,
+      "title": "Banned and Controversial Foods"
     }
   ],
   "channel_opportunities": {
@@ -40,31 +40,31 @@
       ],
       "auto_discovered_count": 5,
       "videos_scanned": 40,
-      "outliers_found": 9,
+      "outliers_found": 6,
       "top_outliers": [
         {
-          "title": "How Does a Helicopter Fly | 3D Eye",
-          "views": 20117152,
-          "views_per_hour": 116621.2,
-          "outlier_multiplier": 19.64,
-          "source_handle": "UC77PEgjHoZkdfpxcR3_k89Q"
-        },
-        {
           "title": "How Dams Are Built | 3D Eye",
-          "views": 8862782,
-          "views_per_hour": 67142.3,
-          "outlier_multiplier": 8.65,
+          "views": 9322080,
+          "views_per_hour": 61940.7,
+          "outlier_multiplier": 7.96,
           "source_handle": "UC77PEgjHoZkdfpxcR3_k89Q"
         },
         {
-          "title": "Turning The Great Pyramid Into A Ball Drop 🤯",
-          "views": 8331000,
-          "views_per_hour": 333240.0,
-          "outlier_multiplier": 8.13,
+          "title": "Why Scientists Gave Chickens Fake Tails 🤔",
+          "views": 6074385,
+          "views_per_hour": 368144.5,
+          "outlier_multiplier": 5.19,
           "source_handle": "@ZackDFilms"
+        },
+        {
+          "title": "Build Your Own Projector | 3D Eye",
+          "views": 5616522,
+          "views_per_hour": 119755.3,
+          "outlier_multiplier": 4.8,
+          "source_handle": "UC77PEgjHoZkdfpxcR3_k89Q"
         }
       ],
-      "recommended_directive_angle": "How Does a Helicopter Fly | 3D Eye"
+      "recommended_directive_angle": "How Dams Are Built | 3D Eye"
     },
     "DoggoLogic": {
       "niche_label": "Funny Dog Banter & Pet POV",
@@ -79,23 +79,23 @@
       "top_outliers": [
         {
           "title": "Always mind games with the meds #dogshorts #dogs #funnydogs",
-          "views": 7421955,
-          "views_per_hour": 31382.5,
-          "outlier_multiplier": 54.51,
+          "views": 7640674,
+          "views_per_hour": 29963.4,
+          "outlier_multiplier": 55.65,
           "source_handle": "UCURe1gIl40u6884rzcttlHQ"
         },
         {
           "title": "Todd on his way to heal everyone's broken heart ❤️‍🩹",
-          "views": 1626025,
-          "views_per_hour": 1735.4,
-          "outlier_multiplier": 11.94,
+          "views": 1628474,
+          "views_per_hour": 1704.3,
+          "outlier_multiplier": 11.86,
           "source_handle": "@TuckerBudzyn"
         },
         {
           "title": "Cách 1 Thủ Lĩnh Thiết Lập Trật Tự Trong Đàn 😳 |  Thánh Nói Nhiều",
-          "views": 1497631,
-          "views_per_hour": 4975.5,
-          "outlier_multiplier": 11.0,
+          "views": 1509255,
+          "views_per_hour": 4723.8,
+          "outlier_multiplier": 10.99,
           "source_handle": "UCbOwC2LdkwqTahY_3A63M4A"
         }
       ],
@@ -108,33 +108,33 @@
         "@LofiGirl",
         "@ChillhopMusic"
       ],
-      "auto_discovered_count": 0,
-      "videos_scanned": 24,
-      "outliers_found": 8,
+      "auto_discovered_count": 4,
+      "videos_scanned": 48,
+      "outliers_found": 21,
       "top_outliers": [
         {
-          "title": "cozy winter music ❄️ lofi beats to study / relax to",
-          "views": 1044082,
-          "views_per_hour": 2416.9,
-          "outlier_multiplier": 44.09,
-          "source_handle": "@LofiGirl"
+          "title": "pov: you’re my new toy and i’m making you talk #asmr",
+          "views": 1279028,
+          "views_per_hour": 4487.8,
+          "outlier_multiplier": 138.9,
+          "source_handle": "UCShuogYiHw43JQ6MGollVCA"
         },
         {
-          "title": "Chillhop Sanctuary ❄️ [cozy beats / winter lofi mix]",
-          "views": 285943,
-          "views_per_hour": 229.0,
-          "outlier_multiplier": 12.07,
-          "source_handle": "@ChillhopMusic"
+          "title": "turning you into handsome squidward #asmr",
+          "views": 1205333,
+          "views_per_hour": 3900.8,
+          "outlier_multiplier": 130.89,
+          "source_handle": "UCShuogYiHw43JQ6MGollVCA"
         },
         {
-          "title": "❄️ Chillhop Essentials · Winter 2026 [relaxing lofi beats / winter mix]",
-          "views": 236077,
-          "views_per_hour": 317.1,
-          "outlier_multiplier": 9.97,
-          "source_handle": "@ChillhopMusic"
+          "title": "this or that? #asmr",
+          "views": 991017,
+          "views_per_hour": 4181.5,
+          "outlier_multiplier": 107.62,
+          "source_handle": "UCShuogYiHw43JQ6MGollVCA"
         }
       ],
-      "recommended_directive_angle": "cozy winter music ❄️ lofi beats to study / relax to"
+      "recommended_directive_angle": "pov: you’re my new toy and i’m making you talk #asmr"
     },
     "ThePancham": {
       "niche_label": "Psychological Horror & Dark Stories",
@@ -149,23 +149,23 @@
       "top_outliers": [
         {
           "title": "10 Scariest TRUE Stories of 2026",
-          "views": 1379817,
-          "views_per_hour": 2550.5,
-          "outlier_multiplier": 6.55,
+          "views": 1397740,
+          "views_per_hour": 2498.2,
+          "outlier_multiplier": 5.8,
           "source_handle": "@MrNightmare"
         },
         {
           "title": "3 Disturbing TRUE Stranded Horror Stories",
-          "views": 1215609,
-          "views_per_hour": 3429.1,
-          "outlier_multiplier": 5.77,
+          "views": 1227710,
+          "views_per_hour": 3291.4,
+          "outlier_multiplier": 5.09,
           "source_handle": "@MrNightmare"
         },
         {
           "title": "4 Unjolly TRUE Christmas Horror Stories",
-          "views": 1193677,
-          "views_per_hour": 2798.8,
-          "outlier_multiplier": 5.67,
+          "views": 1198461,
+          "views_per_hour": 2693.2,
+          "outlier_multiplier": 4.97,
           "source_handle": "@MrNightmare"
         }
       ],
@@ -184,23 +184,23 @@
       "top_outliers": [
         {
           "title": "Are Rogue Waves Real?",
-          "views": 16810997,
-          "views_per_hour": 18878.2,
-          "outlier_multiplier": 34.91,
+          "views": 16847530,
+          "views_per_hour": 18534.1,
+          "outlier_multiplier": 34.9,
           "source_handle": "@Veritasium"
         },
         {
           "title": "This AI Company Has No Shame",
-          "views": 13276922,
-          "views_per_hour": 19035.0,
-          "outlier_multiplier": 27.57,
+          "views": 13334761,
+          "views_per_hour": 18624.0,
+          "outlier_multiplier": 27.62,
           "source_handle": "@Kurzgesagt"
         },
         {
           "title": "Stealth is so much weirder than I thought...",
-          "views": 11524809,
-          "views_per_hour": 19214.4,
-          "outlier_multiplier": 23.93,
+          "views": 11593844,
+          "views_per_hour": 18751.2,
+          "outlier_multiplier": 24.02,
           "source_handle": "@Veritasium"
         }
       ],
@@ -219,24 +219,24 @@
       "top_outliers": [
         {
           "title": "He Got Revenge On His Ex Girlfriend By Dating Her Step Mom",
-          "views": 495532,
-          "views_per_hour": 44.0,
-          "outlier_multiplier": 7.99,
+          "views": 495637,
+          "views_per_hour": 43.9,
+          "outlier_multiplier": 7.56,
           "source_handle": "@StoryRecapped"
         },
         {
-          "title": "Resumo de \" A espera de um milagre\"....#filmes #resumosdefilmes",
-          "views": 407904,
-          "views_per_hour": 5557.3,
-          "outlier_multiplier": 6.58,
+          "title": "Resumo de sharkboy e lavagirl....#filmes #resumosdefilmes",
+          "views": 454332,
+          "views_per_hour": 6947.0,
+          "outlier_multiplier": 6.93,
           "source_handle": "UCxj5RtRsgoz3IACA-re422w"
         },
         {
-          "title": "Actress Falls In Love W/ Her On Screen Dad But Gets Pregnant",
-          "views": 387823,
-          "views_per_hour": 37.2,
-          "outlier_multiplier": 6.25,
-          "source_handle": "@StoryRecapped"
+          "title": "Resumo de \" A espera de um milagre\"....#filmes #resumosdefilmes",
+          "views": 420792,
+          "views_per_hour": 4578.8,
+          "outlier_multiplier": 6.42,
+          "source_handle": "UCxj5RtRsgoz3IACA-re422w"
         }
       ],
       "recommended_directive_angle": "He Got Revenge On His Ex Girlfriend By Dating Her Step Mom"
@@ -250,28 +250,28 @@
       ],
       "auto_discovered_count": 2,
       "videos_scanned": 40,
-      "outliers_found": 9,
+      "outliers_found": 10,
       "top_outliers": [
         {
           "title": "Banned and Controversial Foods",
-          "views": 10497071,
-          "views_per_hour": 431.5,
-          "outlier_multiplier": 10.91,
+          "views": 10499438,
+          "views_per_hour": 431.3,
+          "outlier_multiplier": 11.82,
           "source_handle": "@SamONellaAcademy"
         },
         {
           "title": "Pliny Explains it All: The Historia Naturalis Abridged (Books I-II)",
-          "views": 9596393,
-          "views_per_hour": 542.3,
-          "outlier_multiplier": 9.97,
+          "views": 9598433,
+          "views_per_hour": 541.8,
+          "outlier_multiplier": 10.81,
           "source_handle": "@SamONellaAcademy"
         },
         {
-          "title": "ALL I want for christmas is… 🥹❄️ #coupletrend #obsession #wishlistinspo #blueeyes",
-          "views": 7927619,
-          "views_per_hour": 42621.6,
-          "outlier_multiplier": 8.24,
-          "source_handle": "UCq1wdcNcTvdNDzkMfd7N3Yg"
+          "title": "Presidential Pets: a Brief History",
+          "views": 6070927,
+          "views_per_hour": 227.6,
+          "outlier_multiplier": 6.84,
+          "source_handle": "@SamONellaAcademy"
         }
       ],
       "recommended_directive_angle": "Banned and Controversial Foods"
@@ -285,27 +285,27 @@
       ],
       "auto_discovered_count": 3,
       "videos_scanned": 48,
-      "outliers_found": 21,
+      "outliers_found": 22,
       "top_outliers": [
         {
           "title": "LANKYBOX Playing POPPY PLAYTIME CHAPTER 5!? (FULL GAMEPLAY!)",
-          "views": 9683375,
-          "views_per_hour": 1281.0,
-          "outlier_multiplier": 50.24,
+          "views": 9704789,
+          "views_per_hour": 1280.7,
+          "outlier_multiplier": 64.36,
           "source_handle": "@LankyBox"
         },
         {
           "title": "LankyBox FORGOT TO STOP RECORDING in ESCAPE TSUNAMI FOR BRAINROTS!? (SHOCKING TRUTH REVEALED!)",
-          "views": 3452202,
-          "views_per_hour": 437.1,
-          "outlier_multiplier": 17.91,
+          "views": 3459466,
+          "views_per_hour": 437.0,
+          "outlier_multiplier": 22.94,
           "source_handle": "@LankyBox"
         },
         {
           "title": "UNBOXING 100 GIANT MYSTERY HEADS! (ROBLOX, LILO & STITCH, LANKYBOX, FNAF, & MORE!)",
-          "views": 2291972,
-          "views_per_hour": 294.1,
-          "outlier_multiplier": 11.89,
+          "views": 2298042,
+          "views_per_hour": 294.2,
+          "outlier_multiplier": 15.24,
           "source_handle": "@LankyBox"
         }
       ],

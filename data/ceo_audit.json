@@ -1,6 +1,6 @@
 {
   "schema_version": "5.0.0-stage3",
-  "updated_utc": "2027-01-01T16:30:47Z",
+  "updated_utc": "2027-01-02T11:00:31Z",
   "ceo_score": 65.0,
   "grade": "C",
   "breakdown": {
@@ -10,9 +10,9 @@
   },
   "journal_decisions_logged": 120,
   "forecast_30d_views_estimate": {
-    "current_verified_views": 33356,
-    "estimated_low": 39047,
-    "estimated_high": 43925,
+    "current_verified_views": 33499,
+    "estimated_low": 39652,
+    "estimated_high": 44926,
     "note": "Estimate only (+/-30% uncertainty band); not a guarantee."
   }
 }
